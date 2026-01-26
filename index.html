@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnjaO - Visual Novels &amp; Interactive Fiction</title>
+
+  <!-- Language Detection and Redirect -->
+  <script>
+    (function() {
+      var stored = localStorage.getItem('preferred-lang');
+      var browserLang = navigator.language || navigator.userLanguage;
+      var lang = stored || (browserLang.startsWith('fr') ? 'fr' : 'en');
+      window.location.replace('/' + lang + '/');
+    })();
+  </script>
+
+  <!-- Fallback redirect -->
+  <meta http-equiv="refresh" content="0;url=/en/">
+
+  <!-- Alternate language links -->
+  <link rel="alternate" hreflang="fr" href="/fr/">
+  <link rel="alternate" hreflang="en" href="/en/">
+  <link rel="alternate" hreflang="x-default" href="/en/">
+</head>
+<body>
+  <p>Redirecting... <a href="/en/">Click here if not redirected</a></p>
+</body>
+</html>

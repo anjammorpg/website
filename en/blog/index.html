@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - News - AnjaO</title>
+  <meta name="description" content="News and devlogs about AnjaO's visual novel and interactive fiction projects.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Blog - News - AnjaO">
+  <meta property="og:description" content="News and devlogs about visual novel projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Alternate languages -->
+  <link rel="alternate" hreflang="fr" href="/fr/blog/">
+  <link rel="alternate" hreflang="en" href="/en/blog/">
+  <link rel="alternate" hreflang="x-default" href="/en/blog/">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="/en/" class="header__logo">AnjaO</a>
+
+      <nav class="nav">
+        <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav__menu">
+          <li><a href="/en/" class="nav__link">Home</a></li>
+          <li><a href="/en/projects/corayne.html" class="nav__link">Projects</a></li>
+          <li><a href="/en/blog/" class="nav__link is-active">Blog</a></li>
+        </ul>
+
+        <div class="lang-switcher">
+          <a href="/fr/blog/" class="lang-switcher__btn" data-lang="fr">FR</a>
+          <a href="/en/blog/" class="lang-switcher__btn is-active" data-lang="en">EN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="section" style="padding-bottom: 0;">
+      <div class="container">
+        <h1 class="section-title">News</h1>
+        <p class="text-center" style="color: var(--color-text-secondary); max-width: 600px; margin: 0 auto;">
+          Follow the latest updates on my visual novel and interactive fiction projects.
+        </p>
+      </div>
+    </section>
+
+    <!-- BLOG LIST -->
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="blog-list">
+          <!-- Article 1 -->
+          <article class="blog-card">
+            <a href="/en/blog/posts/welcome.html">
+              <img src="/assets/images/blog/placeholder.jpg"
+                   alt=""
+                   class="blog-card__image"
+                   loading="lazy">
+            </a>
+            <div class="blog-card__content">
+              <time datetime="2025-01-25" class="blog-card__date">January 25, 2025</time>
+              <h2 class="blog-card__title">
+                <a href="/en/blog/posts/welcome.html">Welcome to the site</a>
+              </h2>
+              <p class="blog-card__excerpt">
+                Launching the new website to present my visual novel and
+                interactive fiction projects. Discover what awaits you.
+              </p>
+              <a href="/en/blog/posts/welcome.html" class="btn btn--small btn--secondary blog-card__link">
+                Read more
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__logo">AnjaO</span>
+
+        <nav class="footer__links">
+          <a href="/en/" class="footer__link">Home</a>
+          <a href="/en/projects/corayne.html" class="footer__link">Projects</a>
+          <a href="/en/blog/" class="footer__link">Blog</a>
+        </nav>
+
+        <p class="footer__copyright">
+          AnjaO. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
