@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Phalanx — Anja&#x27;s Vibe Workshop</title>
-  <meta name="description" content="Phalanx — Tactical strategy">
+  <meta name="description" content="Tactical battles on two facing grids, in the spirit of Clash of Heroes. Line up soldiers of the same color to launch a charge, raise walls to soak up the blows, and unleash your commander&#x27;s power at the right moment.">
   <meta property="og:title" content="Phalanx — Anja&#x27;s Vibe Workshop">
-  <meta property="og:description" content="Phalanx — Tactical strategy">
+  <meta property="og:description" content="Tactical battles on two facing grids, in the spirit of Clash of Heroes. Line up soldiers of the same color to launch a charge, raise walls to soak up the blows, and unleash your commander&#x27;s power at the right moment.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://anjao.netlify.app/assets/images/jeux/phalanx/social.jpg">
   <meta property="og:locale" content="en_US">
@@ -56,7 +56,70 @@
         <figcaption class="video__titre">Phalanx — Watch the trailer</figcaption>
       </figure></div>
     </section><section class="section section--serree"><div class="container container--narrow">
-        <div class="todo"><strong>TODO :</strong> page minimale de Phalanx. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l&#x27;IA, leçons, collaborateurs).</div>
+        <h2 class="section-title">The game in brief</h2>
+        <p class="intro">Tactical battles on two facing grids, in the spirit of Clash of Heroes. Line up soldiers of the same color to launch a charge, raise walls to soak up the blows, and unleash your commander&#x27;s power at the right moment.</p><p class="intro">The illustrated campaign “The Salt Crown” has 14 stages: 6 battles and 8 narrated story panels. On the coast of Salmeyre, two heirs fight over the crown while pirates and a cult of the deep take advantage of the feud. And it comes with its editor: troops, heroes, opponents and whole campaigns, without a line of code.</p>
+        <div class="galerie"><a href="/assets/images/jeux/phalanx/captures/phalanx_01.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_01.jpg" alt="Phalanx 1" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_02.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_02.jpg" alt="Phalanx 2" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_03.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_03.jpg" alt="Phalanx 3" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_04.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_04.jpg" alt="Phalanx 4" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_05.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_05.jpg" alt="Phalanx 5" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_06.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_06.jpg" alt="Phalanx 6" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_07.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_07.jpg" alt="Phalanx 7" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_08.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_08.jpg" alt="Phalanx 8" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_09.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_09.jpg" alt="Phalanx 9" loading="lazy"></a></div>
+      </div></section><section class="section section--gray section--serree"><div class="container container--narrow">
+        <h2 class="section-title">How it was made</h2>
+        <ol class="frise frise--courte"><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/en/workflow/#idee">Idea and design questionnaire → design document</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">skill conception-customiser</li></ul>
+              <p>Design interview on 5 October 2026, with Clash of Heroes as the reference for the mechanics only: no name, character or picture taken from it.</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/en/workflow/#code">Code, milestone by milestone</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">Godot 4.7</li></ul>
+              <p>9 milestones on 5 October 2026 for the game, the editors and the Windows build, then visual, interface and rules milestones until 7 October: powers, traits, animations, English version.</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/en/workflow/#assets">Assets: images, voices, sounds, music, video, 3D</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">OpenAI (Codex)</li><li class="puce-outil">Suno</li><li class="puce-outil">ElevenLabs</li><li class="puce-outil">Kenney (CC0)</li></ul>
+              <p>47 images generated by OpenAI&#x27;s image model, 4 Suno music tracks, narrated story panels in French and English, and free Kenney sound effects (not AI).</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/en/workflow/#tests">Testing</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">GUT</li><li class="puce-outil">robot joueur</li></ul>
+              <p>312 automated tests. Each battle of the campaign was simulated 160 to 240 times to set the difficulty, from about 87% wins to 56% against the final boss. The zip was validated on another computer.</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/en/workflow/#publication">Release on itch.io</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">skill itch-godot</li></ul>
+              <p>Version 0.1 on itch.io on 29 November 2026: browser version, Windows zip, metadata sheet, promo images, editor screenshots, a devlog, a trailer and a Short.</p>
+            </div></li></ol>
+      </div></section><section class="section section--serree"><div class="container">
+        <h2 class="section-title">AI usage</h2>
+        <div class="tableau-defile"><table class="tableau-ia tableau-ia--jeu">
+          <thead><tr><th scope="col"></th><th scope="col">Tool</th><th scope="col">AI&#x27;s part</th><th scope="col">My role</th></tr></thead>
+          <tbody><tr><th scope="row">Code</th>
+              <td>Claude Code</td>
+              <td>All the code and the 312 automated tests.</td>
+              <td>I wrote the specification: Clash of Heroes as the reference, and what the editor had to allow. I chose to put the hero on the left and the opponent on the right. I played, my tests led to adjustments, and I asked for features along the way, such as the “Animate” button.</td></tr><tr><th scope="row">Graphics</th>
+              <td>OpenAI (Codex)</td>
+              <td>47 images: troops, commanders, walls, battlefields, story panels, cover.</td>
+              <td>I chose the style, colorful heroic fantasy, and approved the first reference images before the rest was made.</td></tr><tr><th scope="row">Sound</th>
+              <td>Kenney (CC0), ElevenLabs</td>
+              <td>Sound effects: free Kenney packs (not AI). Narrator voice of the story panels: synthetic, designed for ElevenLabs in English.</td>
+              <td>I generated the narrator&#x27;s voice for the story panels, in French and English. The sound effects were chosen without me.</td></tr><tr><th scope="row">Music</th>
+              <td>Suno</td>
+              <td>4 tracks: menu, story panels, battle, boss battle.</td>
+              <td>I generated and picked the 4 tracks myself on Suno.</td></tr><tr><th scope="row">Text</th>
+              <td>Claude Code</td>
+              <td>The story of the campaign, the 8 story panels and the names, in English and French.</td>
+              <td>I proofread and approved the story of “The Salt Crown” and its story panels.</td></tr></tbody>
+        </table></div>
+      </div></section><section class="section section--gray section--serree"><div class="container container--narrow">
+        <h2 class="section-title">The editor</h2>
+        <ul class="liste-editeur"><li>Create troops, heroes and opponents, each with its own army, passive bonus and powers.</li><li>Build whole campaigns: story panels with picture, text and voice, then battles with their armies, battlefield and music.</li><li>Drag and drop your own images and sounds from the file explorer: they are resized for you.</li><li>“Animate” turns a single picture into a small breathing animation.</li><li>“Try” launches a battle right away with the troop or commander you just made, and a power index tells you how strong it is.</li><li>“Play from this step” tests a campaign without touching your own progress.</li></ul>
+        <p class="avertissement">The editor only works in the Windows version (in the browser version it is greyed out).</p>
+        <div class="galerie"><a href="/assets/images/jeux/phalanx/captures_editeur/01_troop_wrench_bots.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/01_troop_wrench_bots.jpg" alt="Phalanx — The editor 1" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/02_troop_sprites_and_sounds.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/02_troop_sprites_and_sounds.jpg" alt="Phalanx — The editor 2" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/03_troop_walker_mech.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/03_troop_walker_mech.jpg" alt="Phalanx — The editor 3" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/04_troop_doom_titan.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/04_troop_doom_titan.jpg" alt="Phalanx — The editor 4" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/05_hero_sprocket.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/05_hero_sprocket.jpg" alt="Phalanx — The editor 5" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/06_opponent_overclock.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/06_opponent_overclock.jpg" alt="Phalanx — The editor 6" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/07_campaign_story_panel.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/07_campaign_story_panel.jpg" alt="Phalanx — The editor 7" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/08_campaign_battle.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/08_campaign_battle.jpg" alt="Phalanx — The editor 8" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/09_campaign_list.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/09_campaign_list.jpg" alt="Phalanx — The editor 9" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/10_story_panel_ingame.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/10_story_panel_ingame.jpg" alt="Phalanx — The editor 10" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/11_battle_start.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/11_battle_start.jpg" alt="Phalanx — The editor 11" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/12_battle_mid.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/12_battle_mid.jpg" alt="Phalanx — The editor 12" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/13_custom_battle.jpg" class="galerie__item" data-galerie="Phalanx — The editor"><img src="/assets/images/jeux/phalanx/captures_editeur/13_custom_battle.jpg" alt="Phalanx — The editor 13" loading="lazy"></a></div>
+      </div></section><section class="section section--serree"><div class="container">
+        <h2 class="section-title">Lessons learned</h2>
+        <div class="lecons"><article class="lecon"><div><h4>Problem</h4><p>In Clash of Heroes, the two armies face each other top and bottom: every troop would need a front view and a back view, and their own animations.</p></div><div><h4>What worked</h4><p>Hero on the left, opponent on the right. Side-view 2D pictures serve both armies with a simple mirror, which keeps the animations simple and the editor easy to feed.</p></div></article><article class="lecon"><div><h4>Problem</h4><p>While balancing, two series of 80 simulated battles gave results 20 points apart: the random draws were not independent.</p></div><div><h4>What worked</h4><p>Mixing the random seeds properly, then redoing the first rounds of tuning, which had been biased.</p></div></article></div>
+      </div></section><section class="section section--dark section--serree"><div class="container container--narrow text-center">
+        <h2 class="section-title">For artists</h2>
+        <p>Phalanx is a good fit for:</p><ul class="puces"><li>troops (idle and charge poses) or commanders (portrait, wall), ready to try in battle right away;</li><li>your own illustrated campaign, told in story panels between its battles;</li><li>the narrator&#x27;s voice or the music of a campaign;</li><li>new battlefields.</li></ul>
+        <p><a href="/en/artists/" class="btn btn--primary">Get in touch</a></p>
       </div></section>
   </main>
   <footer class="footer">

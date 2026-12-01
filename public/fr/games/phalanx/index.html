@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Phalanx — Anja&#x27;s Vibe Workshop</title>
-  <meta name="description" content="Phalanx — Stratégie tactique">
+  <meta name="description" content="Des combats tactiques sur deux grilles face à face, dans l&#x27;esprit de Clash of Heroes. Alignez des soldats de même couleur pour lancer une charge, dressez des murs pour encaisser, et déclenchez le pouvoir de votre commandant au bon moment.">
   <meta property="og:title" content="Phalanx — Anja&#x27;s Vibe Workshop">
-  <meta property="og:description" content="Phalanx — Stratégie tactique">
+  <meta property="og:description" content="Des combats tactiques sur deux grilles face à face, dans l&#x27;esprit de Clash of Heroes. Alignez des soldats de même couleur pour lancer une charge, dressez des murs pour encaisser, et déclenchez le pouvoir de votre commandant au bon moment.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://anjao.netlify.app/assets/images/jeux/phalanx/social.jpg">
   <meta property="og:locale" content="fr_FR">
@@ -56,7 +56,70 @@
         <figcaption class="video__titre">Phalanx — Voir la bande-annonce</figcaption>
       </figure></div>
     </section><section class="section section--serree"><div class="container container--narrow">
-        <div class="todo"><strong>TODO :</strong> page minimale de Phalanx. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l&#x27;IA, leçons, collaborateurs).</div>
+        <h2 class="section-title">Le jeu en bref</h2>
+        <p class="intro">Des combats tactiques sur deux grilles face à face, dans l&#x27;esprit de Clash of Heroes. Alignez des soldats de même couleur pour lancer une charge, dressez des murs pour encaisser, et déclenchez le pouvoir de votre commandant au bon moment.</p><p class="intro">La campagne illustrée « La Couronne de Sel » compte 14 étapes : 6 combats et 8 vignettes racontées. Sur la côte de Salmeyre, deux héritiers se disputent la couronne pendant que pirates et culte des profondeurs profitent de la querelle. Et le jeu est livré avec son éditeur : troupes, héros, adversaires et campagnes entières, sans une ligne de code.</p>
+        <div class="galerie"><a href="/assets/images/jeux/phalanx/captures/phalanx_01.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_01.jpg" alt="Phalanx 1" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_02.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_02.jpg" alt="Phalanx 2" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_03.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_03.jpg" alt="Phalanx 3" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_04.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_04.jpg" alt="Phalanx 4" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_05.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_05.jpg" alt="Phalanx 5" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_06.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_06.jpg" alt="Phalanx 6" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_07.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_07.jpg" alt="Phalanx 7" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_08.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_08.jpg" alt="Phalanx 8" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures/phalanx_09.jpg" class="galerie__item" data-galerie="Phalanx"><img src="/assets/images/jeux/phalanx/captures/phalanx_09.jpg" alt="Phalanx 9" loading="lazy"></a></div>
+      </div></section><section class="section section--gray section--serree"><div class="container container--narrow">
+        <h2 class="section-title">Comment il a été fait</h2>
+        <ol class="frise frise--courte"><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/fr/workflow/#idee">Idée et questionnaire de conception → document de conception</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">skill conception-customiser</li></ul>
+              <p>Entretien de conception le 5 octobre 2026, avec Clash of Heroes comme référence pour la mécanique seulement : aucun nom, personnage ni image repris.</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/fr/workflow/#code">Le code, jalon par jalon</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">Godot 4.7</li></ul>
+              <p>9 jalons le 5 octobre 2026 pour le jeu, les éditeurs et le zip Windows, puis des jalons visuels, d&#x27;interface et de règles jusqu&#x27;au 7 octobre : pouvoirs, traits, animations, version anglaise.</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/fr/workflow/#assets">Les assets : images, voix, sons, musiques, vidéos, 3D</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">OpenAI (Codex)</li><li class="puce-outil">Suno</li><li class="puce-outil">ElevenLabs</li><li class="puce-outil">Kenney (CC0)</li></ul>
+              <p>47 images générées par le modèle d&#x27;images d&#x27;OpenAI, 4 musiques Suno, des vignettes racontées en français et en anglais, et des bruitages gratuits de Kenney (pas d&#x27;IA).</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/fr/workflow/#tests">Les tests</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">GUT</li><li class="puce-outil">robot joueur</li></ul>
+              <p>312 tests automatiques. Chaque combat de la campagne a été simulé 160 à 240 fois pour régler la difficulté, d&#x27;environ 87 % de victoires à 56 % contre le boss final. Le zip a été validé sur un autre ordinateur.</p>
+            </div></li><li class="etape etape--courte">
+            <div class="etape__corps">
+              <h3 class="etape__titre"><a href="/fr/workflow/#publication">La publication sur itch.io</a></h3>
+              <ul class="puces-outils"><li class="puce-outil">skill itch-godot</li></ul>
+              <p>Version 0.1 sur itch.io le 29 novembre 2026 : version navigateur, zip Windows, fiche de métadonnées, images promo, captures de l&#x27;éditeur, un devlog, une bande-annonce et un Short.</p>
+            </div></li></ol>
+      </div></section><section class="section section--serree"><div class="container">
+        <h2 class="section-title">Usage de l&#x27;IA</h2>
+        <div class="tableau-defile"><table class="tableau-ia tableau-ia--jeu">
+          <thead><tr><th scope="col"></th><th scope="col">Outil</th><th scope="col">Part de l&#x27;IA</th><th scope="col">Mon rôle</th></tr></thead>
+          <tbody><tr><th scope="row">Code</th>
+              <td>Claude Code</td>
+              <td>Tout le code et les 312 tests automatiques.</td>
+              <td>J&#x27;ai fixé le cahier des charges : Clash of Heroes comme référence, et ce que l&#x27;éditeur devait permettre. J&#x27;ai choisi de placer le héros à gauche et l&#x27;adversaire à droite. J&#x27;ai joué, mes essais ont amené des réglages, et j&#x27;ai demandé des fonctions en cours de route, comme le bouton « Animer ».</td></tr><tr><th scope="row">Graphismes</th>
+              <td>OpenAI (Codex)</td>
+              <td>47 images : troupes, commandants, murs, champs de bataille, vignettes, couverture.</td>
+              <td>J&#x27;ai choisi le style, une fantasy colorée et héroïque, et validé les premières images de référence avant la suite.</td></tr><tr><th scope="row">Sons</th>
+              <td>Kenney (CC0), ElevenLabs</td>
+              <td>Bruitages : packs gratuits de Kenney (pas d&#x27;IA). Voix du narrateur des vignettes : synthèse vocale, conçue pour ElevenLabs en anglais.</td>
+              <td>J&#x27;ai généré la voix du narrateur des vignettes, en français et en anglais. Les bruitages ont été choisis sans moi.</td></tr><tr><th scope="row">Musique</th>
+              <td>Suno</td>
+              <td>4 musiques : menu, vignettes, combat, combat contre le boss.</td>
+              <td>J&#x27;ai généré et choisi moi-même les 4 musiques sur Suno.</td></tr><tr><th scope="row">Textes</th>
+              <td>Claude Code</td>
+              <td>Le récit de la campagne, les 8 vignettes et les noms, en anglais et en français.</td>
+              <td>J&#x27;ai relu et validé le récit de « La Couronne de Sel » et ses vignettes.</td></tr></tbody>
+        </table></div>
+      </div></section><section class="section section--gray section--serree"><div class="container container--narrow">
+        <h2 class="section-title">L&#x27;éditeur</h2>
+        <ul class="liste-editeur"><li>Créer des troupes, des héros et des adversaires, chacun avec son armée, son bonus passif et ses pouvoirs.</li><li>Construire des campagnes entières : vignettes avec image, texte et voix, puis combats avec leurs armées, leur décor et leur musique.</li><li>Glisser-déposer ses propres images et sons depuis l&#x27;explorateur : ils sont redimensionnés tout seuls.</li><li>« Animer » transforme une image unique en petite animation qui respire.</li><li>« Essayer » lance aussitôt un combat avec la troupe ou le commandant qu&#x27;on vient de créer, et un indice de puissance dit s&#x27;il est fort.</li><li>« Jouer depuis cette étape » teste une campagne sans toucher à sa propre progression.</li></ul>
+        <p class="avertissement">L&#x27;éditeur ne fonctionne que dans la version Windows (il est grisé dans la version navigateur).</p>
+        <div class="galerie"><a href="/assets/images/jeux/phalanx/captures_editeur/01_troop_wrench_bots.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/01_troop_wrench_bots.jpg" alt="Phalanx — L&#x27;éditeur 1" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/02_troop_sprites_and_sounds.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/02_troop_sprites_and_sounds.jpg" alt="Phalanx — L&#x27;éditeur 2" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/03_troop_walker_mech.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/03_troop_walker_mech.jpg" alt="Phalanx — L&#x27;éditeur 3" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/04_troop_doom_titan.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/04_troop_doom_titan.jpg" alt="Phalanx — L&#x27;éditeur 4" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/05_hero_sprocket.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/05_hero_sprocket.jpg" alt="Phalanx — L&#x27;éditeur 5" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/06_opponent_overclock.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/06_opponent_overclock.jpg" alt="Phalanx — L&#x27;éditeur 6" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/07_campaign_story_panel.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/07_campaign_story_panel.jpg" alt="Phalanx — L&#x27;éditeur 7" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/08_campaign_battle.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/08_campaign_battle.jpg" alt="Phalanx — L&#x27;éditeur 8" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/09_campaign_list.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/09_campaign_list.jpg" alt="Phalanx — L&#x27;éditeur 9" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/10_story_panel_ingame.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/10_story_panel_ingame.jpg" alt="Phalanx — L&#x27;éditeur 10" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/11_battle_start.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/11_battle_start.jpg" alt="Phalanx — L&#x27;éditeur 11" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/12_battle_mid.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/12_battle_mid.jpg" alt="Phalanx — L&#x27;éditeur 12" loading="lazy"></a><a href="/assets/images/jeux/phalanx/captures_editeur/13_custom_battle.jpg" class="galerie__item" data-galerie="Phalanx — L&#x27;éditeur"><img src="/assets/images/jeux/phalanx/captures_editeur/13_custom_battle.jpg" alt="Phalanx — L&#x27;éditeur 13" loading="lazy"></a></div>
+      </div></section><section class="section section--serree"><div class="container">
+        <h2 class="section-title">Ce que j&#x27;en ai appris</h2>
+        <div class="lecons"><article class="lecon"><div><h4>Problème</h4><p>Dans Clash of Heroes, les deux armées s&#x27;affrontent en haut et en bas de l&#x27;écran : chaque troupe aurait demandé une vue de face, une vue de dos, et leurs animations.</p></div><div><h4>Ce qui a marché</h4><p>Le héros à gauche, l&#x27;adversaire à droite. Les images 2D de profil servent aux deux armées par simple symétrie : les animations restent simples, et l&#x27;éditeur facile à nourrir.</p></div></article><article class="lecon"><div><h4>Problème</h4><p>Pendant l&#x27;équilibrage, deux séries de 80 combats simulés donnaient des résultats à 20 points d&#x27;écart : les tirages au hasard n&#x27;étaient pas indépendants.</p></div><div><h4>Ce qui a marché</h4><p>Mélanger correctement les graines du hasard, puis refaire les premiers tours de réglage, qui étaient faussés.</p></div></article></div>
+      </div></section><section class="section section--dark section--serree"><div class="container container--narrow text-center">
+        <h2 class="section-title">Pour les artistes</h2>
+        <p>Phalanx se prête à :</p><ul class="puces"><li>des troupes (repos et charge) ou des commandants (portrait, mur), à essayer aussitôt en combat ;</li><li>votre propre campagne illustrée, racontée en vignettes entre ses combats ;</li><li>la voix du narrateur ou les musiques d&#x27;une campagne ;</li><li>de nouveaux champs de bataille.</li></ul>
+        <p><a href="/fr/artists/" class="btn btn--primary">Me contacter</a></p>
       </div></section>
   </main>
   <footer class="footer">

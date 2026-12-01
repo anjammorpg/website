@@ -1,4 +1,44 @@
 {
-  "_lisezmoi": "Devlogs du Journal, du plus récent au plus ancien. Chaque entrée : date (AAAA-MM-JJ), titre {en, fr}, résumé {en, fr}, et lien (un devlog itch.io, par exemple) ou image facultatifs.",
-  "devlogs": []
+  "_lisezmoi": "Devlogs du Journal, du plus récent au plus ancien. Chaque entrée : date (AAAA-MM-JJ), titre {en, fr}, resume {en, fr}, et lien (un devlog itch.io, par exemple) ou image facultatifs.",
+  "devlogs": [
+    {
+      "date": "2026-11-29",
+      "titre": {
+        "en": "Phalanx is now playable in your browser",
+        "fr": "Phalanx se joue maintenant dans le navigateur"
+      },
+      "resume": {
+        "en": "No download needed anymore: click “Run game” on the itch.io page and lead your army in the campaign “The Salt Crown”.",
+        "fr": "Plus besoin de téléchargement : cliquez sur « Run game » sur la page itch.io et menez votre armée dans la campagne « The Salt Crown »."
+      },
+      "lien": "https://anjao.itch.io/phalange/devlog/1822084/phalanx-is-now-playable-in-your-browser",
+      "image": "/assets/images/journal/phalanx_navigateur.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "titre": {
+        "en": "Daedalus is now playable in your browser",
+        "fr": "Daedalus se joue maintenant dans le navigateur"
+      },
+      "resume": {
+        "en": "No download needed anymore: the sci-fi metroidvania now runs straight in the browser. Head down to the silent mining colony of Hespera.",
+        "fr": "Plus besoin de téléchargement : le metroidvania de science-fiction se lance directement dans le navigateur. Descendez dans la colonie minière silencieuse d'Hespera."
+      },
+      "lien": "https://anjao.itch.io/dedale/devlog/1819944/daedalus-is-now-playable-in-your-browser",
+      "image": "/assets/images/journal/daedalus_navigateur.jpg"
+    },
+    {
+      "date": "2026-11-29",
+      "titre": {
+        "en": "HoardHold is now playable in your browser",
+        "fr": "HoardHold se joue maintenant dans le navigateur"
+      },
+      "resume": {
+        "en": "No download needed anymore: play the final boss and defend your hoard against waves of adventurers, straight from your browser.",
+        "fr": "Plus besoin de téléchargement : incarnez le boss final et défendez votre trésor contre des vagues d'aventuriers, directement dans le navigateur."
+      },
+      "lien": "https://anjao.itch.io/dernier-etage/devlog/1817616/hoardhold-is-now-playable-in-your-browser",
+      "image": "/assets/images/journal/hoardhold_navigateur.jpg"
+    }
+  ]
 }

@@ -668,6 +668,19 @@ def page_collaborer(lang: str) -> None:
     page(lang, "artists/thanks/", tr(C["merci_titre"], lang), tr(C["merci_texte"], lang), merci)
 
 
+MOIS = {"en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+        "fr": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]}
+
+
+def date_lisible(date: str, lang: str) -> str:
+    """2026-11-29 → « 29 November 2026 » ou « 29 novembre 2026 »."""
+    try:
+        annee, mois, jour = (int(x) for x in date.split("-"))
+        return f"{jour} {MOIS[lang][mois - 1]} {annee}"
+    except (ValueError, IndexError):
+        return date
+
+
 def page_journal(lang: str) -> None:
     PAGE_COURANTE[0] = "Journal"
     J = SITE["journal"]
@@ -678,7 +691,7 @@ def page_journal(lang: str) -> None:
             titre = f'<a href="{e(d["lien"])}" target="_blank" rel="noopener">{titre}</a>'
         image = f'<img src="{e(d["image"])}" alt="" loading="lazy">' if d.get("image") else ""
         devlogs += f"""<article class="devlog">{image}<div>
-          <p class="devlog__date">{e(d.get('date', ''))}</p><h3>{titre}</h3>{bloc(d.get('resume', ''), lang)}</div></article>"""
+          <p class="devlog__date">{e(date_lisible(d.get('date', ''), lang))}</p><h3>{titre}</h3>{bloc(d.get('resume', ''), lang)}</div></article>"""
     if not devlogs:
         devlogs = todo("TODO : aucun devlog pour l'instant. Lesquels veux-tu publier ici (des devlogs itch.io existants, des articles écrits pour le site) ?", lang)
     videos = "".join(video(v["id"], v["titre"], lang, v["format"]) for v in VIDEOS if v["format"] == "video")
