@@ -1,5 +1,47 @@
 [
   {
+    "id": "IsSDdd-O_FA",
+    "titre": "Scrapjackers – Trailer | Free Arcade Shmup Where You Steal Boss Weapons",
+    "date": "2026-12-01",
+    "format": "video"
+  },
+  {
+    "id": "gsr8csowCWw",
+    "titre": "Scrapjackers – Free Shmup Where You Steal Boss Weapons",
+    "date": "2026-12-01",
+    "format": "short"
+  },
+  {
+    "id": "mmxtmSaP2-w",
+    "titre": "HoardHold – Trailer | Free Game Where You Play the Final Boss",
+    "date": "2026-12-01",
+    "format": "video"
+  },
+  {
+    "id": "PenEfk7wo6E",
+    "titre": "Phalanx – Trailer | Free Tactical Battle Game with a Zero Code Editor",
+    "date": "2026-12-01",
+    "format": "video"
+  },
+  {
+    "id": "3Da50Q9uyeU",
+    "titre": "Glissimo – Trailer | Free Cozy Sliding Puzzle with a Zero Code Editor",
+    "date": "2026-12-01",
+    "format": "video"
+  },
+  {
+    "id": "YM-b5mAsBqw",
+    "titre": "Daedalus – Trailer | Free Pixel-Art Metroidvania with a Zero Code Editor",
+    "date": "2026-12-01",
+    "format": "video"
+  },
+  {
+    "id": "GuzQXa8GB54",
+    "titre": "The Depths – Trailer | Free Dungeon Crawler with a Zero Code Editor",
+    "date": "2026-12-01",
+    "format": "video"
+  },
+  {
     "id": "q-ZNWvYvwyI",
     "titre": "Guildhall – Trailer | Free Guild Management Game with a Zero Code Editor",
     "date": "2026-12-01",
@@ -46,47 +88,5 @@
     "titre": "Guildhall – Free Guild Management Game, Zero Code Editor",
     "date": "2026-12-01",
     "format": "short"
-  },
-  {
-    "id": "Y1GrSxRbpfU",
-    "titre": "Surge – Free Tower Defense, Zero Code Editor",
-    "date": "2026-12-01",
-    "format": "short"
-  },
-  {
-    "id": "twDXol3D1wc",
-    "titre": "Phalanx – Free Tactical Game, Zero Code Editor",
-    "date": "2026-12-01",
-    "format": "short"
-  },
-  {
-    "id": "y0U6Vluosxo",
-    "titre": "Blacktop – Free Neon Beat 'em Up, Zero Code Editor",
-    "date": "2026-12-01",
-    "format": "short"
-  },
-  {
-    "id": "35EAzUw4GxM",
-    "titre": "Phalanx V0.1 Trailer itch.io",
-    "date": "2026-11-29",
-    "format": "video"
-  },
-  {
-    "id": "l_BUEi23urM",
-    "titre": "The Depths V0.1 Trailer itch.io",
-    "date": "2026-11-29",
-    "format": "video"
-  },
-  {
-    "id": "BIOThFVUJ9Y",
-    "titre": "Daedalus V0.1 Trailer itch.io",
-    "date": "2026-11-29",
-    "format": "video"
-  },
-  {
-    "id": "aUpHfB75dbk",
-    "titre": "Guildhall V0.1 Trailer itch.io",
-    "date": "2026-11-29",
-    "format": "video"
   }
 ]
