@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>De l&#x27;idée à la sortie — Anja&#x27;s Vibe Workshop</title>
+  <meta name="description" content="De l&#x27;idée à la sortie">
+  <meta property="og:title" content="De l&#x27;idée à la sortie — Anja&#x27;s Vibe Workshop">
+  <meta property="og:description" content="De l&#x27;idée à la sortie">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://anjao.netlify.app/assets/images/site/bandeau_haut.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="/assets/images/site/favicon.png">
+  <link rel="alternate" hreflang="en" href="/en/workflow/">
+  <link rel="alternate" hreflang="fr" href="/fr/workflow/">
+  <link rel="alternate" hreflang="x-default" href="/en/workflow/">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/atelier.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a href="/fr/" class="header__logo">
+        <img src="/assets/images/site/avatar_robot.jpg" alt="" class="header__avatar" width="36" height="36">
+        <span>Anja&#x27;s Vibe Workshop</span>
+      </a>
+      <nav class="nav">
+        <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <ul class="nav__menu">
+          <li><a href="/fr/" class="nav__link">Accueil</a></li><li><a href="/fr/workflow/" class="nav__link is-active">Méthode</a></li><li><a href="/fr/ai/" class="nav__link">Mon usage de l&#x27;IA</a></li><li><a href="/fr/games/" class="nav__link">Jeux</a></li><li><a href="/fr/suggest/" class="nav__link">Proposer un jeu</a></li><li><a href="/fr/artists/" class="nav__link">Artistes</a></li><li><a href="/fr/journal/" class="nav__link">Journal</a></li>
+          <li class="nav__social">
+            <a href="https://anjao.itch.io/" target="_blank" rel="noopener" class="nav__icon" aria-label="itch.io"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.13 1.338C2.08 1.96 1 3.03 1 4.37v1.263c0 1.12.753 2.265 1.912 2.722 1.327.52 2.486.34 3.4-.1.456-.22.893-.54 1.188-.92.148-.19.277-.4.385-.61.108.21.237.42.385.61.295.38.732.7 1.188.92.914.44 2.073.62 3.4.1C14.017 7.898 14.77 6.753 14.77 5.633V4.37c0-1.34-1.08-2.41-2.13-3.032C11.05.44 9.03 0 7 0S2.95.44 1.338 1.338h1.792zM4 13v6h4v-3c0-1.105.895-2 2-2s2 .895 2 2v3h4v-6H4z"/></svg><span>itch.io</span></a>
+            <a href="https://www.youtube.com/@AnjasVibeWorkshop" target="_blank" rel="noopener" class="nav__icon" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a>
+          </li>
+        </ul>
+        <div class="lang-switcher">
+          <a href="/fr/workflow/" class="lang-switcher__btn is-active" data-lang="fr" hreflang="fr">FR</a>
+          <a href="/en/workflow/" class="lang-switcher__btn" data-lang="en" hreflang="en">EN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-titre"><div class="container"><h1>De l&#x27;idée à la sortie</h1></div></section>
+    <section class="section section--serree">
+      <div class="container container--narrow">
+        <p class="intro">Je n&#x27;ai pas de formation en informatique, mais j&#x27;ai l&#x27;esprit logique et un bon bagage en maths. Dans chaque projet, c&#x27;est moi l&#x27;acteur principal : l&#x27;IA est mon assistant, un assistant extrêmement doué.</p><p class="intro">Un jeu demande environ une semaine jusqu&#x27;à sa version 0.1. Selon le jeu, le modèle y travaille de 4 à 24 heures (environ 7 heures pour Surge). Ma méthode évolue sans cesse : je gagne en précision à mesure que je comprends mieux les modèles d&#x27;IA.</p>
+        <ol class="frise"><li class="etape" id="idee">
+          <span class="etape__numero">1</span>
+          <div class="etape__corps">
+            <h3 class="etape__titre">Idée et questionnaire de conception → document de conception</h3>
+            <ul class="puces-outils" aria-label="Outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">skill gdd-godot</li><li class="puce-outil">skill conception-customiser</li></ul>
+            <div class="etape__colonnes">
+              <div><h4>Ce que fait l&#x27;IA</h4><p>Pose les questions d&#x27;un questionnaire de conception complet, puis rédige le document de conception : règles, ce qui est figé et ce qui est modifiable, modèle de données, jalons.</p></div>
+              <div><h4>Ce que je décide</h4><p>Je choisis le genre et les jeux de référence, je réponds au questionnaire et je décide de ce que le joueur pourra changer dans l&#x27;éditeur. Je laisse à l&#x27;IA les choix de design, de récit et de style, et je tranche quand elle hésite.</p></div>
+            </div>
+            <div class="etape__exemple">
+              <h4>Exemple : <a href="/fr/games/surge/">Surge</a></h4>
+              <p>Entretien de conception le 7 octobre 2026, avec Kingdom Rush comme référence : un cahier des charges complet (ce qui est figé, ce que le joueur peut changer, modèle de données, éditeur, jalons).</p>
+            </div>
+          </div>
+        </li><li class="etape" id="code">
+          <span class="etape__numero">2</span>
+          <div class="etape__corps">
+            <h3 class="etape__titre">Le code, jalon par jalon</h3>
+            <ul class="puces-outils" aria-label="Outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">Godot 4</li></ul>
+            <div class="etape__colonnes">
+              <div><h4>Ce que fait l&#x27;IA</h4><p>Écrit tout le code et les tests automatiques, un jalon à la fois, et tient le journal de chaque décision. Chaque jalon validé devient un commit.</p></div>
+              <div><h4>Ce que je décide</h4><p>Je n&#x27;écris pas de code. J&#x27;essaie chaque jalon et je le valide, puis je décide des jalons à ajouter ou à modifier. Dans Godot, je déplace décor et interface à la souris.</p></div>
+            </div>
+            <div class="etape__exemple">
+              <h4>Exemple : <a href="/fr/games/surge/">Surge</a></h4>
+              <p>13 jalons en deux jours (7 et 8 octobre 2026) : règles du jeu, robot joueur, campagne, les cinq éditeurs, la démo, le zip Windows.</p>
+            </div>
+          </div>
+        </li><li class="etape" id="assets">
+          <span class="etape__numero">3</span>
+          <div class="etape__corps">
+            <h3 class="etape__titre">Les assets : images, voix, sons, musiques, vidéos, 3D</h3>
+            <ul class="puces-outils" aria-label="Outils"><li class="puce-outil">OpenAI (Codex)</li><li class="puce-outil">ElevenLabs</li><li class="puce-outil">Suno</li><li class="puce-outil">Kling</li><li class="puce-outil">Tripo3D</li></ul>
+            <div class="etape__colonnes">
+              <div><h4>Ce que fait l&#x27;IA</h4><p>Génère des images, voix, bruitages, musiques, vidéos et modèles 3D provisoires, puis les intègre au jeu. Les banques de sons et de musiques existantes passent en premier.</p></div>
+              <div><h4>Ce que je décide</h4><p>Je choisis le style au départ, parmi plusieurs propositions, et je fais refaire ce qui ne me plaît pas sur les captures. Je génère et choisis moi-même les musiques sur Suno, et je fixe le budget de chaque service payant.</p></div>
+            </div>
+            <div class="etape__exemple">
+              <h4>Exemple : <a href="/fr/games/surge/">Surge</a></h4>
+              <p>62 images générées par le modèle d&#x27;images d&#x27;OpenAI, 6 musiques Suno et 32 bruitages gratuits de Kenney (pas d&#x27;IA).</p>
+            </div>
+          </div>
+        </li><li class="etape" id="tests">
+          <span class="etape__numero">4</span>
+          <div class="etape__corps">
+            <h3 class="etape__titre">Les tests</h3>
+            <ul class="puces-outils" aria-label="Outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">GUT (tests Godot)</li><li class="puce-outil">robots joueurs</li></ul>
+            <div class="etape__colonnes">
+              <div><h4>Ce que fait l&#x27;IA</h4><p>Lance les tests automatiques, et des robots joueurs qui jouent par les vrais écrans du jeu. Montre des captures avant chaque essai humain.</p></div>
+              <div><h4>Ce que je décide</h4><p>Je joue moi-même, à la manette ou à la souris, avec les vrais visuels et le vrai son. Le ressenti passe d&#x27;abord : les robots ne font que dégrossir l&#x27;équilibrage. Je vérifie la version Windows sur un autre ordinateur sans Godot, et j&#x27;essaie l&#x27;éditeur avec mes propres images.</p></div>
+            </div>
+            <div class="etape__exemple">
+              <h4>Exemple : <a href="/fr/games/surge/">Surge</a></h4>
+              <p>175 tests automatiques. Le robot a joué 60 parties par niveau pour équilibrer la campagne, de très facile (100 % de victoires) à difficile (environ 55 %).</p>
+            </div>
+          </div>
+        </li><li class="etape" id="publication">
+          <span class="etape__numero">5</span>
+          <div class="etape__corps">
+            <h3 class="etape__titre">La publication sur itch.io</h3>
+            <ul class="puces-outils" aria-label="Outils"><li class="puce-outil">Claude Code</li><li class="puce-outil">skill itch-godot</li><li class="puce-outil">Claude in Chrome</li></ul>
+            <div class="etape__colonnes">
+              <div><h4>Ce que fait l&#x27;IA</h4><p>Fabrique la version navigateur et le zip Windows, remplit la fiche de métadonnées itch.io, fait les images promo, les captures, la bande-annonce et les Shorts.</p></div>
+              <div><h4>Ce que je décide</h4><p>Je choisis le nom anglais du jeu parmi plusieurs propositions, je valide couverture, bandeaux, miniatures et bandes-annonces, et je publie la page itch.io et les vidéos. Gemini prépare le découpage des Shorts et des bandes-annonces, et je joue moi-même certaines séquences.</p></div>
+            </div>
+            <div class="etape__exemple">
+              <h4>Exemple : <a href="/fr/games/surge/">Surge</a></h4>
+              <p>Version 0.1 sur itch.io le 29 novembre 2026 : version navigateur, zip Windows, fiche de métadonnées, images promo, captures de l&#x27;éditeur, une bande-annonce et un Short.</p>
+            </div>
+          </div>
+        </li></ol>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__logo">Anja&#x27;s Vibe Workshop</span>
+        <nav class="footer__links"><a href="/fr/" class="footer__link">Accueil</a><a href="/fr/workflow/" class="footer__link">Méthode</a><a href="/fr/ai/" class="footer__link">Mon usage de l&#x27;IA</a><a href="/fr/games/" class="footer__link">Jeux</a><a href="/fr/suggest/" class="footer__link">Proposer un jeu</a><a href="/fr/artists/" class="footer__link">Artistes</a><a href="/fr/journal/" class="footer__link">Journal</a></nav>
+        <div class="footer__social">
+          <a href="https://anjao.itch.io/" target="_blank" rel="noopener" class="footer__social-link" aria-label="itch.io"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.13 1.338C2.08 1.96 1 3.03 1 4.37v1.263c0 1.12.753 2.265 1.912 2.722 1.327.52 2.486.34 3.4-.1.456-.22.893-.54 1.188-.92.148-.19.277-.4.385-.61.108.21.237.42.385.61.295.38.732.7 1.188.92.914.44 2.073.62 3.4.1C14.017 7.898 14.77 6.753 14.77 5.633V4.37c0-1.34-1.08-2.41-2.13-3.032C11.05.44 9.03 0 7 0S2.95.44 1.338 1.338h1.792zM4 13v6h4v-3c0-1.105.895-2 2-2s2 .895 2 2v3h4v-6H4z"/></svg></a>
+          <a href="https://www.youtube.com/@AnjasVibeWorkshop" target="_blank" rel="noopener" class="footer__social-link" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+        </div>
+        <p class="footer__copyright">© 2026 Anja&#x27;s Vibe Workshop — Des jeux faits avec l&#x27;IA comme copilote.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/atelier.js"></script>
+</body>
+</html>

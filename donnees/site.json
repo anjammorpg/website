@@ -1,0 +1,643 @@
+{
+  "_lisezmoi": "Textes communs du site. Chaque texte a sa version \"en\" et \"fr\". Un texte qui commence par \"TODO\" s'affiche comme un bloc à remplir. Après une modification : python -X utf8 construire.py",
+  "nom": "Anja's Vibe Workshop",
+  "adresse": "https://anjao.netlify.app",
+  "annee": "2026",
+  "liens": {
+    "itch": "https://anjao.itch.io/",
+    "youtube": "https://www.youtube.com/@AnjasVibeWorkshop",
+    "youtube_chaine_id": "UCTJZEASdTaLET_q6GQbabfw"
+  },
+  "images": {
+    "_lisezmoi": "Emplacements nommés du haut de page. Remplace les fichiers dans assets/images/site/ en gardant le même nom.",
+    "bandeau_haut": "/assets/images/site/bandeau_haut.jpg",
+    "avatar": "/assets/images/site/avatar_robot.jpg",
+    "favicon": "/assets/images/site/favicon.png"
+  },
+  "toolbox_visible": false,
+  "menu": {
+    "accueil": {
+      "en": "Home",
+      "fr": "Accueil"
+    },
+    "workflow": {
+      "en": "Workflow",
+      "fr": "Méthode"
+    },
+    "ia": {
+      "en": "How I use AI",
+      "fr": "Mon usage de l'IA"
+    },
+    "jeux": {
+      "en": "Games",
+      "fr": "Jeux"
+    },
+    "proposer": {
+      "en": "Suggest a game",
+      "fr": "Proposer un jeu"
+    },
+    "collaborer": {
+      "en": "Artists",
+      "fr": "Artistes"
+    },
+    "journal": {
+      "en": "Journal",
+      "fr": "Journal"
+    },
+    "toolbox": {
+      "en": "Toolbox",
+      "fr": "Boîte à outils"
+    }
+  },
+  "libelles": {
+    "jouer_itch": {
+      "en": "Play on itch.io",
+      "fr": "Jouer sur itch.io"
+    },
+    "bande_annonce": {
+      "en": "Watch the trailer",
+      "fr": "Voir la bande-annonce"
+    },
+    "version": {
+      "en": "Version",
+      "fr": "Version"
+    },
+    "navigateur": {
+      "en": "Browser",
+      "fr": "Navigateur"
+    },
+    "windows": {
+      "en": "Windows",
+      "fr": "Windows"
+    },
+    "ou_jouer": {
+      "en": "Play in",
+      "fr": "Où y jouer"
+    },
+    "avec_editeur": {
+      "en": "Level editor",
+      "fr": "Éditeur"
+    },
+    "a_completer": {
+      "en": "Page in progress",
+      "fr": "Page en cours"
+    },
+    "voir_la_page": {
+      "en": "See the game",
+      "fr": "Voir le jeu"
+    },
+    "tous_les_jeux": {
+      "en": "All games",
+      "fr": "Tous les jeux"
+    },
+    "toutes_les_videos": {
+      "en": "All videos",
+      "fr": "Toutes les vidéos"
+    },
+    "lire_video": {
+      "en": "Play video",
+      "fr": "Lire la vidéo"
+    },
+    "outils": {
+      "en": "Tools",
+      "fr": "Outils"
+    },
+    "ce_que_fait_ia": {
+      "en": "What the AI does",
+      "fr": "Ce que fait l'IA"
+    },
+    "ce_que_je_decide": {
+      "en": "What I decide",
+      "fr": "Ce que je décide"
+    },
+    "exemple": {
+      "en": "Example",
+      "fr": "Exemple"
+    },
+    "outil": {
+      "en": "Tool",
+      "fr": "Outil"
+    },
+    "part_ia": {
+      "en": "AI's part",
+      "fr": "Part de l'IA"
+    },
+    "mon_role": {
+      "en": "My role",
+      "fr": "Mon rôle"
+    },
+    "probleme": {
+      "en": "Problem",
+      "fr": "Problème"
+    },
+    "essai": {
+      "en": "What I tried",
+      "fr": "Ce que j'ai essayé"
+    },
+    "solution": {
+      "en": "What worked",
+      "fr": "Ce qui a marché"
+    },
+    "jeu": {
+      "en": "Game",
+      "fr": "Jeu"
+    },
+    "captures": {
+      "en": "Screenshots",
+      "fr": "Captures"
+    },
+    "aussi": {
+      "en": "Also from the workshop",
+      "fr": "Aussi à l'atelier"
+    },
+    "voir_collaborer": {
+      "en": "Get in touch",
+      "fr": "Me contacter"
+    },
+    "sortie": {
+      "en": "Released",
+      "fr": "Sortie"
+    },
+    "pas_de_contenu": {
+      "en": "Nothing here yet.",
+      "fr": "Rien pour l'instant."
+    },
+    "suite": {
+      "en": "Next step",
+      "fr": "La suite"
+    }
+  },
+  "domaines_ia": {
+    "code": {
+      "en": "Code",
+      "fr": "Code"
+    },
+    "graphismes": {
+      "en": "Graphics",
+      "fr": "Graphismes"
+    },
+    "sons": {
+      "en": "Sound",
+      "fr": "Sons"
+    },
+    "musique": {
+      "en": "Music",
+      "fr": "Musique"
+    },
+    "textes": {
+      "en": "Text",
+      "fr": "Textes"
+    }
+  },
+  "sections_jeu": {
+    "en_bref": {
+      "en": "The game in brief",
+      "fr": "Le jeu en bref"
+    },
+    "fabrication": {
+      "en": "How it was made",
+      "fr": "Comment il a été fait"
+    },
+    "ia": {
+      "en": "AI usage",
+      "fr": "Usage de l'IA"
+    },
+    "editeur": {
+      "en": "The editor",
+      "fr": "L'éditeur"
+    },
+    "editeur_windows": {
+      "en": "The editor only works in the Windows version (in the browser version it is greyed out).",
+      "fr": "L'éditeur ne fonctionne que dans la version Windows (il est grisé dans la version navigateur)."
+    },
+    "lecons": {
+      "en": "Lessons learned",
+      "fr": "Ce que j'en ai appris"
+    },
+    "collaborateurs": {
+      "en": "For artists",
+      "fr": "Pour les artistes"
+    }
+  },
+  "accueil": {
+    "titre_page": {
+      "en": "Anja's Vibe Workshop — games made with AI, behind the scenes",
+      "fr": "Anja's Vibe Workshop — des jeux faits avec l'IA, côté coulisses"
+    },
+    "accroche": {
+      "en": "I design games with AI as a co-pilot. Most of them come with an editor for deep customization: you can bring in your own creations and watch them come to life. Artists are welcome.",
+      "fr": "Je conçois des jeux avec l'IA comme copilote. Ce sont pour la plupart des jeux avec éditeurs, qui permettent une customisation poussée : on peut y mettre ses propres créations et les voir prendre vie. Les artistes sont les bienvenus."
+    },
+    "bouton_workflow": {
+      "en": "See my workflow",
+      "fr": "Voir ma méthode"
+    },
+    "bouton_collaborer": {
+      "en": "Artists",
+      "fr": "Artistes"
+    },
+    "titre_derniere_sortie": {
+      "en": "Latest release",
+      "fr": "Dernière sortie"
+    },
+    "titre_jeux": {
+      "en": "The games",
+      "fr": "Les jeux"
+    },
+    "titre_videos": {
+      "en": "Latest videos",
+      "fr": "Dernières vidéos"
+    }
+  },
+  "workflow": {
+    "titre": {
+      "en": "From idea to release",
+      "fr": "De l'idée à la sortie"
+    },
+    "intro": {
+      "en": "I have no background in computer science, but I have a logical mind and a good grounding in maths. In every project I am the lead: AI is my assistant, an extremely gifted one.\n\nA game takes about a week to reach version 0.1. Depending on the game, the model works on it for 4 to 24 hours (about 7 hours for Surge). My method keeps evolving: the better I understand AI models, the more precise I get.",
+      "fr": "Je n'ai pas de formation en informatique, mais j'ai l'esprit logique et un bon bagage en maths. Dans chaque projet, c'est moi l'acteur principal : l'IA est mon assistant, un assistant extrêmement doué.\n\nUn jeu demande environ une semaine jusqu'à sa version 0.1. Selon le jeu, le modèle y travaille de 4 à 24 heures (environ 7 heures pour Surge). Ma méthode évolue sans cesse : je gagne en précision à mesure que je comprends mieux les modèles d'IA."
+    },
+    "jeu_exemple": "surge",
+    "etapes": [
+      {
+        "id": "idee",
+        "titre": {
+          "en": "Idea and design questionnaire → design document",
+          "fr": "Idée et questionnaire de conception → document de conception"
+        },
+        "outils": [
+          "Claude Code",
+          "skill gdd-godot",
+          "skill conception-customiser"
+        ],
+        "ia": {
+          "en": "Asks the questions of a full design questionnaire, then writes the design document: rules, what is fixed and what can be changed, data model, milestones.",
+          "fr": "Pose les questions d'un questionnaire de conception complet, puis rédige le document de conception : règles, ce qui est figé et ce qui est modifiable, modèle de données, jalons."
+        },
+        "moi": {
+          "en": "I choose the genre and the reference games, answer the questionnaire, and decide what players will be able to change in the editor. I leave design, story and style choices to the AI, and settle things when it hesitates.",
+          "fr": "Je choisis le genre et les jeux de référence, je réponds au questionnaire et je décide de ce que le joueur pourra changer dans l'éditeur. Je laisse à l'IA les choix de design, de récit et de style, et je tranche quand elle hésite."
+        }
+      },
+      {
+        "id": "code",
+        "titre": {
+          "en": "Code, milestone by milestone",
+          "fr": "Le code, jalon par jalon"
+        },
+        "outils": [
+          "Claude Code",
+          "Godot 4"
+        ],
+        "ia": {
+          "en": "Writes all the code and the automated tests, one milestone at a time, and keeps a log of every decision. Each validated milestone becomes one commit.",
+          "fr": "Écrit tout le code et les tests automatiques, un jalon à la fois, et tient le journal de chaque décision. Chaque jalon validé devient un commit."
+        },
+        "moi": {
+          "en": "I don't write code. I play each milestone and validate it, then decide which milestones to add or change. In Godot, I move scenery and interface around with the mouse.",
+          "fr": "Je n'écris pas de code. J'essaie chaque jalon et je le valide, puis je décide des jalons à ajouter ou à modifier. Dans Godot, je déplace décor et interface à la souris."
+        }
+      },
+      {
+        "id": "assets",
+        "titre": {
+          "en": "Assets: images, voices, sounds, music, video, 3D",
+          "fr": "Les assets : images, voix, sons, musiques, vidéos, 3D"
+        },
+        "outils": [
+          "OpenAI (Codex)",
+          "ElevenLabs",
+          "Suno",
+          "Kling",
+          "Tripo3D"
+        ],
+        "ia": {
+          "en": "Generates placeholder images, voices, sound effects, music, videos and 3D models, then fits them into the game. Existing banks of sounds and music are used first.",
+          "fr": "Génère des images, voix, bruitages, musiques, vidéos et modèles 3D provisoires, puis les intègre au jeu. Les banques de sons et de musiques existantes passent en premier."
+        },
+        "moi": {
+          "en": "I choose the style at the start, from several proposals, then have anything I don't like on the screenshots redone. I generate and pick the music myself on Suno, and I set the budget of each paid service.",
+          "fr": "Je choisis le style au départ, parmi plusieurs propositions, et je fais refaire ce qui ne me plaît pas sur les captures. Je génère et choisis moi-même les musiques sur Suno, et je fixe le budget de chaque service payant."
+        }
+      },
+      {
+        "id": "tests",
+        "titre": {
+          "en": "Testing",
+          "fr": "Les tests"
+        },
+        "outils": [
+          "Claude Code",
+          "GUT (tests Godot)",
+          "robots joueurs"
+        ],
+        "ia": {
+          "en": "Runs automated tests, and robot players that play the game through its real screens. Shows screenshots before each human test.",
+          "fr": "Lance les tests automatiques, et des robots joueurs qui jouent par les vrais écrans du jeu. Montre des captures avant chaque essai humain."
+        },
+        "moi": {
+          "en": "I play myself, with a controller or a mouse, with the real visuals and sound. Feel comes first: robots only rough out the balancing. I check the Windows version on another computer without Godot, and I try the editor with my own images.",
+          "fr": "Je joue moi-même, à la manette ou à la souris, avec les vrais visuels et le vrai son. Le ressenti passe d'abord : les robots ne font que dégrossir l'équilibrage. Je vérifie la version Windows sur un autre ordinateur sans Godot, et j'essaie l'éditeur avec mes propres images."
+        }
+      },
+      {
+        "id": "publication",
+        "titre": {
+          "en": "Release on itch.io",
+          "fr": "La publication sur itch.io"
+        },
+        "outils": [
+          "Claude Code",
+          "skill itch-godot",
+          "Claude in Chrome"
+        ],
+        "ia": {
+          "en": "Builds the browser version and the Windows zip, fills in the itch.io metadata sheet, makes the promo images, screenshots, trailer and Shorts.",
+          "fr": "Fabrique la version navigateur et le zip Windows, remplit la fiche de métadonnées itch.io, fait les images promo, les captures, la bande-annonce et les Shorts."
+        },
+        "moi": {
+          "en": "I pick the game's English name from several proposals, approve the cover, banners, thumbnails and trailers, and publish the itch.io page and the videos. Gemini prepares the storyboards of the Shorts and trailers, and I play some sequences myself.",
+          "fr": "Je choisis le nom anglais du jeu parmi plusieurs propositions, je valide couverture, bandeaux, miniatures et bandes-annonces, et je publie la page itch.io et les vidéos. Gemini prépare le découpage des Shorts et des bandes-annonces, et je joue moi-même certaines séquences."
+        }
+      }
+    ]
+  },
+  "ia": {
+    "titre": {
+      "en": "How I use AI",
+      "fr": "Mon usage de l'IA"
+    },
+    "position": {
+      "en": "**How I got here.** I have been making games for a long time, with RPG Maker and Ren'Py, to tell stories and build worlds. Midjourney converted me to AI: in my first game, Corayne, every character comes from it. I then wanted a more advanced engine than Ren'Py, but learning to code well takes time my day job doesn't leave me. Above all, AI gave me that time: I can do alone what would take a team, and see the game very early so I decide on something concrete.\n\n**Real work.** I had to learn how to talk to AI to get convincing results. A pleasant game comes from a lot of thinking and back-and-forth, not from a single request: the “one-shot” AI games you see online are not how I work.\n\n**My rules.** I disclose AI use on every itch.io page and on this site. I never ask an AI to imitate an artist, and I copy no existing game: well-known genres and mechanics, never someone else's name, characters or settings. As long as they contain AI assets, my games stay free.\n\n**AI in the service of artists.** I don't want AI to block artistic creation; I want it to showcase it, right inside the game. Most of my games have an editor: an artist who loves drawing fighters can make them fight in Blacktop.\n\n**What I expect.** My goal is first a personal one: getting better at using AI, for ever more polished games and editors. Everyone is free to do what they like with these projects: replace the placeholders, create content in the editors, discuss the method. And players' feedback matters a lot to move forward.",
+      "fr": "**Comment j'y suis venu.** Je crée des jeux depuis longtemps, avec RPG Maker et Ren'Py, pour raconter des histoires et des univers. Midjourney m'a converti à l'IA : dans mon premier jeu, Corayne, tous les personnages en sont issus. Je voulais ensuite un moteur plus évolué que Ren'Py, mais bien coder demande un temps que mon métier ne me laisse pas. L'IA m'a surtout fait gagner ce temps : je peux faire seul ce qui demanderait une équipe, et voir le jeu très tôt pour décider sur du concret.\n\n**Un vrai travail.** J'ai dû apprendre à communiquer avec l'IA pour obtenir des résultats convaincants. Un jeu agréable naît de beaucoup de réflexion et d'échanges, pas d'une seule demande : les jeux « one shot » qu'on voit passer sur le net ne correspondent pas à ma façon de faire.\n\n**Mes règles.** Je déclare l'usage de l'IA sur chaque page itch.io et sur ce site. Je ne demande jamais d'imiter un artiste et je ne copie aucun jeu existant : des genres et des mécaniques connus, jamais le nom, les personnages ou les décors d'un autre. Tant qu'ils contiennent des assets d'IA, mes jeux restent gratuits.\n\n**L'IA au service des artistes.** Je ne veux pas qu'elle bloque la création artistique, mais qu'elle la mette en valeur, directement en jeu. La plupart de mes jeux ont un éditeur : un artiste qui aime dessiner des combattants peut les faire se battre dans Blacktop.\n\n**Ce que j'en attends.** Mon objectif est d'abord personnel : progresser dans ma façon d'utiliser l'IA, pour des jeux et des éditeurs de plus en plus aboutis. Chacun fait ce qu'il veut de ces projets : remplacer les placeholders, créer du contenu dans les éditeurs, discuter de la méthode. Et le ressenti des joueurs compte beaucoup pour avancer."
+    },
+    "titre_tableau": {
+      "en": "Game by game: what comes from AI, what comes from me",
+      "fr": "Jeu par jeu : ce qui vient de l'IA, ce qui vient de moi"
+    },
+    "note_tableau": {
+      "en": "This table is built from each game's data file.",
+      "fr": "Ce tableau est construit à partir du fichier de données de chaque jeu."
+    }
+  },
+  "jeux": {
+    "titre": {
+      "en": "Games",
+      "fr": "Jeux"
+    },
+    "intro": {
+      "en": "Every game is free on itch.io. Each page tells how it was made.",
+      "fr": "Tous les jeux sont gratuits sur itch.io. Chaque page raconte comment il a été fait."
+    }
+  },
+  "proposer": {
+    "titre": {
+      "en": "Suggest a game",
+      "fr": "Proposer un jeu"
+    },
+    "intro": {
+      "en": "Which game would you like to see made here? Tell me the genre and the idea.",
+      "fr": "Quel jeu aimeriez-vous voir naître ici ? Dites-moi le genre et l'idée."
+    },
+    "texte": {
+      "en": "Every suggestion is read. The ones that inspire me can become a prototype, shown on the channel and in the Journal.",
+      "fr": "Chaque proposition est lue. Celles qui m'inspirent peuvent devenir un prototype, montré sur la chaîne et dans le Journal."
+    },
+    "appel": {
+      "en": "Missing a genre? Suggest the next game.",
+      "fr": "Un genre vous manque ? Proposez le prochain jeu."
+    },
+    "genres": [
+      {
+        "en": "Action",
+        "fr": "Action"
+      },
+      {
+        "en": "Platformer",
+        "fr": "Plateformes"
+      },
+      {
+        "en": "Shooter",
+        "fr": "Tir"
+      },
+      {
+        "en": "Beat 'em up",
+        "fr": "Beat 'em all"
+      },
+      {
+        "en": "Tower defense",
+        "fr": "Tower defense"
+      },
+      {
+        "en": "Strategy",
+        "fr": "Stratégie"
+      },
+      {
+        "en": "Role-playing / dungeon crawler",
+        "fr": "Jeu de rôle / dungeon crawler"
+      },
+      {
+        "en": "Puzzle",
+        "fr": "Puzzle"
+      },
+      {
+        "en": "Management / simulation",
+        "fr": "Gestion / simulation"
+      },
+      {
+        "en": "Incremental / idle",
+        "fr": "Incrémental / idle"
+      },
+      {
+        "en": "Adventure / point and click",
+        "fr": "Aventure / point and click"
+      },
+      {
+        "en": "Visual novel",
+        "fr": "Visual novel"
+      },
+      {
+        "en": "Other",
+        "fr": "Autre"
+      }
+    ],
+    "champ_genre": {
+      "en": "Genre",
+      "fr": "Genre"
+    },
+    "champ_references": {
+      "en": "Games it reminds you of (optional)",
+      "fr": "Jeux auxquels il fait penser (facultatif)"
+    },
+    "exemple_references": {
+      "en": "e.g. Kingdom Rush, Into the Breach",
+      "fr": "ex. Kingdom Rush, Into the Breach"
+    },
+    "champ_idee": {
+      "en": "Your idea",
+      "fr": "Votre idée"
+    },
+    "champ_editeur": {
+      "en": "I'd like it to come with an editor, to create my own content",
+      "fr": "J'aimerais qu'il ait un éditeur, pour créer mon propre contenu"
+    },
+    "champ_pseudo": {
+      "en": "Name or nickname (optional, for a credit)",
+      "fr": "Nom ou pseudo (facultatif, pour un crédit)"
+    },
+    "champ_email": {
+      "en": "Email (optional, if you'd like an answer)",
+      "fr": "E-mail (facultatif, si vous voulez une réponse)"
+    },
+    "envoyer": {
+      "en": "Send my idea",
+      "fr": "Envoyer mon idée"
+    },
+    "merci_titre": {
+      "en": "Thank you!",
+      "fr": "Merci !"
+    },
+    "merci_texte": {
+      "en": "Your idea has been sent.",
+      "fr": "Votre idée est bien partie."
+    },
+    "retour": {
+      "en": "Back to the games",
+      "fr": "Retour aux jeux"
+    }
+  },
+  "collaborer": {
+    "titre": {
+      "en": "Artists",
+      "fr": "Artistes"
+    },
+    "intro": {
+      "en": "A page to make artists known: your work, brought to life in a real game and shown to the workshop's audience.",
+      "fr": "Une page pour faire connaître des artistes : votre travail, mis en scène dans un vrai jeu et montré au public de l'atelier."
+    },
+    "titre_cherche": {
+      "en": "What it can bring you",
+      "fr": "Ce que ça peut vous apporter"
+    },
+    "cherche": {
+      "fr": "La plupart de mes jeux ont un éditeur sans code : vos personnages, vos décors ou vos musiques peuvent y prendre vie, sans une ligne de code.\n- **Voir votre travail jouable** : vos combattants qui se battent dans Blacktop, vos héros qui défendent une plage dans Surge…\n- **Le faire connaître** : présenté sur ce site, sur la page itch.io du jeu et dans un Short ou une vidéo de la chaîne, avec votre nom et un lien vers votre portfolio.\n- **Signer une création** : un pack d'assets intégré au jeu officiel, ou une campagne complète livrée avec le jeu sous votre nom.\n- **À votre rythme** : libre et sans engagement, autant ou aussi peu que vous voulez.\n\nPour les dessinateurs et illustrateurs, les pixel artists, les musiciens et sound designers, et les créateurs de niveaux et de campagnes. Seuls les travaux tout public (SFW) sont montrés.",
+      "en": "Most of my games come with a no-code editor: your characters, settings or music can come to life in them, without a line of code.\n- **See your work playable**: your fighters brawling in Blacktop, your heroes defending a beach in Surge…\n- **Get it known**: featured on this site, on the game's itch.io page and in a Short or a video on the channel, with your name and a link to your portfolio.\n- **Sign a creation**: an asset pack added to the official game, or a full campaign shipped with the game under your name.\n- **At your own pace**: free-form, no commitment, as much or as little as you like.\n\nFor illustrators, pixel artists, musicians and sound designers, and level and campaign creators. Only safe-for-work (SFW) pieces are shown."
+    },
+    "titre_engagements": {
+      "en": "My commitments",
+      "fr": "Mes engagements"
+    },
+    "engagements": [
+      {
+        "titre": {
+          "en": "AI is for prototyping",
+          "fr": "L'IA sert à prototyper"
+        },
+        "texte": {
+          "en": "AI images and sounds are placeholders. They exist so the game can be played and tested; an artist can replace them.",
+          "fr": "Les images et les sons faits par l'IA sont des placeholders. Ils servent à jouer et tester le jeu ; un artiste peut les remplacer."
+        }
+      },
+      {
+        "titre": {
+          "en": "You are credited everywhere",
+          "fr": "Vous êtes crédité partout"
+        },
+        "texte": {
+          "en": "On this site, on the game's itch.io page and in the game itself.",
+          "fr": "Sur ce site, sur la page itch.io du jeu et dans le jeu lui-même."
+        }
+      },
+      {
+        "titre": {
+          "en": "Your work never feeds an AI",
+          "fr": "Votre travail ne nourrit jamais une IA"
+        },
+        "texte": {
+          "en": "Your work is never given to an AI, neither to train it nor as a reference to imitate.",
+          "fr": "Votre travail n'est jamais donné à une IA, ni pour l'entraîner, ni comme modèle à imiter."
+        }
+      }
+    ],
+    "titre_conditions": {
+      "en": "The terms, plainly",
+      "fr": "Les conditions, franchement"
+    },
+    "conditions": {
+      "fr": "Mes jeux sont gratuits et ne rapportent rien : je ne peux pas vous payer pour l'instant.\n- Vous restez propriétaire de votre travail et pouvez le réutiliser ailleurs.\n- Vous pouvez demander son retrait des jeux à tout moment.\n- Si un jeu devient payant, on en reparle avant : rien ne passe en payant avec votre travail sans un accord écrit.",
+      "en": "My games are free and earn nothing: I can't pay you for now.\n- You keep ownership of your work and can reuse it elsewhere.\n- You can ask for it to be removed from the games at any time.\n- If a game ever becomes paid, we talk first: nothing with your work goes paid without a written agreement."
+    },
+    "titre_formulaire": {
+      "en": "Write to me",
+      "fr": "M'écrire"
+    },
+    "champ_nom": {
+      "en": "Name",
+      "fr": "Nom"
+    },
+    "champ_email": {
+      "en": "Email",
+      "fr": "E-mail"
+    },
+    "champ_portfolio": {
+      "en": "Portfolio (link)",
+      "fr": "Portfolio (lien)"
+    },
+    "champ_jeu": {
+      "en": "Which game interests you?",
+      "fr": "Quel jeu vous intéresse ?"
+    },
+    "choix_aucun": {
+      "en": "Not sure yet / any",
+      "fr": "Je ne sais pas encore / n'importe lequel"
+    },
+    "champ_message": {
+      "en": "Message",
+      "fr": "Message"
+    },
+    "envoyer": {
+      "en": "Send",
+      "fr": "Envoyer"
+    },
+    "merci_titre": {
+      "en": "Thank you!",
+      "fr": "Merci !"
+    },
+    "merci_texte": {
+      "en": "Your message has been sent. I'll get back to you by email.",
+      "fr": "Votre message est bien parti. Je vous réponds par e-mail."
+    },
+    "retour": {
+      "en": "Back to the site",
+      "fr": "Retour au site"
+    }
+  },
+  "journal": {
+    "titre": {
+      "en": "Journal",
+      "fr": "Journal"
+    },
+    "titre_devlogs": {
+      "en": "Devlogs",
+      "fr": "Devlogs"
+    },
+    "titre_videos": {
+      "en": "Videos",
+      "fr": "Vidéos"
+    }
+  },
+  "toolbox": {
+    "titre": {
+      "en": "Toolbox",
+      "fr": "Boîte à outils"
+    },
+    "intro": "TODO : page cachée pour l'instant. Quels modèles de fiches ou quelles skills veux-tu partager ?"
+  },
+  "pied": {
+    "droits": {
+      "en": "Games made with AI as a co-pilot.",
+      "fr": "Des jeux faits avec l'IA comme copilote."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "daedalus",
+  "statut": "a_completer",
+  "titre": "Daedalus",
+  "nom_projet": "Dédale",
+  "ordre": 5,
+  "genre": {
+    "en": "Pixel-art metroidvania",
+    "fr": "Metroidvania en pixel art"
+  },
+  "genre_itch": "Platformer",
+  "version": "0.1",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/dedale",
+    "bande_annonce": "BIOThFVUJ9Y",
+    "short": "sPKTUPBGpsM"
+  },
+  "a_completer": "TODO : page minimale de Daedalus. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

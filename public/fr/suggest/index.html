@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposer un jeu — Anja&#x27;s Vibe Workshop</title>
+  <meta name="description" content="Quel jeu aimeriez-vous voir naître ici ? Dites-moi le genre et l&#x27;idée.">
+  <meta property="og:title" content="Proposer un jeu — Anja&#x27;s Vibe Workshop">
+  <meta property="og:description" content="Quel jeu aimeriez-vous voir naître ici ? Dites-moi le genre et l&#x27;idée.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://anjao.netlify.app/assets/images/site/bandeau_haut.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="/assets/images/site/favicon.png">
+  <link rel="alternate" hreflang="en" href="/en/suggest/">
+  <link rel="alternate" hreflang="fr" href="/fr/suggest/">
+  <link rel="alternate" hreflang="x-default" href="/en/suggest/">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/atelier.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a href="/fr/" class="header__logo">
+        <img src="/assets/images/site/avatar_robot.jpg" alt="" class="header__avatar" width="36" height="36">
+        <span>Anja&#x27;s Vibe Workshop</span>
+      </a>
+      <nav class="nav">
+        <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <ul class="nav__menu">
+          <li><a href="/fr/" class="nav__link">Accueil</a></li><li><a href="/fr/workflow/" class="nav__link">Méthode</a></li><li><a href="/fr/ai/" class="nav__link">Mon usage de l&#x27;IA</a></li><li><a href="/fr/games/" class="nav__link">Jeux</a></li><li><a href="/fr/suggest/" class="nav__link is-active">Proposer un jeu</a></li><li><a href="/fr/artists/" class="nav__link">Artistes</a></li><li><a href="/fr/journal/" class="nav__link">Journal</a></li>
+          <li class="nav__social">
+            <a href="https://anjao.itch.io/" target="_blank" rel="noopener" class="nav__icon" aria-label="itch.io"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.13 1.338C2.08 1.96 1 3.03 1 4.37v1.263c0 1.12.753 2.265 1.912 2.722 1.327.52 2.486.34 3.4-.1.456-.22.893-.54 1.188-.92.148-.19.277-.4.385-.61.108.21.237.42.385.61.295.38.732.7 1.188.92.914.44 2.073.62 3.4.1C14.017 7.898 14.77 6.753 14.77 5.633V4.37c0-1.34-1.08-2.41-2.13-3.032C11.05.44 9.03 0 7 0S2.95.44 1.338 1.338h1.792zM4 13v6h4v-3c0-1.105.895-2 2-2s2 .895 2 2v3h4v-6H4z"/></svg><span>itch.io</span></a>
+            <a href="https://www.youtube.com/@AnjasVibeWorkshop" target="_blank" rel="noopener" class="nav__icon" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg><span>YouTube</span></a>
+          </li>
+        </ul>
+        <div class="lang-switcher">
+          <a href="/fr/suggest/" class="lang-switcher__btn is-active" data-lang="fr" hreflang="fr">FR</a>
+          <a href="/en/suggest/" class="lang-switcher__btn" data-lang="en" hreflang="en">EN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-titre"><div class="container"><h1>Proposer un jeu</h1>
+      <p>Quel jeu aimeriez-vous voir naître ici ? Dites-moi le genre et l&#x27;idée.</p></div></section>
+    <section class="section section--serree">
+      <div class="container container--narrow">
+        <p>Chaque proposition est lue. Celles qui m&#x27;inspirent peuvent devenir un prototype, montré sur la chaîne et dans le Journal.</p>
+        <form name="proposition" method="POST" action="/fr/suggest/thanks/" data-netlify="true" netlify-honeypot="champ-piege" class="formulaire">
+          <input type="hidden" name="form-name" value="proposition">
+          <input type="hidden" name="langue" value="fr">
+          <p class="piege" aria-hidden="true"><label>Ne pas remplir : <input name="champ-piege" tabindex="-1" autocomplete="off"></label></p>
+          <label>Genre<select name="genre" required><option value="">—</option><option value="Action">Action</option><option value="Platformer">Plateformes</option><option value="Shooter">Tir</option><option value="Beat &#x27;em up">Beat &#x27;em all</option><option value="Tower defense">Tower defense</option><option value="Strategy">Stratégie</option><option value="Role-playing / dungeon crawler">Jeu de rôle / dungeon crawler</option><option value="Puzzle">Puzzle</option><option value="Management / simulation">Gestion / simulation</option><option value="Incremental / idle">Incrémental / idle</option><option value="Adventure / point and click">Aventure / point and click</option><option value="Visual novel">Visual novel</option><option value="Other">Autre</option></select></label>
+          <label>Jeux auxquels il fait penser (facultatif)<input type="text" name="references" placeholder="ex. Kingdom Rush, Into the Breach"></label>
+          <label>Votre idée<textarea name="idee" rows="6" required></textarea></label>
+          <label class="case"><input type="checkbox" name="editeur" value="oui"> J&#x27;aimerais qu&#x27;il ait un éditeur, pour créer mon propre contenu</label>
+          <label>Nom ou pseudo (facultatif, pour un crédit)<input type="text" name="pseudo" autocomplete="nickname"></label>
+          <label>E-mail (facultatif, si vous voulez une réponse)<input type="email" name="email" autocomplete="email"></label>
+          <button type="submit" class="btn btn--primary btn--large">Envoyer mon idée</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__logo">Anja&#x27;s Vibe Workshop</span>
+        <nav class="footer__links"><a href="/fr/" class="footer__link">Accueil</a><a href="/fr/workflow/" class="footer__link">Méthode</a><a href="/fr/ai/" class="footer__link">Mon usage de l&#x27;IA</a><a href="/fr/games/" class="footer__link">Jeux</a><a href="/fr/suggest/" class="footer__link">Proposer un jeu</a><a href="/fr/artists/" class="footer__link">Artistes</a><a href="/fr/journal/" class="footer__link">Journal</a></nav>
+        <div class="footer__social">
+          <a href="https://anjao.itch.io/" target="_blank" rel="noopener" class="footer__social-link" aria-label="itch.io"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.13 1.338C2.08 1.96 1 3.03 1 4.37v1.263c0 1.12.753 2.265 1.912 2.722 1.327.52 2.486.34 3.4-.1.456-.22.893-.54 1.188-.92.148-.19.277-.4.385-.61.108.21.237.42.385.61.295.38.732.7 1.188.92.914.44 2.073.62 3.4.1C14.017 7.898 14.77 6.753 14.77 5.633V4.37c0-1.34-1.08-2.41-2.13-3.032C11.05.44 9.03 0 7 0S2.95.44 1.338 1.338h1.792zM4 13v6h4v-3c0-1.105.895-2 2-2s2 .895 2 2v3h4v-6H4z"/></svg></a>
+          <a href="https://www.youtube.com/@AnjasVibeWorkshop" target="_blank" rel="noopener" class="footer__social-link" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+        </div>
+        <p class="footer__copyright">© 2026 Anja&#x27;s Vibe Workshop — Des jeux faits avec l&#x27;IA comme copilote.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/atelier.js"></script>
+</body>
+</html>

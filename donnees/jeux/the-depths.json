@@ -1,0 +1,25 @@
+{
+  "id": "the-depths",
+  "statut": "a_completer",
+  "titre": "The Depths",
+  "nom_projet": "Tréfonds",
+  "ordre": 6,
+  "genre": {
+    "en": "Dungeon crawler",
+    "fr": "Dungeon crawler"
+  },
+  "genre_itch": "Role Playing",
+  "version": "0.1",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/trefonds",
+    "bande_annonce": "l_BUEi23urM",
+    "short": "vAD7m9HZw0Y"
+  },
+  "a_completer": "TODO : page minimale de The Depths. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

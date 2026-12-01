@@ -1,0 +1,25 @@
+{
+  "id": "shatterburst",
+  "statut": "a_completer",
+  "titre": "Shatterburst",
+  "nom_projet": "Fracas",
+  "ordre": 10,
+  "genre": {
+    "en": "Action",
+    "fr": "Action"
+  },
+  "genre_itch": "Action",
+  "version": "0.1",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": false,
+  "liens": {
+    "itch": "https://anjao.itch.io/fracas",
+    "bande_annonce": "",
+    "short": ""
+  },
+  "a_completer": "TODO : page minimale de Shatterburst. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

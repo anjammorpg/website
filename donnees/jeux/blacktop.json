@@ -1,0 +1,25 @@
+{
+  "id": "blacktop",
+  "statut": "a_completer",
+  "titre": "Blacktop",
+  "nom_projet": "Bitume",
+  "ordre": 3,
+  "genre": {
+    "en": "Neon beat 'em up",
+    "fr": "Beat 'em all néon"
+  },
+  "genre_itch": "Action",
+  "version": "",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/bitume",
+    "bande_annonce": "LXeTmPZ1PWE",
+    "short": "y0U6Vluosxo"
+  },
+  "a_completer": "TODO : page minimale de Blacktop. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

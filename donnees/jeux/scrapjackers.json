@@ -1,0 +1,25 @@
+{
+  "id": "scrapjackers",
+  "statut": "a_completer",
+  "titre": "Scrapjackers",
+  "nom_projet": "Ferrailleurs",
+  "ordre": 9,
+  "genre": {
+    "en": "Shooter",
+    "fr": "Shooter"
+  },
+  "genre_itch": "Shooter",
+  "version": "",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": false,
+  "liens": {
+    "itch": "https://anjao.itch.io/ferrailleurs",
+    "bande_annonce": "",
+    "short": ""
+  },
+  "a_completer": "TODO : page minimale de Scrapjackers. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

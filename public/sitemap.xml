@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://anjao.netlify.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/workflow/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/workflow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/workflow/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/workflow/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/workflow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/workflow/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/ai/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/ai/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/ai/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/ai/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/surge/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/surge/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/surge/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/surge/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/surge/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/surge/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/phalanx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/phalanx/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/phalanx/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/phalanx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/phalanx/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/phalanx/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/blacktop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/blacktop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/blacktop/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/blacktop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/blacktop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/blacktop/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/glissimo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/glissimo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/glissimo/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/glissimo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/glissimo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/glissimo/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/daedalus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/daedalus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/daedalus/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/daedalus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/daedalus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/daedalus/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/the-depths/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/the-depths/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/the-depths/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/the-depths/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/the-depths/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/the-depths/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/guildhall/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/guildhall/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/guildhall/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/guildhall/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/guildhall/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/guildhall/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/hoardhold/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/hoardhold/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/hoardhold/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/hoardhold/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/hoardhold/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/hoardhold/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/scrapjackers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/scrapjackers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/scrapjackers/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/scrapjackers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/scrapjackers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/scrapjackers/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/shatterburst/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/shatterburst/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/shatterburst/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/shatterburst/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/shatterburst/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/shatterburst/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/suggest/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/suggest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/suggest/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/suggest/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/suggest/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/suggest/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/artists/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/artists/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/artists/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/artists/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/artists/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/artists/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/journal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/journal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/journal/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/journal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/journal/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/journal/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/projects/corayne.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/projects/corayne.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/projects/corayne.html"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/projects/corayne.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/projects/corayne.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/projects/corayne.html"/>
+  </url>
+</urlset>

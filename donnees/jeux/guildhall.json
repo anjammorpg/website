@@ -1,0 +1,25 @@
+{
+  "id": "guildhall",
+  "statut": "a_completer",
+  "titre": "Guildhall",
+  "nom_projet": "Comptoir",
+  "ordre": 7,
+  "genre": {
+    "en": "Guild management",
+    "fr": "Gestion de guilde"
+  },
+  "genre_itch": "Simulation",
+  "version": "0.1",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/comptoir",
+    "bande_annonce": "q-ZNWvYvwyI",
+    "short": "dBocXhTTrAo"
+  },
+  "a_completer": "TODO : page minimale de Guildhall. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

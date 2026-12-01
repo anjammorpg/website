@@ -1,0 +1,25 @@
+{
+  "id": "hoardhold",
+  "statut": "a_completer",
+  "titre": "HoardHold",
+  "nom_projet": "Dernier Étage",
+  "ordre": 8,
+  "genre": {
+    "en": "Action: you play the final boss",
+    "fr": "Action : on joue le boss final"
+  },
+  "genre_itch": "Action",
+  "version": "",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": false,
+  "liens": {
+    "itch": "https://anjao.itch.io/dernier-etage",
+    "bande_annonce": "",
+    "short": "wy43M_1u9Fg"
+  },
+  "a_completer": "TODO : page minimale de HoardHold. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

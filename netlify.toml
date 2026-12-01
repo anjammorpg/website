@@ -1,5 +1,49 @@
+# Le site est construit sur le PC par construire.py, puis commité :
+# Netlify publie le dossier public/ tel quel, sans rien construire.
 [build]
-  publish = "."
+  publish = "public"
+  command = ""
+
+# Anciennes pages retirées lors de la refonte « atelier » (décembre 2026)
+[[redirects]]
+  from = "/en/projects/project-scifi.html"
+  to = "/en/games/"
+  status = 301
+
+[[redirects]]
+  from = "/en/projects/gamebooks.html"
+  to = "/en/games/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/projects/project-scifi.html"
+  to = "/fr/games/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/projects/gamebooks.html"
+  to = "/fr/games/"
+  status = 301
+
+[[redirects]]
+  from = "/en/collaborate/*"
+  to = "/en/artists/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/fr/collaborate/*"
+  to = "/fr/artists/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/en/blog/*"
+  to = "/en/journal/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/blog/*"
+  to = "/fr/journal/"
+  status = 301
 
 # Language-based redirects
 [[redirects]]

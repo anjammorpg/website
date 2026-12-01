@@ -1,0 +1,25 @@
+{
+  "id": "phalanx",
+  "statut": "a_completer",
+  "titre": "Phalanx",
+  "nom_projet": "Phalange",
+  "ordre": 2,
+  "genre": {
+    "en": "Tactical strategy",
+    "fr": "Stratégie tactique"
+  },
+  "genre_itch": "Strategy",
+  "version": "0.1",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/phalange",
+    "bande_annonce": "35EAzUw4GxM",
+    "short": "twDXol3D1wc"
+  },
+  "a_completer": "TODO : page minimale de Phalanx. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}

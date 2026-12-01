@@ -1,0 +1,25 @@
+{
+  "id": "glissimo",
+  "statut": "a_completer",
+  "titre": "Glissimo",
+  "nom_projet": "Glissimo",
+  "ordre": 4,
+  "genre": {
+    "en": "Cozy sliding puzzle",
+    "fr": "Puzzle de glisse"
+  },
+  "genre_itch": "Puzzle",
+  "version": "0.1",
+  "date_sortie": "",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/glissimo",
+    "bande_annonce": "3JxDz-na1aA",
+    "short": "R3qE47f3Kgo"
+  },
+  "a_completer": "TODO : page minimale de Glissimo. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+}
