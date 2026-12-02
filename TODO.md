@@ -4,10 +4,6 @@ Liste fabriquée par `construire.py` à chaque construction : chaque ligne est u
 Remplace le texte qui commence par « TODO » dans le fichier indiqué, puis relance la construction.
 
 
-## Page du jeu Scrapjackers
-
-- [ ] page minimale de Scrapjackers. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs).
-
 ## Page du jeu Shatterburst
 
 - [ ] page minimale de Shatterburst. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs).

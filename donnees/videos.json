@@ -1,5 +1,17 @@
 [
   {
+    "id": "aWNdoAsCWeM",
+    "titre": "ShatterBurst – Trailer | Free Brick-Breaker That Turns Into Pure Chaos",
+    "date": "2026-12-01",
+    "format": "video"
+  },
+  {
+    "id": "kkmjAsvUFMY",
+    "titre": "ShatterBurst – Free Brick-Breaker That Turns Into Pure Chaos",
+    "date": "2026-12-01",
+    "format": "short"
+  },
+  {
     "id": "IsSDdd-O_FA",
     "titre": "Scrapjackers – Trailer | Free Arcade Shmup Where You Steal Boss Weapons",
     "date": "2026-12-01",
@@ -74,18 +86,6 @@
   {
     "id": "sPKTUPBGpsM",
     "titre": "Daedalus – Free Pixel-Art Metroidvania, Zero Code Editor",
-    "date": "2026-12-01",
-    "format": "short"
-  },
-  {
-    "id": "vAD7m9HZw0Y",
-    "titre": "The Depths – Free Dungeon Crawler, Zero Code Editor",
-    "date": "2026-12-01",
-    "format": "short"
-  },
-  {
-    "id": "dBocXhTTrAo",
-    "titre": "Guildhall – Free Guild Management Game, Zero Code Editor",
     "date": "2026-12-01",
     "format": "short"
   }
