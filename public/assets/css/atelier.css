@@ -593,3 +593,43 @@ p + p { margin-top: var(--spacing-md); }
 }
 .page-atelier .page-titre h1 { text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); }
 .page-atelier .page-titre p { color: #e9e4d6; }
+
+/* ---------- Embellissements (décembre 2026) ---------- */
+/* Titres de section : un filet doré avec un losange au centre, comme une enseigne. */
+.page-atelier .section-title::after {
+  width: 120px;
+  height: 12px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12'%3E%3Cpath d='M0 6H48M72 6H120' stroke='%23c9a227' stroke-width='2'/%3E%3Cpath d='M60 1L65 6L60 11L55 6Z' fill='%23c9a227'/%3E%3Ccircle cx='50' cy='6' r='1.5' fill='%23c9a227'/%3E%3Ccircle cx='70' cy='6' r='1.5' fill='%23c9a227'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* Cartes de jeu : l'image s'avance un peu, un liseré doré au survol. */
+.carte-jeu { outline: 2px solid transparent; outline-offset: -2px; transition: transform var(--transition-base), box-shadow var(--transition-base), outline-color var(--transition-base); }
+.carte-jeu__image { transition: transform 0.4s ease; }
+.carte-jeu:hover { outline-color: var(--color-accent); }
+.carte-jeu:hover .carte-jeu__image { transform: scale(1.04); }
+.carte-jeu__lien { overflow: hidden; }
+
+/* Formulaires : posés sur une fiche, comme une feuille sur l'établi. */
+.page-atelier .formulaire {
+  background: #fff;
+  padding: var(--spacing-xl);
+  border-radius: var(--border-radius-lg);
+  border-top: 4px solid var(--color-accent);
+  box-shadow: 0 10px 30px rgba(60, 40, 10, 0.10);
+}
+.page-atelier .formulaire input, .page-atelier .formulaire select, .page-atelier .formulaire textarea {
+  background: var(--papier);
+  border-color: #e2d8c3;
+}
+.page-atelier .formulaire input:focus, .page-atelier .formulaire select:focus, .page-atelier .formulaire textarea:focus {
+  background: #fff;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.25);
+  outline: none;
+}
+
+/* En-tête : un fil doré sous la barre. Pied de page : le robot de l'atelier. */
+.page-atelier .header, .page-jeu .header { border-bottom: 1px solid rgba(201, 162, 39, 0.45); }
+.footer { border-top: 1px solid rgba(201, 162, 39, 0.45); }
+.footer__logo { display: inline-flex; align-items: center; gap: var(--spacing-sm); }
+.footer__avatar { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--color-accent); object-fit: cover; }

@@ -176,7 +176,7 @@ def pied(lang: str) -> str:
     return f"""<footer class="footer">
     <div class="container">
       <div class="footer__inner">
-        <span class="footer__logo">{e(SITE['nom'])}</span>
+        <span class="footer__logo"><img src="{SITE['images']['avatar']}" alt="" class="footer__avatar" width="44" height="44">{e(SITE['nom'])}</span>
         <nav class="footer__links">{liens}</nav>
         <div class="footer__social">
           <a href="{SITE['liens']['itch']}" target="_blank" rel="noopener" class="footer__social-link" aria-label="itch.io">{ICONE_ITCH}</a>
@@ -347,7 +347,7 @@ def page_accueil(lang: str) -> None:
     # (sans JavaScript, les trois premiers restent affichés).
     au_hasard = [j for j in JEUX if not sorties or j["id"] != sorties[0]["id"]]
     cartes = "".join(carte_jeu(j, lang) for j in au_hasard)
-    dernieres = VIDEOS[:3]
+    dernieres = [v for v in VIDEOS if v["format"] == "video"][:3]
     videos = "".join(video(v["id"], v["titre"], lang, "video") for v in dernieres)
     contenu = f"""    <section class="hero hero--atelier" style="background-image:url('{SITE['images']['bandeau_haut']}')">
       <div class="hero__content">
