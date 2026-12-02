@@ -452,7 +452,7 @@ def page_jeux(lang: str) -> None:
     <section class="section section--serree">
       <div class="container">
         {todo(J['intro_todo'], lang) if est_todo(J.get('intro_todo', '')) else ''}
-        <div class="grille-jeux grille-jeux--hasard" data-hasard="3">{cartes}</div>
+        <div class="grille-jeux">{cartes}</div>
         <div class="appel">
           <p>{e(tr(SITE['proposer']['appel'], lang))}</p>
           <a href="{url(lang, 'suggest/')}" class="btn btn--primary">{e(tr(SITE['menu']['proposer'], lang))}</a>
