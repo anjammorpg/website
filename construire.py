@@ -212,7 +212,7 @@ def page(lang: str, chemin: str, titre: str, description: str, contenu: str,
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/atelier.css">{style}
 </head>
-<body{body}>
+<body{body or ' class="page-atelier"'}>
   {entete(lang, chemin)}
   <main>
 {contenu}

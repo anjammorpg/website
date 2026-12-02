@@ -576,3 +576,20 @@ p + p { margin-top: var(--spacing-md); }
 .relancer-des--roule svg { animation: des-roulent 0.45s ease-out; }
 @keyframes des-roulent { 0% { transform: rotate(0); } 60% { transform: rotate(200deg) scale(0.9); } 100% { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .relancer-des--roule svg { animation: none; } }
+
+/* ---------- Pages de l'atelier (tout sauf les pages de jeu et Corayne) ----------
+   Papier chaud au lieu du blanc pur, sections grises en beige ; bandeaux de titre peints
+   avec l'image de l'atelier de l'accueil. */
+.page-atelier {
+  --papier: #faf7f0;
+  --color-bg-light: #f1eadb;
+  background-color: var(--papier);
+}
+.page-atelier .page-titre {
+  background:
+    linear-gradient(180deg, rgba(15, 15, 30, 0.45) 0%, rgba(15, 15, 30, 0.7) 100%),
+    var(--color-bg-dark) url('/assets/images/site/bandeau_haut.jpg') center 40% / cover no-repeat;
+  padding: var(--spacing-2xl) 0 var(--spacing-xl);
+}
+.page-atelier .page-titre h1 { text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); }
+.page-atelier .page-titre p { color: #e9e4d6; }
