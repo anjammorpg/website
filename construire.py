@@ -332,7 +332,10 @@ def page_accueil(lang: str) -> None:
         </a>
       </div>
     </section>"""
-    cartes = "".join(carte_jeu(j, lang) for j in JEUX[:6])
+    # Tous les jeux sauf la dernière sortie ; atelier.js en tire trois au hasard à chaque ouverture
+    # (sans JavaScript, les trois premiers restent affichés).
+    au_hasard = [j for j in JEUX if not sorties or j["id"] != sorties[0]["id"]]
+    cartes = "".join(carte_jeu(j, lang) for j in au_hasard)
     dernieres = VIDEOS[:3]
     videos = "".join(video(v["id"], v["titre"], lang, "video") for v in dernieres)
     contenu = f"""    <section class="hero hero--atelier" style="background-image:url('{SITE['images']['bandeau_haut']}')">
@@ -351,7 +354,7 @@ def page_accueil(lang: str) -> None:
     <section class="section section--gray">
       <div class="container">
         {titre_section(tr(A['titre_jeux'], lang))}
-        <div class="grille-jeux">{cartes}</div>
+        <div class="grille-jeux grille-jeux--hasard" data-hasard="3">{cartes}</div>
         <p class="text-center suite"><a href="{url(lang, 'games/')}" class="btn btn--secondary">{e(lib('tous_les_jeux', lang))} ({len(JEUX)})</a></p>
       </div>
     </section>
@@ -449,7 +452,7 @@ def page_jeux(lang: str) -> None:
     <section class="section section--serree">
       <div class="container">
         {todo(J['intro_todo'], lang) if est_todo(J.get('intro_todo', '')) else ''}
-        <div class="grille-jeux">{cartes}</div>
+        <div class="grille-jeux grille-jeux--hasard" data-hasard="3">{cartes}</div>
         <div class="appel">
           <p>{e(tr(SITE['proposer']['appel'], lang))}</p>
           <a href="{url(lang, 'suggest/')}" class="btn btn--primary">{e(tr(SITE['menu']['proposer'], lang))}</a>

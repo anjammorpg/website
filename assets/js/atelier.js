@@ -5,7 +5,20 @@
 document.addEventListener('DOMContentLoaded', function () {
   initVideos();
   initVisionneuse();
+  initHasard();
 });
+
+/* Accueil : tire au hasard les cartes à montrer (data-hasard = combien). */
+function initHasard() {
+  document.querySelectorAll('[data-hasard]').forEach(function (grille) {
+    var cartes = Array.prototype.slice.call(grille.children);
+    for (var i = cartes.length - 1; i > 0; i--) {
+      var k = Math.floor(Math.random() * (i + 1));
+      var t = cartes[i]; cartes[i] = cartes[k]; cartes[k] = t;
+    }
+    cartes.forEach(function (carte) { grille.appendChild(carte); });
+  });
+}
 
 /* Le lecteur YouTube ne se charge qu'au clic : le site reste rapide. */
 function initVideos() {
