@@ -863,6 +863,31 @@ def proteger_vie_privee() -> None:
 
 # ------------------------------------------------------------------ principal
 
+def numeroter_styles_et_scripts() -> None:
+    """Ajoute ?v=<empreinte du fichier> aux feuilles de style et aux scripts de chaque page.
+
+    Netlify les fait garder un an par le navigateur (netlify.toml) : sans ce numéro, un visiteur
+    revenu sur le site verrait la nouvelle page avec l'ancien style. Le numéro change dès que
+    le fichier change, et seulement alors."""
+    import hashlib
+    empreintes = {}
+
+    def numero(m):
+        chemin = m.group(1)
+        if chemin not in empreintes:
+            fichier = PUBLIC / chemin.lstrip("/")
+            empreintes[chemin] = hashlib.md5(fichier.read_bytes()).hexdigest()[:10] if fichier.exists() else ""
+        v = empreintes[chemin]
+        return f'"{chemin}?v={v}"' if v else m.group(0)
+
+    motif = re.compile(r'"(/assets/(?:css|js)/[\w.-]+\.(?:css|js))"')
+    for page_html in PUBLIC.rglob("*.html"):
+        texte = page_html.read_text(encoding="utf-8")
+        nouveau = motif.sub(numero, texte)
+        if nouveau != texte:
+            page_html.write_text(nouveau, encoding="utf-8")
+
+
 def main() -> None:
     global SITE, VIDEOS, JOURNAL
     if "--hors-ligne" not in sys.argv:
@@ -896,6 +921,7 @@ def main() -> None:
         if SITE.get("toolbox_visible"):
             page_toolbox(lang)
     recopier_pages_fixes()
+    numeroter_styles_et_scripts()
     ecrire_sitemap()
     ecrire_todos()
     proteger_vie_privee()
