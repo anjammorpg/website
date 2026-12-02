@@ -75,17 +75,19 @@ body { background-color: #fff; }
 .btn--clair:hover { background: var(--color-text-light); color: var(--color-bg-dark); }
 
 /* ---------- Haut de la page d'accueil ---------- */
-.hero--atelier { min-height: 78vh; }
+.hero--atelier { min-height: 0; }
+.hero--atelier .hero__content { padding: var(--spacing-2xl) var(--spacing-lg); }
+.hero--atelier + .section { padding-top: var(--spacing-2xl); }
 .hero--atelier::before {
   background: radial-gradient(ellipse at center, rgba(15, 15, 30, 0.55) 0%, rgba(15, 15, 30, 0.85) 75%);
 }
 .hero__avatar {
-  width: 140px;
-  height: 140px;
+  width: 96px;
+  height: 96px;
   border-radius: 50%;
   border: 3px solid var(--color-accent);
   box-shadow: 0 0 40px rgba(201, 162, 39, 0.35);
-  margin: 0 auto var(--spacing-lg);
+  margin: 0 auto var(--spacing-md);
   object-fit: cover;
 }
 .hero--atelier .hero__subtitle { color: #e9e4d6; line-height: var(--line-height-relaxed); }
