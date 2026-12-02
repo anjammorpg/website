@@ -215,5 +215,14 @@
   "collaborateurs": {
     "en": "HoardHold has no editor for now. If you would like one to bring in your own monsters, heroes or rooms, tell me on the Artists page.",
     "fr": "HoardHold n'a pas d'éditeur pour l'instant. Si vous en voulez un pour y mettre vos propres monstres, héros ou salles, dites-le-moi sur la page Artistes."
+  },
+  "theme": {
+    "fond": "#0E0E10",
+    "accent": "#C9A45C",
+    "police": {
+      "famille": "Germania One",
+      "fichier": "GermaniaOne-Regular.woff",
+      "style": "normal"
+    }
   }
 }

@@ -240,5 +240,14 @@
   "collaborateurs": {
     "en": "Daedalus is a good fit for:\n- a hero: draw their poses, turned into pixel art on drop and animated right away;\n- enemies and bosses, to fight at once in the training arena;\n- a zone of your own: textures, backgrounds and decorations, built into rooms on the world map;\n- the story panels, music and sound effects of a world.",
     "fr": "Daedalus se prête à :\n- un héros : dessinez ses poses, passées en pixel art au dépôt et animées aussitôt ;\n- des ennemis et des boss, à combattre tout de suite dans l'arène d'essai ;\n- une zone à vous : matières, fonds et décorations, montés en salles sur la carte du monde ;\n- les vignettes du récit, les musiques et les bruitages d'un monde."
+  },
+  "theme": {
+    "fond": "#091221",
+    "accent": "#7FD8F0",
+    "police": {
+      "famille": "VT323",
+      "fichier": "VT323-Regular.woff",
+      "style": "normal"
+    }
   }
 }

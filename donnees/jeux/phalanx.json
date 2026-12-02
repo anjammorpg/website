@@ -213,5 +213,14 @@
   "collaborateurs": {
     "en": "Phalanx is a good fit for:\n- troops (idle and charge poses) or commanders (portrait, wall), ready to try in battle right away;\n- your own illustrated campaign, told in story panels between its battles;\n- the narrator's voice or the music of a campaign;\n- new battlefields.",
     "fr": "Phalanx se prête à :\n- des troupes (repos et charge) ou des commandants (portrait, mur), à essayer aussitôt en combat ;\n- votre propre campagne illustrée, racontée en vignettes entre ses combats ;\n- la voix du narrateur ou les musiques d'une campagne ;\n- de nouveaux champs de bataille."
+  },
+  "theme": {
+    "fond": "#141B37",
+    "accent": "#E3C77E",
+    "police": {
+      "famille": "EB Garamond",
+      "fichier": "EBGaramond-Italic.woff",
+      "style": "italic"
+    }
   }
 }

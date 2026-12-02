@@ -236,5 +236,14 @@
   "collaborateurs": {
     "en": "Glissimo is a good fit for:\n- a whole world of your own: creatures, tiles, scenery and interface, in place of the Midnight Garden;\n- levels drawn with the mouse, with the solver telling you if they can be done and in how many moves;\n- the music, sound effects and little cries of a pack;\n- a narrator with their dialogues, and cutscenes in pictures or video between the worlds.",
     "fr": "Glissimo se prête à :\n- un univers entier à vous : créatures, tuiles, décors et interface, à la place du Jardin de Minuit ;\n- des niveaux dessinés à la souris, le solveur vous disant s'ils sont faisables et en combien de coups ;\n- les musiques, les bruitages et les petits cris d'un pack ;\n- un narrateur et ses dialogues, et des cinématiques en images ou en vidéo entre les mondes."
+  },
+  "theme": {
+    "fond": "#1E3940",
+    "accent": "#F3D27A",
+    "police": {
+      "famille": "Fredoka",
+      "fichier": "Fredoka.woff",
+      "style": "normal"
+    }
   }
 }

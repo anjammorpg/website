@@ -242,5 +242,14 @@
   "collaborateurs": {
     "en": "The Depths is a good fit for:\n- monster figurines, cut out on their base and tried at once in the test room;\n- hero portraits and classes, with their skill icons;\n- walls, floors and ceilings of a theme of your own, built into floors in the editor;\n- the story panels with their narrator, music, sound effects and cries of a campaign.",
     "fr": "The Depths se prête à :\n- des figurines de monstres, détourées sur leur socle et essayées aussitôt en salle d'essai ;\n- des portraits et des classes de héros, avec leurs icônes de compétences ;\n- les murs, sols et plafonds d'un thème à vous, montés en étages dans l'éditeur ;\n- les vignettes du récit avec leur narrateur, les musiques, les bruitages et les cris d'une campagne."
+  },
+  "theme": {
+    "fond": "#07080A",
+    "accent": "#CBB894",
+    "police": {
+      "famille": "Cinzel",
+      "fichier": "Cinzel-Variable.woff",
+      "style": "normal"
+    }
   }
 }

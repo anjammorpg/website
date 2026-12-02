@@ -216,5 +216,14 @@
   "collaborateurs": {
     "en": "Scrapjackers has no editor for now. If you would like one to bring in your own colossi, weapons or stages, tell me on the Artists page.",
     "fr": "Scrapjackers n'a pas d'éditeur pour l'instant. Si vous en voulez un pour y mettre vos propres colosses, armes ou tableaux, dites-le-moi sur la page Artistes."
+  },
+  "theme": {
+    "fond": "#301E12",
+    "accent": "#E2C98A",
+    "police": {
+      "famille": "Cinzel",
+      "fichier": "Cinzel-Variable.woff",
+      "style": "normal"
+    }
   }
 }

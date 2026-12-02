@@ -227,5 +227,14 @@
   "collaborateurs": {
     "en": "Blacktop is a good fit for:\n- fighters: draw the poses of a hero or an enemy and watch them fight right away in the training room;\n- scenery painted in panels, turned into a level with its enemy waves;\n- your own campaign, told in story panels between its levels;\n- the music, sound effects or cries of a campaign.",
     "fr": "Blacktop se prête à :\n- des combattants : dessinez les poses d'un héros ou d'un ennemi et voyez-le se battre aussitôt en salle d'essai ;\n- un décor peint en panneaux, monté en niveau avec ses vagues d'ennemis ;\n- votre propre campagne, racontée en vignettes entre ses niveaux ;\n- les musiques, les bruitages ou les cris d'une campagne."
+  },
+  "theme": {
+    "fond": "#221E35",
+    "accent": "#FF4FA3",
+    "police": {
+      "famille": "Bangers",
+      "fichier": "Bangers-Regular.woff",
+      "style": "normal"
+    }
   }
 }

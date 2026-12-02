@@ -189,7 +189,7 @@ def pied(lang: str) -> str:
 
 
 def page(lang: str, chemin: str, titre: str, description: str, contenu: str,
-         image: str = "", favicon: str = "") -> None:
+         image: str = "", favicon: str = "", body: str = "", style: str = "") -> None:
     titre_complet = titre if SITE["nom"] in titre else f"{titre} — {SITE['nom']}"
     image = image or SITE["images"]["bandeau_haut"]
     favicon = favicon or SITE["images"]["favicon"]
@@ -210,9 +210,9 @@ def page(lang: str, chemin: str, titre: str, description: str, contenu: str,
   <link rel="alternate" hreflang="fr" href="{url('fr', chemin)}">
   <link rel="alternate" hreflang="x-default" href="{url('en', chemin)}">
   <link rel="stylesheet" href="/assets/css/main.css">
-  <link rel="stylesheet" href="/assets/css/atelier.css">
+  <link rel="stylesheet" href="/assets/css/atelier.css">{style}
 </head>
-<body>
+<body{body}>
   {entete(lang, chemin)}
   <main>
 {contenu}
@@ -501,21 +501,30 @@ def page_jeu(jeu: dict, lang: str) -> None:
 
     sections = ""
     video_principale = liens.get("bande_annonce") or liens.get("short")
-    if video_principale:
-        format_v = "video" if liens.get("bande_annonce") else "short"
-        sections += f"""<section class="section section--serree" id="bande-annonce">
-      <div class="container container--narrow">{video(video_principale, jeu['titre'] + ' — ' + lib('bande_annonce', lang), lang, format_v)}</div>
-    </section>"""
+    format_v = "video" if liens.get("bande_annonce") else "short"
+    lecteur = video(video_principale, jeu['titre'] + ' — ' + lib('bande_annonce', lang), lang, format_v)
 
     if jeu.get("statut") != "complet":
+        if lecteur:
+            sections += f"""<section class="section section--serree" id="bande-annonce">
+      <div class="container container--narrow">{lecteur}</div>
+    </section>"""
         sections += f"""<section class="section section--serree"><div class="container container--narrow">
         {bloc(jeu.get('a_completer', 'TODO : page à compléter.'), lang)}
       </div></section>"""
     else:
-        # 2. En bref
-        sections += f"""<section class="section section--serree"><div class="container container--narrow">
+        # 2. En bref : le résumé, et la bande-annonce à côté
+        if lecteur:
+            classe = " bref--short" if format_v == "short" else ""
+            bref = f"""<div class="bref{classe}">
+          <div class="bref__texte">{bloc(jeu.get('resume', ''), lang, 'intro')}</div>
+          <div class="bref__video" id="bande-annonce">{lecteur}</div>
+        </div>"""
+        else:
+            bref = bloc(jeu.get('resume', ''), lang, 'intro')
+        sections += f"""<section class="section section--serree"><div class="container">
         {titre_section(tr(S['en_bref'], lang))}
-        {bloc(jeu.get('resume', ''), lang, 'intro')}
+        {bref}
         {galerie(captures(jeu, 'captures'), jeu['titre'])}
       </div></section>"""
 
@@ -588,8 +597,33 @@ def page_jeu(jeu: dict, lang: str) -> None:
     description = tr(jeu.get("resume", ""), lang) or f"{jeu['titre']} — {tr(jeu['genre'], lang)}"
     if est_todo(description):
         description = f"{jeu['titre']} — {tr(jeu['genre'], lang)}"
+    body, style = theme_jeu(jeu)
+    if body:
+        sections = f"""<div class="corps-jeu"><div class="feuille-jeu">
+{sections}
+    </div></div>"""
     page(lang, chemin, jeu["titre"], description.split("\n")[0][:300], contenu + sections,
-         image=image_jeu(jeu, "social.jpg"), favicon=image_jeu(jeu, "favicon.png"))
+         image=image_jeu(jeu, "social.jpg"), favicon=image_jeu(jeu, "favicon.png"),
+         body=body, style=style)
+
+
+def theme_jeu(jeu: dict) -> tuple:
+    """Couleurs, police et fond peint du jeu (champ "theme") : attributs de la balise body et style de l'en-tête."""
+    theme = jeu.get("theme")
+    if not theme:
+        return "", ""
+    variables = [f"--jeu-fond: {theme.get('fond', '#1a1a2e')}", f"--jeu-accent: {theme.get('accent', '#c9a227')}"]
+    fond = image_jeu(jeu, "fond.jpg")
+    if fond:
+        variables.append(f"--jeu-image: url('{fond}')")
+    style = ""
+    police = theme.get("police")
+    if police and (RACINE / "assets" / "fonts" / "jeux" / police["fichier"]).exists():
+        famille = police["famille"]
+        variables.append(f"--jeu-police: '{famille}'")
+        style = f"""
+  <style>@font-face {{ font-family: '{e(famille)}'; src: url('/assets/fonts/jeux/{e(police['fichier'])}') format('woff'); font-style: {e(police.get('style', 'normal'))}; font-display: swap; }}</style>"""
+    return f' class="page-jeu" style="{e("; ".join(variables))}"', style
 
 
 def page_proposer(lang: str) -> None:

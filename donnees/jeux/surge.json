@@ -213,5 +213,14 @@
   "collaborateurs": {
     "en": "Surge is a good fit for:\n- new towers, enemies or heroes, ready to try right away on the test bench;\n- a full campaign with its own maps, in another world than the beach;\n- the music or sound effects of a campaign.",
     "fr": "Surge se prête à :\n- de nouvelles tours, ennemis ou héros, à essayer tout de suite au banc d'essai ;\n- une campagne complète avec ses propres cartes, dans un autre univers que la plage ;\n- les musiques ou les bruitages d'une campagne."
+  },
+  "theme": {
+    "fond": "#D1A55A",
+    "accent": "#FFF4DA",
+    "police": {
+      "famille": "Fredoka",
+      "fichier": "Fredoka.woff",
+      "style": "normal"
+    }
   }
 }

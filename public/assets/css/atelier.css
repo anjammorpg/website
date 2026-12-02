@@ -503,3 +503,60 @@ p + p { margin-top: var(--spacing-md); }
 .container--narrow > p + .formulaire { margin-top: var(--spacing-xl); }
 .lecon { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 .section--dark .puces { display: inline-block; text-align: left; }
+
+/* ---------- En bref : résumé et bande-annonce côte à côte ---------- */
+.bref { display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-2xl); align-items: center; }
+.bref--short { grid-template-columns: 1fr 260px; }
+.bref .video { max-width: none; margin: 0; }
+@media (max-width: 900px) {
+  .bref, .bref--short { grid-template-columns: 1fr; gap: var(--spacing-xl); }
+  .bref--short .bref__video { max-width: 300px; margin: 0 auto; }
+}
+
+/* ---------- Page d'un jeu à ses couleurs (champ "theme" du jeu) ----------
+   --jeu-fond : couleur de fond de la page itch.io ; --jeu-accent : couleur du titre de la bannière fine ;
+   --jeu-image : fond peint de la page itch.io ; --jeu-police : police de la bannière fine. */
+.page-jeu {
+  --jeu-sombre: color-mix(in srgb, var(--jeu-fond) 30%, #0b0b12);
+  background-color: var(--jeu-fond);
+}
+.corps-jeu {
+  padding: var(--spacing-2xl) 0 var(--spacing-3xl);
+  background: var(--jeu-fond) var(--jeu-image, none) center top / max(100%, 1600px) auto no-repeat;
+  box-shadow: inset 0 24px 32px -16px var(--jeu-sombre);
+}
+.page-jeu .tete-jeu::before {
+  background: linear-gradient(to top, color-mix(in srgb, var(--jeu-sombre) 94%, transparent) 0%, color-mix(in srgb, var(--jeu-sombre) 35%, transparent) 65%, color-mix(in srgb, var(--jeu-sombre) 10%, transparent) 100%);
+}
+.page-jeu .tete-jeu .btn--primary { background: var(--jeu-accent); color: var(--jeu-sombre); border-color: var(--jeu-accent); }
+.page-jeu .tete-jeu .btn--primary:hover { filter: brightness(1.1); }
+.feuille-jeu {
+  max-width: 1180px;
+  margin: 0 auto;
+  border-radius: var(--border-radius-lg, 12px);
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  background: #fff;
+}
+.feuille-jeu .section--gray { background: #f5f3ee; }
+.feuille-jeu .section--dark { background: var(--jeu-sombre); }
+.page-jeu .section-title { font-family: var(--jeu-police, var(--font-heading)), var(--font-heading); }
+.page-jeu .section-title::after { background: var(--jeu-fond); height: 4px; width: 72px; }
+.feuille-jeu .section--dark .section-title { color: var(--jeu-accent); }
+.feuille-jeu .section--dark .section-title::after { background: var(--jeu-accent); }
+.feuille-jeu .section--dark .btn--primary { background: var(--jeu-accent); color: var(--jeu-sombre); border-color: var(--jeu-accent); }
+.page-jeu .lecon { border-top-color: var(--jeu-fond); }
+@media (max-width: 1220px) {
+  .feuille-jeu { margin-left: var(--spacing-md); margin-right: var(--spacing-md); }
+}
+@media (max-width: 600px) {
+  .corps-jeu { padding: var(--spacing-lg) 0 0; }
+  .feuille-jeu { border-radius: 0; }
+}
+@media (max-width: 768px) {
+  .tete-jeu { background-repeat: no-repeat; }
+  .page-jeu .tete-jeu { background-color: var(--jeu-sombre); }
+  .page-jeu .tete-jeu::before {
+    background: linear-gradient(to bottom, transparent 0, transparent calc(100vw * 1080 / 2520 - 30px), var(--jeu-sombre) calc(100vw * 1080 / 2520));
+  }
+}

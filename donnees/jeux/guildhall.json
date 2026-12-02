@@ -229,5 +229,14 @@
   "collaborateurs": {
     "en": "Guildhall is a good fit for:\n- portraits of quest givers and adventurers, with their medallions;\n- gamebook-style illustrations for quests, events and story panels;\n- the scenery of the guild's rooms, shops at three levels, and the frames and fonts of a style;\n- a whole campaign with its chapters, and its music.",
     "fr": "Guildhall se prête à :\n- des portraits de donneurs de quêtes et d'aventuriers, avec leurs médaillons ;\n- des illustrations façon livre-jeu pour les quêtes, les péripéties et les vignettes du récit ;\n- les décors des lieux de la guilde, des commerces à trois niveaux, les cadres et les polices d'un style ;\n- une campagne entière avec ses chapitres, et sa musique."
+  },
+  "theme": {
+    "fond": "#56341B",
+    "accent": "#F0C56A",
+    "police": {
+      "famille": "EB Garamond",
+      "fichier": "EBGaramond-Italic.woff",
+      "style": "italic"
+    }
   }
 }

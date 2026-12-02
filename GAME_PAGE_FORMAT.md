@@ -38,6 +38,7 @@ Exemple complet : `donnees/jeux/surge.json`. Exemple minimal : `donnees/jeux/pha
 | `editeur_details` | si `editeur` = `true` | `{"en": [..], "fr": [..]}` | **L'éditeur** : une puce par possibilité, sans code. La phrase « ne fonctionne que dans la version Windows » est ajoutée automatiquement. | |
 | `lecons` | non | liste | **Lessons learned** : problème → essai → solution, ou problème → suite (voir plus bas). | |
 | `collaborateurs` | non | texte rédigé ou TODO | **For artists** : ce que ce jeu offre aux artistes (une ligne qui commence par « - » fait une puce). Un bouton vers la page *Artistes* suit. | |
+| `theme` | non | objet | Couleurs, police et fond peint de la page du jeu (voir plus bas). Écrit par `outils/theme_jeu.py` d'après les réglages des pages itch.io ; jamais écrasé ensuite : on le retouche à la main. Sans lui, la page garde les couleurs du site. | |
 
 ### `itch` — recopie de la `fiche_itch.md`
 
@@ -78,6 +79,16 @@ Clés possibles : `code`, `graphismes`, `sons`, `musique`, `textes` (un domaine 
 
 `probleme` est obligatoire ; `essai` (« Ce que j'ai essayé »), `solution` (« Ce qui a marché ») et `suite` (« La suite », pour un problème pas encore réglé) sont facultatifs : seules les colonnes remplies s'affichent.
 
+### `theme` — la page à ses couleurs
+
+| Champ | Rôle | Exemple |
+|---|---|---|
+| `fond` | Couleur de la page autour de la feuille blanche, sous le fond peint (celle de la page itch.io). Une version assombrie sert à l'en-tête et à *For artists*. | `"#301E12"` |
+| `accent` | Bouton « Play on itch.io », titre et bouton de *For artists*. | `"#E2C98A"` |
+| `police` | Police des titres de section : `famille` (nom CSS), `fichier` (dans `assets/fonts/jeux/`), `style` (`normal` ou `italic`). Facultatif. | `{"famille": "Cinzel", "fichier": "Cinzel-Variable.woff", "style": "normal"}` |
+
+Le fond peint est `fond.jpg` dans le dossier d'images du jeu ; sans lui, la couleur `fond` suffit.
+
 ## Dossier d'images `assets/images/jeux/<id>/`
 
 Les noms sont fixes : le site les trouve sans qu'on les liste. `outils/importer_jeu.py` les fabrique depuis le dossier itch.io du jeu.
@@ -90,6 +101,7 @@ Les noms sont fixes : le site les trouve sans qu'on les liste. `outils/importer_
 | `social.jpg` | `promo/social.png` (1200 × 630) | Aperçu quand on partage le lien | non |
 | `favicon.png` | `promo/favicon.png`, réduit à 128 px | Icône de l'onglet de la page du jeu | non |
 | `captures/*.jpg` | `screenshots/` ou `captures/`, 1280 px | Galerie de *Le jeu en bref*, dans l'ordre des noms | non |
+| `fond.jpg` | `itch/<jeu>/fond.jpg`, réduit à 1920 px (`outils/theme_jeu.py`) | Fond peint derrière la feuille de la page | non |
 | `captures_editeur/*.jpg` | `captures_editeur/`, 1280 px | Galerie de *L'éditeur* | non |
 
 ## Du dossier itch.io à la page, sans rien redemander

@@ -21,5 +21,14 @@
     "bande_annonce": "",
     "short": ""
   },
-  "a_completer": "TODO : page minimale de Shatterburst. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs)."
+  "a_completer": "TODO : page minimale de Shatterburst. À compléter avec la future skill « page de jeu du site » (résumé, fabrication, usage de l'IA, leçons, collaborateurs).",
+  "theme": {
+    "fond": "#0F0A10",
+    "accent": "#F2A03A",
+    "police": {
+      "famille": "Rajdhani",
+      "fichier": "Rajdhani-Bold.woff",
+      "style": "normal"
+    }
+  }
 }
