@@ -567,3 +567,12 @@ p + p { margin-top: var(--spacing-md); }
 @media (max-width: 760px) {
   .grille-jeux--hasard { grid-template-columns: 1fr; max-width: 340px; }
 }
+.relancer-des {
+  display: inline-flex; vertical-align: middle; margin-left: var(--spacing-sm);
+  padding: 4px; border: 0; border-radius: var(--border-radius-md); background: transparent;
+  color: var(--color-accent); cursor: pointer; transition: transform var(--transition-base), background var(--transition-base);
+}
+.relancer-des:hover, .relancer-des:focus-visible { background: rgba(201, 162, 39, 0.12); transform: rotate(-8deg) scale(1.08); }
+.relancer-des--roule svg { animation: des-roulent 0.45s ease-out; }
+@keyframes des-roulent { 0% { transform: rotate(0); } 60% { transform: rotate(200deg) scale(0.9); } 100% { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .relancer-des--roule svg { animation: none; } }

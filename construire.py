@@ -294,6 +294,17 @@ def carte_jeu(jeu: dict, lang: str) -> str:
       </article>"""
 
 
+# Deux dés (bouton « relancer » des trois jeux au hasard de l'accueil)
+ICONE_DES = (
+    '<svg viewBox="0 0 48 40" width="40" height="34" aria-hidden="true">'
+    '<g transform="rotate(-12 15 22)"><rect x="3" y="10" width="24" height="24" rx="5" fill="#fff" stroke="currentColor" stroke-width="2.5"/>'
+    '<circle cx="10" cy="17" r="2.4" fill="currentColor"/><circle cx="15" cy="22" r="2.4" fill="currentColor"/><circle cx="20" cy="27" r="2.4" fill="currentColor"/></g>'
+    '<g transform="rotate(14 34 18)"><rect x="22" y="5" width="22" height="22" rx="5" fill="#fff" stroke="currentColor" stroke-width="2.5"/>'
+    '<circle cx="28" cy="11" r="2.2" fill="currentColor"/><circle cx="38" cy="11" r="2.2" fill="currentColor"/>'
+    '<circle cx="28" cy="21" r="2.2" fill="currentColor"/><circle cx="38" cy="21" r="2.2" fill="currentColor"/></g>'
+    '</svg>')
+
+
 def titre_section(texte: str, ancre: str = "") -> str:
     attribut = f' id="{ancre}"' if ancre else ""
     return f'<h2 class="section-title"{attribut}>{e(texte)}</h2>'
@@ -353,7 +364,8 @@ def page_accueil(lang: str) -> None:
     {derniere}
     <section class="section section--gray">
       <div class="container">
-        {titre_section(tr(A['titre_jeux'], lang))}
+        <h2 class="section-title">{e(tr(A['titre_jeux'], lang))}
+          <button type="button" class="relancer-des" data-relancer=".grille-jeux--hasard" aria-label="{e(lib('relancer_des', lang))}" title="{e(lib('relancer_des', lang))}">{ICONE_DES}</button></h2>
         <div class="grille-jeux grille-jeux--hasard" data-hasard="3">{cartes}</div>
         <p class="text-center suite"><a href="{url(lang, 'games/')}" class="btn btn--secondary">{e(lib('tous_les_jeux', lang))} ({len(JEUX)})</a></p>
       </div>

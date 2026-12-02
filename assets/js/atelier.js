@@ -10,14 +10,31 @@ document.addEventListener('DOMContentLoaded', function () {
 
 /* Accueil : tire au hasard les cartes à montrer (data-hasard = combien). */
 function initHasard() {
-  document.querySelectorAll('[data-hasard]').forEach(function (grille) {
-    var cartes = Array.prototype.slice.call(grille.children);
-    for (var i = cartes.length - 1; i > 0; i--) {
-      var k = Math.floor(Math.random() * (i + 1));
-      var t = cartes[i]; cartes[i] = cartes[k]; cartes[k] = t;
-    }
-    cartes.forEach(function (carte) { grille.appendChild(carte); });
+  document.querySelectorAll('[data-hasard]').forEach(function (grille) { melanger(grille, false); });
+  /* Bouton des deux dés : un nouveau tirage, sans reprendre les cartes déjà montrées. */
+  document.querySelectorAll('[data-relancer]').forEach(function (bouton) {
+    bouton.addEventListener('click', function () {
+      var grille = document.querySelector(bouton.dataset.relancer);
+      if (!grille) return;
+      melanger(grille, true);
+      bouton.classList.remove('relancer-des--roule');
+      void bouton.offsetWidth;
+      bouton.classList.add('relancer-des--roule');
+    });
   });
+}
+
+function melanger(grille, eviterVisibles) {
+  var n = parseInt(grille.dataset.hasard, 10) || 3;
+  var cartes = Array.prototype.slice.call(grille.children);
+  var vues = eviterVisibles ? cartes.slice(0, n) : [];
+  var autres = cartes.filter(function (c) { return vues.indexOf(c) < 0; });
+  for (var i = autres.length - 1; i > 0; i--) {
+    var k = Math.floor(Math.random() * (i + 1));
+    var t = autres[i]; autres[i] = autres[k]; autres[k] = t;
+  }
+  /* S'il reste trop peu d'autres cartes, on complète avec les anciennes. */
+  autres.concat(vues).forEach(function (carte) { grille.appendChild(carte); });
 }
 
 /* Le lecteur YouTube ne se charge qu'au clic : le site reste rapide. */
