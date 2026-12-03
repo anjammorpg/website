@@ -58,6 +58,10 @@
       "en": "Watch the trailer",
       "fr": "Voir la bande-annonce"
     },
+    "video_presentation": {
+      "en": "Watch the gameplay video",
+      "fr": "Voir la vidéo de gameplay"
+    },
     "version": {
       "en": "Version",
       "fr": "Version"
