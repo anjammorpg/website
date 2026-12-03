@@ -227,13 +227,17 @@
         "en": "Replaying it, I found the game repetitive: not enough action, few enemies, few fights, and Ilse's shot felt weak.",
         "fr": "En y rejouant, j'ai trouvé le jeu redondant : trop peu d'action, peu de monstres, peu de combats, et le tir d'Ilse faisait un peu cheap."
       },
+      "essai": {
+        "en": "More enemies and a punchier shot: three weapon modules to find, 6 new enemy variants, rooms going from 31 to 96 enemies, measured by the robot. Version 0.1 went out like that, before I had played it myself.",
+        "fr": "Plus de monstres et un tir plus percutant : trois modules de rayon à trouver, 6 nouvelles variantes d'ennemis, des salles qui passent de 31 à 96 ennemis, mesurées par le robot. La version 0.1 est partie comme ça, avant que je l'aie jouée moi-même."
+      },
       "solution": {
-        "en": "Three weapon modules to find, a punchier shot (flash, trail, sparks), 6 new enemy variants and rooms going from 31 to 96 enemies, measured by the robot.",
-        "fr": "Trois modules de rayon à trouver, un tir plus percutant (éclair, traînée, étincelles), 6 nouvelles variantes d'ennemis et des salles qui passent de 31 à 96 ennemis, mesurées par le robot."
+        "en": "Controller in hand, the real flaw was somewhere else: Ilse could not dodge enemy fire, so you crept forward, killing enemies one by one. Version 0.2 changes the feel: a spin jump that dodges, a faster run, hold-to-fire with free aim, feedback on every hit. The robot measures whether the demo can be finished, not whether it is fun.",
+        "fr": "Manette en main, le vrai défaut était ailleurs : Ilse ne pouvait pas éviter les tirs, alors on avançait lentement, en tuant les monstres un par un. La version 0.2 change le ressenti : un saut en vrille qui esquive, une course plus vive, le tir maintenu avec visée libre, un retour à chaque coup. Le robot mesure si la démo se finit, pas si elle fait plaisir."
       },
       "suite": {
-        "en": "Version 0.1 left with these changes before I had played them myself: the feel still has to be checked by hand.",
-        "fr": "La version 0.1 est partie avec ces changements avant que je les aie joués moi-même : le ressenti reste à vérifier en main."
+        "en": "The game has become easier: the balance has to be redone, by playing.",
+        "fr": "Le jeu est devenu plus facile : l'équilibrage reste à refaire, en jouant."
       }
     }
   ],
