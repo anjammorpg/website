@@ -497,8 +497,11 @@ def page_jeu(jeu: dict, lang: str) -> None:
     boutons = ""
     if liens.get("itch"):
         boutons += f'<a href="{e(liens["itch"])}" target="_blank" rel="noopener" class="btn btn--primary btn--large">{ICONE_ITCH} {e(lib("jouer_itch", lang))}</a>'
-    if liens.get("bande_annonce"):
-        boutons += f'<a href="#bande-annonce" class="btn btn--clair btn--large">{e(lib("bande_annonce", lang))}</a>'
+    # Une vidéo choisie à la main (vidéo de gameplay) passe avant la bande-annonce reprise de la chaîne.
+    video_choisie = liens.get("video_presentation")
+    libelle_video = lib("video_presentation" if video_choisie else "bande_annonce", lang)
+    if video_choisie or liens.get("bande_annonce"):
+        boutons += f'<a href="#bande-annonce" class="btn btn--clair btn--large">{e(libelle_video)}</a>'
     # La wide_cover d'itch.io porte déjà le logo : on ne le répète pas par-dessus.
     if image_jeu(jeu, "wide_cover.jpg"):
         titre_html = f'<h1 class="sr-only">{e(jeu["titre"])}</h1>'
@@ -515,9 +518,9 @@ def page_jeu(jeu: dict, lang: str) -> None:
     </section>"""
 
     sections = ""
-    video_principale = liens.get("bande_annonce") or liens.get("short")
-    format_v = "video" if liens.get("bande_annonce") else "short"
-    lecteur = video(video_principale, jeu['titre'] + ' — ' + lib('bande_annonce', lang), lang, format_v)
+    video_principale = video_choisie or liens.get("bande_annonce") or liens.get("short")
+    format_v = "video" if (video_choisie or liens.get("bande_annonce")) else "short"
+    lecteur = video(video_principale, jeu['titre'] + ' — ' + libelle_video, lang, format_v)
 
     if jeu.get("statut") != "complet":
         if lecteur:
