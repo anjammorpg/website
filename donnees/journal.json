@@ -2,6 +2,19 @@
   "_lisezmoi": "Devlogs du Journal, du plus récent au plus ancien. Chaque entrée : date (AAAA-MM-JJ), titre {en, fr}, resume {en, fr}, et lien (un devlog itch.io, par exemple) ou image facultatifs.",
   "devlogs": [
     {
+      "date": "2026-12-03",
+      "titre": {
+        "en": "Daedalus 0.2: the combat update",
+        "fr": "Daedalus 0.2 : la mise à jour du combat"
+      },
+      "resume": {
+        "en": "Ilse Varga's descent into the silent Hespera colony gets a lot more physical: hold to fire with free aim, a charged laser, a blaster that grows, enemies that charge, dive and fire in bursts, shards to collect, and save stations that teleport. The game now fills the whole window.",
+        "fr": "La descente d'Ilse Varga dans la colonie muette d'Hespéra devient bien plus physique : tir maintenu avec visée libre, laser chargé, blaster qui monte en puissance, ennemis qui chargent, piquent et tirent en salve, éclats à ramasser, stations de sauvegarde qui téléportent. Le jeu remplit maintenant toute la fenêtre."
+      },
+      "lien": "https://anjao.itch.io/dedale/devlog/1827082/daedalus-02-the-combat-update",
+      "image": "/assets/images/journal/daedalus_combat.jpg"
+    },
+    {
       "date": "2026-11-29",
       "titre": {
         "en": "Phalanx is now playable in your browser",
