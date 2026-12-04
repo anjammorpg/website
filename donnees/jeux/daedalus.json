@@ -9,7 +9,7 @@
     "fr": "Metroidvania en pixel art"
   },
   "genre_itch": "Platformer",
-  "version": "0.2",
+  "version": "0.3",
   "date_sortie": "2026-11-29",
   "plateformes": [
     "navigateur",
@@ -54,8 +54,8 @@
     ]
   },
   "resume": {
-    "en": "A pixel-art metroidvania in the spirit of Super Metroid. Rooms linked on a map drawn as you explore, abilities that open doors and passages (missiles, morph ball, bombs, double jump, wall jump, dash…), hidden tanks, save stations, and bosses that guard the way.\n\nThe demo world “Hespera” has 20 rooms in 3 zones, 11 abilities to find, 14 kinds of enemies and 3 bosses, told through the logbook of Ilse Varga, with her voice in English and French. And it comes with its workshop: heroes, enemies, bosses, zones, rooms and worlds, without a line of code.",
-    "fr": "Un metroidvania en pixel art dans l'esprit de Super Metroid. Des salles reliées sur une carte qui se dessine à mesure qu'on explore, des capacités qui ouvrent portes et passages (missiles, boule, bombes, double saut, saut mural, élan…), des réservoirs cachés, des stations de sauvegarde, et des boss qui gardent le passage.\n\nLe monde de démo « Hespéra » compte 20 salles en 3 zones, 11 capacités à trouver, 14 sortes d'ennemis et 3 boss, racontés par le journal de bord d'Ilse Varga, avec sa voix en anglais et en français. Et le jeu est livré avec son atelier : héros, ennemis, boss, zones, salles et mondes, sans une ligne de code."
+    "en": "A pixel-art metroidvania in the spirit of Super Metroid. Rooms linked on a map made of photos of what you have explored, abilities that open doors and passages (missiles, morph ball, bombs, double jump, wall jump, dash…), hidden tanks, save stations that teleport, bosses that guard the way, and a suit you upgrade with the shards enemies drop.\n\nThe demo world “Hespera” has 20 rooms in 3 zones, 12 abilities to find, 14 kinds of enemies and 3 bosses, told through the logbook of Ilse Varga, with her voice in English and French. And it comes with its workshop: heroes, enemies, bosses, zones, rooms and worlds, without a line of code.",
+    "fr": "Un metroidvania en pixel art dans l'esprit de Super Metroid. Des salles reliées sur une carte faite des photos de ce qu'on a exploré, des capacités qui ouvrent portes et passages (missiles, boule, bombes, double saut, saut mural, élan…), des réservoirs cachés, des stations de sauvegarde qui téléportent, des boss qui gardent le passage, et une combinaison qu'on améliore avec les éclats lâchés par les ennemis.\n\nLe monde de démo « Hespéra » compte 20 salles en 3 zones, 12 capacités à trouver, 14 sortes d'ennemis et 3 boss, racontés par le journal de bord d'Ilse Varga, avec sa voix en anglais et en français. Et le jeu est livré avec son atelier : héros, ennemis, boss, zones, salles et mondes, sans une ligne de code."
   },
   "fabrication": [
     {
@@ -76,8 +76,8 @@
         "Godot 4.7"
       ],
       "texte": {
-        "en": "14 milestones in two days (17–18 October 2026): the hero and their abilities, linked rooms, enemies and bosses, an analysis that proves the world can be finished, a robot player, the workshop and its room editor, the demo, visuals and audio, the Windows build. Then on 14 November: weapon modules, punchier shots and denser rooms.",
-        "fr": "14 jalons en deux jours (17 et 18 octobre 2026) : le héros et ses capacités, les salles reliées, ennemis et boss, une analyse qui prouve que le monde se finit, un robot joueur, l'atelier et son éditeur de salle, la démo, visuels et audio, le zip Windows. Puis le 14 novembre : modules de rayon, tir plus percutant et salles plus denses."
+        "en": "14 milestones in two days (17–18 October 2026): the hero and their abilities, linked rooms, enemies and bosses, an analysis that proves the world can be finished, a robot player, the workshop and its room editor, the demo, visuals and audio, the Windows build. Then on 14 November: weapon modules, punchier shots and denser rooms. In December, 33 more milestones: version 0.2 (how the game feels: dodging, free aim, feedback on every hit), then version 0.3 (the equipment screen, upgrades bought with shards, one beam module at a time, the map in photos, and new workshop tools: frozen and electrified walls, grapple anchors, dark rooms, collapsing galleries, timed gates).",
+        "fr": "14 jalons en deux jours (17 et 18 octobre 2026) : le héros et ses capacités, les salles reliées, ennemis et boss, une analyse qui prouve que le monde se finit, un robot joueur, l'atelier et son éditeur de salle, la démo, visuels et audio, le zip Windows. Puis le 14 novembre : modules de rayon, tir plus percutant et salles plus denses. En décembre, 33 jalons de plus : la version 0.2 (le ressenti : esquive, visée libre, retour à chaque coup), puis la version 0.3 (l'écran d'équipement, les améliorations payées en éclats, un seul module de rayon à la fois, la carte en photos, et de nouveaux outils d'atelier : murs glacés et électrisés, ancrages de grappin, galeries obscures, galeries qui s'effondrent, herses à minuterie)."
       }
     },
     {
@@ -88,8 +88,8 @@
         "Suno"
       ],
       "texte": {
-        "en": "163 images generated by OpenAI's image model and turned into pixel art by the game itself (Ilse and her poses, enemies, bosses, scenery, story panels, interface); 6 enemy variants recoloured by a script. 34 ElevenLabs sound effects in 4 versions each, 20 voice lines for Ilse's logbook, 7 Suno music tracks. Font: VT323 (free OFL licence).",
-        "fr": "163 images générées par le modèle d'images d'OpenAI et passées en pixel art par le jeu lui-même (Ilse et ses poses, ennemis, boss, décors, vignettes, interface) ; 6 variantes d'ennemis recolorées par un script. 34 bruitages ElevenLabs en 4 versions chacun, 20 voix pour le journal de bord d'Ilse, 7 musiques Suno. Police : VT323 (licence libre OFL)."
+        "en": "163 images generated by OpenAI's image model and turned into pixel art by the game itself (Ilse and her poses, enemies, bosses, scenery, story panels, interface); 6 enemy variants recoloured by a script. 34 ElevenLabs sound effects in 4 versions each, 20 voice lines for Ilse's logbook, 7 Suno music tracks. Version 0.3 added Ilse's full-length portrait and an icon for each part of her suit. Font: VT323 (free OFL licence).",
+        "fr": "163 images générées par le modèle d'images d'OpenAI et passées en pixel art par le jeu lui-même (Ilse et ses poses, ennemis, boss, décors, vignettes, interface) ; 6 variantes d'ennemis recolorées par un script. 34 bruitages ElevenLabs en 4 versions chacun, 20 voix pour le journal de bord d'Ilse, 7 musiques Suno. La version 0.3 a ajouté Ilse en pied et une icône pour chaque pièce de sa combinaison. Police : VT323 (licence libre OFL)."
       }
     },
     {
@@ -100,8 +100,8 @@
         "robot joueur"
       ],
       "texte": {
-        "en": "271 automated tests. The analysis replays every move to prove the world can be finished, in which order, with no trap. The robot finishes the demo 10 times out of 10 in Easy and in Normal, and fights each boss 120 times to set its difficulty (about 90%, 70% and 67% wins).",
-        "fr": "271 tests automatiques. L'analyse rejoue chaque manœuvre pour prouver que le monde se finit, dans quel ordre, sans piège. Le robot finit la démo 10 fois sur 10 en Facile et en Normale, et affronte chaque boss 120 fois pour régler sa difficulté (environ 90 %, 70 % et 67 % de victoires)."
+        "en": "475 automated tests. The analysis replays every move to prove the world can be finished, in which order, with no trap. Before each build, the robot plays the whole demo, in Easy since version 0.3. It no longer sets the difficulty: that is judged controller in hand.",
+        "fr": "475 tests automatiques. L'analyse rejoue chaque manœuvre pour prouver que le monde se finit, dans quel ordre, sans piège. Avant chaque zip, le robot joue toute la démo, en Facile depuis la version 0.3. Il ne règle plus la difficulté : elle se juge manette en main."
       }
     },
     {
@@ -110,8 +110,8 @@
         "skill itch-godot"
       ],
       "texte": {
-        "en": "Version 0.1 on itch.io on 29 November 2026: browser version (the workshop comes with the download only), Windows zip with the workshop, metadata sheet, promo images, editor screenshots, a trailer and a Short.",
-        "fr": "Version 0.1 sur itch.io le 29 novembre 2026 : version navigateur (l'atelier n'est que dans la version à télécharger), zip Windows avec l'atelier, fiche de métadonnées, images promo, captures de l'éditeur, une bande-annonce et un Short."
+        "en": "Version 0.1 on itch.io on 29 November 2026: browser version (the workshop comes with the download only), Windows zip with the workshop, metadata sheet, promo images, editor screenshots, a trailer and a Short. Version 0.2 on 3 December and version 0.3 on 4 December, each with its devlog; since 0.2, a gameplay video narrated by Ilse.",
+        "fr": "Version 0.1 sur itch.io le 29 novembre 2026 : version navigateur (l'atelier n'est que dans la version à télécharger), zip Windows avec l'atelier, fiche de métadonnées, images promo, captures de l'éditeur, une bande-annonce et un Short. Version 0.2 le 3 décembre et version 0.3 le 4 décembre, chacune avec son devlog ; depuis la 0.2, une vidéo de gameplay commentée par Ilse."
       }
     }
   ],
@@ -180,7 +180,8 @@
       "“Play here”: start right where you are in the room, with the equipment you would have at that point.",
       "Heroes, enemies, bosses and their phases, zones, abilities: each in its own form; drop an image and it is turned into pixel art in the game's palette.",
       "Training arena: fight an enemy or a boss right away, with live measurements; the robot can also play your world for you.",
-      "Story panels with their voices in each language, music, and which version of each sound effect the game plays."
+      "Story panels with their voices in each language, music, and which version of each sound effect the game plays.",
+      "New in 0.3: frozen and electrified walls, grapple anchors, dark rooms, collapsing galleries, timer plates and gates, with the gear that gets past them. The demo world does not use them yet: yours can."
     ],
     "fr": [
       "Tracer les salles sur la carte du monde et les relier : les portes se créent des deux côtés à la fois.",
@@ -189,7 +190,8 @@
       "« Jouer ici » : partir de l'endroit où l'on est dans la salle, avec l'équipement qu'on aurait à ce moment-là.",
       "Héros, ennemis, boss et leurs phases, zones, capacités : chacun dans sa fiche ; déposer une image la passe en pixel art dans la palette du jeu.",
       "Arène d'essai : combattre aussitôt un ennemi ou un boss, avec des mesures en direct ; le robot peut aussi jouer votre monde à votre place.",
-      "Vignettes du récit avec leurs voix dans chaque langue, musiques, et choix de la version de chaque bruitage."
+      "Vignettes du récit avec leurs voix dans chaque langue, musiques, et choix de la version de chaque bruitage.",
+      "Nouveau dans la 0.3 : murs glacés et électrisés, ancrages de grappin, galeries obscures, galeries qui s'effondrent, plaques et herses à minuterie, avec l'équipement qui permet de les franchir. Le monde de démo ne s'en sert pas encore : le vôtre le peut."
     ]
   },
   "lecons": [
@@ -237,8 +239,8 @@
         "fr": "Manette en main, le vrai défaut était ailleurs : Ilse ne pouvait pas éviter les tirs, alors on avançait lentement, en tuant les monstres un par un. La version 0.2 change le ressenti : un saut en vrille qui esquive, une course plus vive, le tir maintenu avec visée libre, un retour à chaque coup. Le robot mesure si la démo se finit, pas si elle fait plaisir."
       },
       "suite": {
-        "en": "The game has become easier: the balance has to be redone, by playing.",
-        "fr": "Le jeu est devenu plus facile : l'équilibrage reste à refaire, en jouant."
+        "en": "The game has become easier: the balance has to be redone, by playing. First step in version 0.3, after playing it controller in hand: the three bosses got more health.",
+        "fr": "Le jeu est devenu plus facile : l'équilibrage reste à refaire, en jouant. Premier pas dans la version 0.3, après une partie manette en main : les trois boss ont gagné des points de vie."
       }
     }
   ],

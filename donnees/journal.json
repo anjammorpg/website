@@ -2,6 +2,19 @@
   "_lisezmoi": "Devlogs du Journal, du plus récent au plus ancien. Chaque entrée : date (AAAA-MM-JJ), titre {en, fr}, resume {en, fr}, et lien (un devlog itch.io, par exemple) ou image facultatifs.",
   "devlogs": [
     {
+      "date": "2026-12-04",
+      "titre": {
+        "en": "Daedalus 0.3: the suit update",
+        "fr": "Daedalus 0.3 : la mise à jour de la combinaison"
+      },
+      "resume": {
+        "en": "Ilse Varga's suit finally matters: an equipment screen with eight slots, upgrades bought with the shards enemies drop, four beam modules mounted one at a time, missiles on their own button and a map made of photos. Hespera keeps its twenty rooms; the workshop already has the tools for the next ones.",
+        "fr": "La combinaison d'Ilse Varga compte enfin : un écran d'équipement à huit emplacements, des améliorations payées avec les éclats lâchés par les ennemis, quatre modules de rayon montés un à la fois, les missiles sur leur propre bouton et une carte en photos. Hespéra garde ses vingt salles ; l'atelier a déjà les outils des prochaines."
+      },
+      "lien": "https://anjao.itch.io/dedale/devlog/1831780/daedalus-03-the-suit-update",
+      "image": "/assets/images/journal/daedalus_combinaison.jpg"
+    },
+    {
       "date": "2026-12-03",
       "titre": {
         "en": "Daedalus 0.2: the combat update",
