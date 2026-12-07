@@ -42,6 +42,7 @@ JEUX = {
     "hoardhold": "dernier_etage",
     "scrapjackers": "ferrailleurs",
     "shatterburst": "fracas",
+    "corayne-act-1": "corayne-act1",
 }
 
 # fichier de police → (nom de famille CSS, licence, style)

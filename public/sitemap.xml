@@ -141,6 +141,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/shatterburst/"/>
   </url>
   <url>
+    <loc>https://anjao.netlify.app/en/games/corayne-act-1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/corayne-act-1/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/corayne-act-1/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/corayne-act-1/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/corayne-act-1/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/corayne-act-1/"/>
+  </url>
+  <url>
     <loc>https://anjao.netlify.app/en/suggest/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/suggest/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/suggest/"/>
