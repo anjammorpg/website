@@ -79,7 +79,7 @@ body { background-color: #fff; }
 .hero--atelier .hero__content { padding: var(--spacing-2xl) var(--spacing-lg); }
 .hero--atelier + .section { padding-top: var(--spacing-2xl); }
 .hero--atelier::before {
-  background: radial-gradient(ellipse at center, rgba(15, 15, 30, 0.55) 0%, rgba(15, 15, 30, 0.85) 75%);
+  background: radial-gradient(ellipse at center, rgba(8, 14, 30, 0.62) 0%, rgba(8, 14, 30, 0.42) 45%, rgba(8, 14, 30, 0.18) 80%);
 }
 .hero__avatar {
   width: 96px;
