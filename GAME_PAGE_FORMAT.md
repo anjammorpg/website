@@ -27,7 +27,7 @@ Exemple complet : `donnees/jeux/surge.json`. Exemple minimal : `donnees/jeux/pha
 | `date_sortie` | non | `AAAA-MM-JJ` | Le jeu le plus récent devient la « dernière sortie » de l'accueil. | `"2026-11-29"` |
 | `plateformes` | oui | liste | Parmi `"navigateur"` et `"windows"`. | `["navigateur", "windows"]` |
 | `editeur` | oui | vrai / faux | Le jeu a-t-il un éditeur sans code ? Pose le badge « Level editor » et permet la section *L'éditeur*. **Vérifier dans le projet avant de mettre `true`.** | `true` |
-| `liens.itch` | oui | adresse | Page itch.io du jeu. | `"https://anjao.itch.io/deferlante"` |
+| `liens.itch` | oui | adresse | Page itch.io du jeu. | `"https://anjao.itch.io/surge"` |
 | `liens.bande_annonce` | non | id YouTube | Les 11 caractères après `v=` dans l'adresse de la vidéo. Bouton « Watch the trailer ». Remplacé automatiquement par la vidéo la plus récente de la chaîne dont le titre commence par le titre du jeu et contient « Trailer ». | `"JaQqROz9VBg"` |
 | `liens.video_presentation` | non | id YouTube | Vidéo choisie à la main (vidéo de gameplay, par exemple). Elle passe avant la bande-annonce sur la page du jeu, et le bouton devient « Watch the gameplay video ». Jamais remplacée automatiquement : pour revenir à la bande-annonce, retirer la ligne. | `"QZCRgX594tA"` |
 | `liens.short` | non | id YouTube | Les 11 caractères après `shorts/`. Affiché si pas de bande-annonce. | `"Y1GrSxRbpfU"` |
