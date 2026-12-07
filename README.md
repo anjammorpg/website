@@ -30,7 +30,7 @@ Site statique bilingue (EN / FR). Les pages sont **fabriquées sur le PC** par `
 
 Tous les textes sont dans `donnees/` : change-les, puis relance `construire.py`. Un texte qui commence par `TODO` s'affiche en cadre orange et apparaît dans `TODO.md`.
 
-Les images du haut de page ont des noms fixes : remplace `assets/images/site/bandeau_haut.jpg` (1920 × 1080, centre sombre) et `avatar_robot.jpg` (carré) par tes fichiers.
+Les images du haut de page ont des noms fixes : remplace `assets/images/site/bandeau_haut.jpg` (1920 × 1080, centre sombre) et `avatar_elara.jpg` (carré, avec `favicon_elara.png` en 64 × 64) par tes fichiers.
 
 ## Déployer
 

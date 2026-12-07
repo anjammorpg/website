@@ -11,8 +11,8 @@
   "images": {
     "_lisezmoi": "Emplacements nommés du haut de page. Remplace les fichiers dans assets/images/site/ en gardant le même nom.",
     "bandeau_haut": "/assets/images/site/bandeau_haut.jpg",
-    "avatar": "/assets/images/site/avatar_robot.jpg",
-    "favicon": "/assets/images/site/favicon.png"
+    "avatar": "/assets/images/site/avatar_elara.jpg",
+    "favicon": "/assets/images/site/favicon_elara.png"
   },
   "toolbox_visible": false,
   "menu": {
