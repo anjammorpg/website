@@ -6,6 +6,7 @@ Site statique bilingue (EN / FR). Les pages sont **fabriquées sur le PC** par `
 |---|---|
 | `donnees/site.json` | Tous les textes communs : menu, accueil, méthode, usage de l'IA, collaborer, journal |
 | `donnees/jeux/*.json` | Un fichier par jeu (format : `GAME_PAGE_FORMAT.md`) |
+| `donnees/jams.json` | Participations et résultats publics, extraits des classements mensuels |
 | `donnees/videos.json` | Dernières vidéos de la chaîne (mis à jour à chaque construction) |
 | `donnees/journal.json` | Devlogs du Journal |
 | `assets/` | Styles, scripts, images (`images/site/` : bandeau du haut, avatar) |
@@ -25,6 +26,16 @@ Site statique bilingue (EN / FR). Les pages sont **fabriquées sur le PC** par `
    python -X utf8 construire.py
    ```
 4. **Aperçu** : ouvre la prévisualisation « site-atelier » (ou `python -m http.server 8780 --directory public`, puis http://localhost:8780/en/).
+
+## Actualiser les jams
+
+Sur le PC de l’atelier, `python -X utf8 construire.py` relit les fichiers `../Godot/itch/jams/AAAA_MM/classement.xlsx` avec le Python de Codex et openpyxl. Le classeur reste intact. Le script utilise les onglets **Classement** et **Critères** et les thèmes des fichiers `jam.json`. Chaque jeu doit avoir une fiche sur le site portant son titre itch.io.
+
+Une ligne par couple jeu et jam suffit. La colonne E peut pointer vers la jam ou la soumission itch.io. La colonne O donne la fin des votes en heure de Paris. Quand les colonnes H à K sont renseignées, le jeu passe dans les résultats, avec les notes et les rangs par critère disponibles. Les fiches des jeux renvoient à leur participation.
+
+Les autres machines peuvent construire le site à partir de `donnees/jams.json` sans les classeurs. Pour actualiser ce fichier séparément avec un Python équipé d’openpyxl, utiliser `python -X utf8 outils/importer_jams.py "chemin/vers/itch/jams"`. Une participation archivée reste dans ce fichier même si son mois n’est plus disponible. Pour la retirer, la supprimer aussi de ce fichier.
+
+Vérifier `/fr/jams/` et `/en/jams/` avant de publier comme ci-dessous. L’actualisation d’Excel seule ne déclenche aucun déploiement.
 
 ## Modifier un texte
 

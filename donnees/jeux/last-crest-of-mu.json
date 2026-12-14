@@ -1,0 +1,209 @@
+{
+  "id": "last-crest-of-mu",
+  "statut": "complet",
+  "titre": "Last Crest of Mu",
+  "nom_projet": "LastCrestOfMu",
+  "ordre": 13,
+  "genre": {
+    "en": "2D momentum racer",
+    "fr": "Course de glisse en 2D"
+  },
+  "genre_itch": "Action",
+  "version": "0.2.5",
+  "date_sortie": "2026-12-12",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": false,
+  "liens": {
+    "itch": "https://anjao.itch.io/last-crest-of-mu",
+    "bande_annonce": "lcbv2gYYzl4",
+    "short": "7nrb9LFEREU"
+  },
+  "itch": {
+    "commandes": [
+      "Keyboard",
+      "Mouse",
+      "Gamepad (any)",
+      "Xbox controller",
+      "Playstation controller"
+    ],
+    "duree": "A few minutes",
+    "joueurs": "1",
+    "langues": [
+      "English"
+    ],
+    "tags": [
+      "godot",
+      "2d",
+      "side-scroller",
+      "runner",
+      "fast-paced",
+      "speedrun",
+      "physics",
+      "atmospheric",
+      "singleplayer",
+      "short"
+    ],
+    "ia_declaree": [
+      "Graphics",
+      "Sound",
+      "Text",
+      "Code"
+    ]
+  },
+  "resume": {
+    "en": "The continent of Mu is sinking. You’re Ilo, a courier carrying your people’s names and songs in a lantern. Reach the lighthouse ahead of the wave so the boats can find their way.\n\nLet your board glide downhill. In the hollow, hold **Space** to build speed all the way up the ramp. In the air, open your sail with **Shift** to line up your board with the slope before landing.\n\nFive races, 352 memories to collect and three endings. Play in English with a keyboard, mouse or controller.",
+    "fr": "Le continent de Mu s’enfonce dans la mer. Vous incarnez Ilo, une messagère qui transporte dans sa lanterne les noms et les chants de tout un peuple. Pour guider les barques, il faut atteindre le phare avant la vague.\n\nLaissez filer la planche dans la descente. Au creux de la vallée, maintenez **Espace** pour prendre de l’élan jusqu’au tremplin. En vol, déployez la voile avec **Maj** pour épouser la pente à l’atterrissage.\n\nCinq courses, 352 souvenirs à recueillir et trois fins. Le jeu est en anglais et se joue au clavier, à la souris ou à la manette."
+  },
+  "fabrication": [
+    {
+      "etape": "idee",
+      "outils": [
+        "Claude Code"
+      ],
+      "texte": {
+        "en": "The theme **MU** suggested two ideas for the same race. Mu is the continent disappearing behind Ilo. In physics, μ is the coefficient of friction. Changing your grip at the right moment gets you through the valleys of the second theme, **VALLEY**.",
+        "fr": "Le thème **MU** m’a donné deux pistes pour la même course. Mu est le continent qui disparaît derrière Ilo. En physique, μ désigne le coefficient de frottement. C’est en changeant d’adhérence au bon moment qu’on traverse les vallées du second thème, **VALLEY**."
+      }
+    },
+    {
+      "etape": "code",
+      "outils": [
+        "Godot 4.7",
+        "Claude Code"
+      ],
+      "texte": {
+        "en": "The first control changed how the board gripped the ground. In playtests, landing on an uphill slope often killed the entire run. I suggested a sail to level the board in mid-air. The landing now depends on the angle between the board and the slope.",
+        "fr": "La première commande réglait l’accroche au sol. À l’essai, retomber sur une montée cassait souvent tout l’élan. J’ai proposé une voile pour redresser la planche en vol. La réception dépend maintenant de l’angle entre la planche et la pente."
+      }
+    },
+    {
+      "etape": "assets",
+      "outils": [
+        "OpenAI (Codex)",
+        "ElevenLabs",
+        "Suno"
+      ],
+      "texte": {
+        "en": "The scenery scrolls in layers. The light changes as you pass each of the two relay fires. The prologue and epilogue are comic strips voiced by Ilo and Taro.",
+        "fr": "Les paysages défilent sur plusieurs plans. Au passage des deux feux-relais, la lumière change. Le prologue et l’épilogue prennent la forme d’une bande dessinée où l’on entend Ilo et Taro."
+      }
+    },
+    {
+      "etape": "tests",
+      "outils": [
+        "Godot",
+        "Claude Code"
+      ],
+      "texte": {
+        "en": "A computer-controlled rider tests the courses. Its flight paths guide the placement of memories, and its times set the medal targets. It’s also the one riding the board in the trailer.",
+        "fr": "Un pilote automatique parcourt les pistes. Ses trajectoires servent à placer les souvenirs en vol et ses chronos à fixer les temps des médailles. C’est aussi lui qui tient la planche dans la bande-annonce."
+      }
+    },
+    {
+      "etape": "publication",
+      "outils": [
+        "itch.io"
+      ],
+      "texte": {
+        "en": "Version 0.2 saves your best time and your best haul of memories separately for each course. You can go for gold on one run and take the slower route for missing memories on the next. [Read the development log](https://anjao.itch.io/last-crest-of-mu/devlog/1857899/last-crest-of-mu-02-five-races-352-memories-and-a-better-jump).",
+        "fr": "La version 0.2 garde séparément le meilleur temps et la meilleure récolte de chaque piste. Vous pouvez viser l’or sur une course, puis prendre le chemin le plus lent pour récupérer les souvenirs manquants. [Lire le journal de développement en anglais](https://anjao.itch.io/last-crest-of-mu/devlog/1857899/last-crest-of-mu-02-five-races-352-memories-and-a-better-jump)."
+      }
+    }
+  ],
+  "ia": {
+    "code": {
+      "outil": "Claude Code",
+      "part_ia": {
+        "en": "Board physics, course building and automated rider.",
+        "fr": "Physique de la planche, construction des pistes et pilote automatique."
+      },
+      "mon_role": {
+        "en": "I suggested the sail, tested landings and tuned the difficulty of the chase.",
+        "fr": "J’ai proposé la voile et testé les réceptions, puis réglé la difficulté de la poursuite."
+      }
+    },
+    "graphismes": {
+      "outil": "OpenAI (Codex)",
+      "part_ia": {
+        "en": "Characters, scenery, map, interface and comic panels.",
+        "fr": "Personnages, décors, carte, interface et planches de BD."
+      },
+      "mon_role": {
+        "en": "I chose flat silhouettes, glowing memories and cream paper for the gauges.",
+        "fr": "J’ai choisi les silhouettes en aplats, les souvenirs lumineux et le papier crème des jauges."
+      }
+    },
+    "sons": {
+      "outil": "ElevenLabs",
+      "part_ia": {
+        "en": "Voices for Ilo and Taro, gliding sounds, wind and effects.",
+        "fr": "Voix d’Ilo et de Taro, glisse, vent et bruitages."
+      },
+      "mon_role": {
+        "en": "After playtesting, I replaced the short jump sound with a grunt from Ilo.",
+        "fr": "Après les essais, j’ai fait remplacer le bruit du petit saut par un cri d’effort d’Ilo."
+      }
+    },
+    "musique": {
+      "outil": "Suno",
+      "part_ia": {
+        "en": "Eight tracks for the jam and an existing track for the tutorial.",
+        "fr": "Huit morceaux pour la jam et une piste de l’atelier pour le tutoriel."
+      },
+      "mon_role": {
+        "en": "I used Suno to make the map theme and the victory and defeat music.",
+        "fr": "J’ai créé avec Suno le thème de la carte et les musiques de victoire et de défaite."
+      }
+    },
+    "textes": {
+      "outil": "Claude Code",
+      "part_ia": {
+        "en": "Comic dialogue and Taro’s instructions.",
+        "fr": "Dialogues de la BD et consignes de Taro."
+      },
+      "mon_role": {
+        "en": "I decided what the wave erases and what the Flame keeps safe.",
+        "fr": "J’ai choisi ce que la vague efface et ce que la Flamme préserve."
+      }
+    }
+  },
+  "lecons": [
+    {
+      "probleme": {
+        "en": "The first jump looks good, yet the row of memories is out of reach. Why?",
+        "fr": "Le premier saut paraît réussi, mais la rangée de souvenirs reste hors de portée. Pourquoi ?"
+      },
+      "essai": {
+        "en": "Pressing the button at the ramp gets the board airborne, but without enough speed.",
+        "fr": "En attendant le tremplin pour appuyer, on décolle bien, mais trop lentement."
+      },
+      "solution": {
+        "en": "The tutorial now shows where to start pushing, down in the hollow. The gauge turns gold at full speed.",
+        "fr": "Le tutoriel montre désormais où commencer à pousser, dès le creux. La jauge passe à l’or quand on atteint le plein élan."
+      }
+    },
+    {
+      "probleme": {
+        "en": "Getting caught just short of the finish could cost four minutes of riding.",
+        "fr": "Se faire rattraper à quelques mètres de la fin pouvait coûter quatre minutes de course."
+      },
+      "solution": {
+        "en": "Two relay fires mark each course. You restart at the last one you lit.",
+        "fr": "Deux feux-relais jalonnent chaque piste. La course reprend au dernier feu allumé."
+      }
+    }
+  ],
+  "theme": {
+    "titre_en_haut": true,
+    "fond": "#06262C",
+    "accent": "#FBEBD3",
+    "police": {
+      "famille": "Fredoka",
+      "fichier": "Fredoka.woff",
+      "style": "normal"
+    }
+  }
+}

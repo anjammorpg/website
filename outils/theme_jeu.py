@@ -43,6 +43,8 @@ JEUX = {
     "scrapjackers": "ferrailleurs",
     "shatterburst": "fracas",
     "corayne-act-1": "corayne-act1",
+    "last-crest-of-mu": "last-crest-of-mu",
+    "late-arrivals": "late-arrivals",
 }
 
 # fichier de police → (nom de famille CSS, licence, style)
@@ -50,6 +52,7 @@ FAMILLES = {
     "Cinzel-Variable.ttf": ("Cinzel", "OFL-Cinzel.txt", "normal"),
     "EBGaramond-Italic.ttf": ("EB Garamond", "OFL-EBGaramond.txt", "italic"),
     "Fredoka.ttf": ("Fredoka", "Fredoka-OFL.txt", "normal"),
+    "Marcellus-Regular.ttf": ("Marcellus", "Marcellus-OFL.txt", "normal"),
     "VT323-Regular.ttf": ("VT323", "VT323-OFL.txt", "normal"),
     "Bangers-Regular.ttf": ("Bangers", "OFL-Bangers.txt", "normal"),
     "GermaniaOne-Regular.ttf": ("Germania One", "OFL_GermaniaOne.txt", "normal"),

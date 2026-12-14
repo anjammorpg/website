@@ -41,6 +41,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/"/>
   </url>
   <url>
+    <loc>https://anjao.netlify.app/en/jams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/jams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/jams/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/jams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/jams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/jams/"/>
+  </url>
+  <url>
     <loc>https://anjao.netlify.app/en/games/surge/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/surge/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/surge/"/>
@@ -149,6 +159,26 @@
     <loc>https://anjao.netlify.app/fr/games/corayne-act-1/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/corayne-act-1/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/corayne-act-1/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/late-arrivals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/late-arrivals/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/late-arrivals/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/late-arrivals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/late-arrivals/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/late-arrivals/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/en/games/last-crest-of-mu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/last-crest-of-mu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/last-crest-of-mu/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/last-crest-of-mu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/last-crest-of-mu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/last-crest-of-mu/"/>
   </url>
   <url>
     <loc>https://anjao.netlify.app/en/suggest/</loc>

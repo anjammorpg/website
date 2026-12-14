@@ -1,0 +1,191 @@
+{
+  "id": "late-arrivals",
+  "statut": "complet",
+  "titre": "Late Arrivals",
+  "nom_projet": "LateArrivals",
+  "ordre": 12,
+  "genre": {
+    "en": "Tile placement puzzle",
+    "fr": "Puzzle de placement"
+  },
+  "genre_itch": "Puzzle",
+  "version": "1.20",
+  "date_sortie": "2026-12-05",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": false,
+  "liens": {
+    "itch": "https://anjao.itch.io/late-arrivals",
+    "bande_annonce": "NIQzxc2Coa8",
+    "short": "fnXVFMtYSQk"
+  },
+  "itch": {
+    "commandes": [
+      "Mouse"
+    ],
+    "duree": "A few minutes",
+    "joueurs": "1",
+    "langues": [
+      "English"
+    ],
+    "tags": [
+      "cozy",
+      "ghosts",
+      "funny",
+      "spooky",
+      "mouse-only",
+      "cartoon",
+      "short",
+      "singleplayer",
+      "2d",
+      "godot"
+    ],
+    "ia_declaree": [
+      "Graphics",
+      "Sound",
+      "Text",
+      "Code"
+    ]
+  },
+  "resume": {
+    "en": "The front desk at the Halfway Hotel closes at six. Every morning at 6:01, Mr Thorne turns up. Did you save him a room?\n\nYour guests are ghosts. One has a teapot, another an empty cup. Drag them into their rooms with the mouse and rotate the ones marked with an arrow. When the two halves of a medallion meet across a wall, tea is served.\n\nWork your way from two rooms to nine over ten nights, then try thirty more puzzles in **Full House** mode. The game is in English.",
+    "fr": "À l’hôtel Halfway, la réception ferme à 6 h. Tous les matins, à 6 h 01, M. Thorne se présente. Vous lui avez gardé une chambre ?\n\nVos clients sont des fantômes. L’un a une théière, son voisin une tasse vide. Faites glisser les clients à la souris et faites pivoter ceux qui portent une flèche. Quand les deux moitiés d’un médaillon se rejoignent à travers le mur, le thé est servi.\n\nDix nuits pour passer de deux à neuf chambres, puis trente casse-têtes en mode **Full House**. Le jeu est en anglais."
+  },
+  "fabrication": [
+    {
+      "etape": "idee",
+      "outils": [
+        "Claude Code"
+      ],
+      "texte": {
+        "en": "The theme for All Tools Allowed #4 was **LATE**. I picked a hotel where the recently departed check in late at night. Naturally, the late Mr Thorne is always late.",
+        "fr": "Le thème d’All Tools Allowed #4 tenait en un mot, **LATE**. En anglais, « the late Mr Thorne » signifie « feu M. Thorne ». J’ai choisi un hôtel où les défunts arrivent tard dans la nuit, avec un habitué qui arrive toujours en retard."
+      }
+    },
+    {
+      "etape": "code",
+      "outils": [
+        "Godot 4.7",
+        "Claude Code",
+        "Python"
+      ],
+      "texte": {
+        "en": "Placing guests on their favourite floors felt too easy in the first prototype. I suggested cards with half a picture on each edge. One quarter turn changes all four possible matches. A Python program builds the puzzles and checks their solutions.",
+        "fr": "Au premier essai, placer les clients selon leurs préférences d’étage m’a paru trop simple. J’ai proposé des cartes avec un demi-motif sur chaque bord. Un quart de tour change alors les quatre voisins possibles. Un programme en Python fabrique les grilles et en cherche les solutions."
+      }
+    },
+    {
+      "etape": "assets",
+      "outils": [
+        "OpenAI (Codex)",
+        "ElevenLabs",
+        "Suno"
+      ],
+      "texte": {
+        "en": "I wanted players to be able to read a match without relying on colour. A tab fits into a notch. When the pictures match, they turn into a single image, the medallion pops out and you hear a click.",
+        "fr": "J’ai voulu qu’on puisse jouer sans se fier aux couleurs. Une pièce pleine s’emboîte dans une pièce creuse. Au bon raccord, les deux dessins se transforment, le médaillon grossit et on entend un déclic."
+      }
+    },
+    {
+      "etape": "tests",
+      "outils": [
+        "Godot"
+      ],
+      "texte": {
+        "en": "After three people tried the game, I made sure all four sides of a card stayed visible, even against a closed room. You can plan a swap before moving the first ghost.",
+        "fr": "Après les essais de trois joueurs, j’ai fait garder les quatre bords de chaque carte visibles, même contre une chambre fermée. On peut ainsi préparer un échange avant de déplacer le premier fantôme."
+      }
+    },
+    {
+      "etape": "publication",
+      "outils": [
+        "itch.io"
+      ],
+      "texte": {
+        "en": "The browser version saves your progress and records. There’s also a Windows download. You play both versions with the mouse.",
+        "fr": "La version navigateur garde la progression et les records. On peut aussi télécharger le jeu pour Windows. Les deux versions se jouent à la souris."
+      }
+    }
+  ],
+  "ia": {
+    "code": {
+      "outil": "Claude Code",
+      "part_ia": {
+        "en": "Placement rules, puzzle generator and solver.",
+        "fr": "Règles de placement, génération et résolution des grilles."
+      },
+      "mon_role": {
+        "en": "I designed the matching rules and the progression of the first few nights.",
+        "fr": "J’ai conçu les raccords et la progression des premières nuits."
+      }
+    },
+    "graphismes": {
+      "outil": "OpenAI (Codex)",
+      "part_ia": {
+        "en": "Hotel, ghosts, medallions and interface.",
+        "fr": "Hôtel, fantômes, médaillons et interface."
+      },
+      "mon_role": {
+        "en": "I asked for more distinctive silhouettes and interlocking pieces.",
+        "fr": "J’ai demandé des silhouettes plus distinctes et des pièces qui s’emboîtent."
+      }
+    },
+    "sons": {
+      "outil": "ElevenLabs",
+      "part_ia": {
+        "en": "Sixteen effects and one ambient track for the jam, plus eight existing interface sounds.",
+        "fr": "Seize bruitages et une ambiance pour la jam, huit sons d’interface repris de l’atelier."
+      },
+      "mon_role": {
+        "en": "I swapped the ghost’s sigh for a quieter paper rustle when picking up a card.",
+        "fr": "J’ai fait remplacer le souffle du fantôme par un froissement de papier plus discret quand on prend une carte."
+      }
+    },
+    "musique": {
+      "outil": "Suno",
+      "part_ia": {
+        "en": "A title waltz and three tracks from the workshop library.",
+        "fr": "Une valse pour le titre et trois morceaux de la bibliothèque de l’atelier."
+      },
+      "mon_role": {
+        "en": "I picked the waltz and asked for its introduction to play just once.",
+        "fr": "J’ai choisi la valse et demandé que son introduction ne passe qu’une fois."
+      }
+    },
+    "textes": {
+      "outil": "Claude Code",
+      "part_ia": {
+        "en": "Lines for the guests and Barnaby the bellhop.",
+        "fr": "Répliques des clients et de Barnaby, le groom."
+      },
+      "mon_role": {
+        "en": "I set the arrival time at 6:01 and asked for a new remark from Barnaby each morning.",
+        "fr": "J’ai fixé l’arrivée à 6 h 01 et demandé à Barnaby de commenter chaque retard."
+      }
+    }
+  },
+  "lecons": [
+    {
+      "probleme": {
+        "en": "How do you add urgency while giving players time to think?",
+        "fr": "Comment ajouter un peu d’urgence sans empêcher le joueur de réfléchir ?"
+      },
+      "solution": {
+        "en": "Once Mr Thorne checks in, each move advances the clock by a minute. Spend five minutes thinking with your hand off the mouse and the clock stays still. You can also switch the limit off.",
+        "fr": "Une fois M. Thorne installé, chaque coup fait avancer l’horloge d’une minute. Si vous réfléchissez cinq minutes sans toucher à la souris, il ne se passe rien. On peut aussi désactiver la limite."
+      }
+    }
+  ],
+  "theme": {
+    "titre_en_haut": true,
+    "fond": "#142632",
+    "accent": "#E9D3A0",
+    "police": {
+      "famille": "Marcellus",
+      "fichier": "Marcellus-Regular.woff",
+      "style": "normal"
+    }
+  }
+}

@@ -32,6 +32,10 @@
       "en": "Games",
       "fr": "Jeux"
     },
+    "jams": {
+      "en": "Jams",
+      "fr": "Jams"
+    },
     "proposer": {
       "en": "Suggest a game",
       "fr": "Proposer un jeu"
@@ -397,6 +401,40 @@
     "intro": {
       "en": "Every game is free on itch.io. Each page tells how it was made.",
       "fr": "Tous les jeux sont gratuits sur itch.io. Chaque page raconte comment il a été fait."
+    }
+  },
+  "jams": {
+    "titre": {"en": "Game jams", "fr": "Game jams"},
+    "intro": {
+      "en": "Some jams give me 72 hours to make a game. Others let me bring back a game from the workshop with a new update.",
+      "fr": "Certaines jams me donnent 72 heures pour créer un jeu. D’autres me permettent de présenter une nouvelle version d’un jeu de l’atelier."
+    },
+    "resultats": {"en": "Results", "fr": "Résultats"},
+    "attente": {"en": "Awaiting results", "fr": "En attente des résultats"},
+    "fin": {"en": "Voting deadline", "fr": "Fin des votes"},
+    "theme": {"en": "Theme", "fr": "Thème"},
+    "themes": {"en": "Themes", "fr": "Thèmes"},
+    "sur": {"en": "out of", "fr": "sur"},
+    "notes": {"en": "ratings", "fr": "notes"},
+    "note": {"en": "rating", "fr": "note"},
+    "critere": {"en": "Criterion", "fr": "Critère"},
+    "score": {"en": "Score", "fr": "Note"},
+    "rang": {"en": "Rank", "fr": "Rang"},
+    "fiche": {"en": "View game", "fr": "Voir le jeu"},
+    "classement": {"en": "Full results on itch.io", "fr": "Classement sur itch.io"},
+    "soumission": {"en": "Entry on itch.io", "fr": "Participation sur itch.io"},
+    "lien": {"en": "Jam on itch.io", "fr": "Jam sur itch.io"},
+    "criteres_fr": {
+      "Player Experience": "Expérience de jeu",
+      "Cohesion & Craft": "Cohérence et réalisation",
+      "Theme": "Thème",
+      "Overall Enjoyment": "Plaisir de jeu",
+      "Theme Fidelity & Creativity": "Respect du thème et créativité",
+      "AI Direction & Adaptability": "Direction de l’IA et adaptation",
+      "Production Velocity": "Vitesse de production",
+      "Replayability": "Rejouabilité",
+      "Creativity": "Créativité",
+      "Overall Experience": "Expérience globale"
     }
   },
   "proposer": {

@@ -9,6 +9,7 @@ Sources :
     donnees/jeux/*.json      un fichier par jeu (format : GAME_PAGE_FORMAT.md)
     donnees/videos.json      dernières vidéos de la chaîne
     donnees/journal.json     devlogs
+    donnees/jams.json        participations et résultats publics des jams
     assets/                  styles, scripts, images
     pages_fixes/             pages écrites à la main (Corayne), recopiées telles quelles ;
                              seuls leur menu et leur pied de page sont remplacés
@@ -20,6 +21,7 @@ import html
 import json
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -30,6 +32,7 @@ LANGUES = ("en", "fr")
 
 SITE: dict = {}
 JEUX: list = []
+JAMS: list = []
 VIDEOS: list = []
 JOURNAL: dict = {}
 TODOS: list = []          # (page, texte) — pour TODO.md
@@ -127,7 +130,7 @@ ICONE_YOUTUBE = ('<svg width="22" height="22" viewBox="0 0 24 24" fill="currentC
 
 def entrees_menu() -> list:
     menu = [("", "accueil"), ("workflow/", "workflow"), ("ai/", "ia"), ("games/", "jeux"),
-            ("suggest/", "proposer"), ("artists/", "collaborer"), ("journal/", "journal")]
+            ("jams/", "jams"), ("suggest/", "proposer"), ("artists/", "collaborer"), ("journal/", "journal")]
     if SITE.get("toolbox_visible"):
         menu.append(("toolbox/", "toolbox"))
     return menu
@@ -479,6 +482,116 @@ def page_jeux(lang: str) -> None:
     page(lang, "games/", tr(J["titre"], lang), tr(J["intro"], lang), contenu)
 
 
+def place(rang: int, lang: str) -> str:
+    if lang == "fr":
+        suffixe = "er" if rang == 1 else "e"
+    else:
+        suffixe = "th" if 11 <= rang % 100 <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(rang % 10, "th")
+    return f"{rang}<sup>{suffixe}</sup>"
+
+
+def ancre_jam(jam: dict) -> str:
+    return f"{jam['jam']}-{jam['jeu']}"
+
+
+def renvois_jams(jeu: dict, lang: str) -> str:
+    liens = []
+    for jam in JAMS:
+        if jam["jeu"] == jeu["id"]:
+            r = jam.get("resultat")
+            infos = (f'{place(r["rang"], lang)} {tr(SITE["jams"]["sur"], lang)} {r["total"]}'
+                     if r else tr(SITE["jams"]["attente"], lang))
+            liens.append(f'<a href="{url(lang, "jams/#" + ancre_jam(jam))}">'
+                         f'{e(jam["nom"])} · {infos} <span aria-hidden="true">→</span></a>')
+    return f'<div class="liens-jams">{"".join(liens)}</div>' if liens else ""
+
+
+def carte_jam(jam: dict, lang: str) -> str:
+    J = SITE["jams"]
+
+    def label(cle):
+        return e(tr(J[cle], lang))
+
+    def note(valeur):
+        nombre = f"{valeur:.3f}"
+        if nombre.endswith("0"):
+            nombre = nombre[:-1]
+        return nombre.replace(".", ",") if lang == "fr" else nombre
+
+    jeu = jeu_par_id(jam["jeu"])
+    fiche = url(lang, "games/" + jeu["id"] + "/")
+    adresse = "https://itch.io/jam/" + jam["jam"]
+    themes = " + ".join(e(t) for t in jam["themes"])
+    if themes:
+        themes = label("themes" if len(jam["themes"]) > 1 else "theme") + " · " + themes
+    date = date_lisible(jam["fin_votes"], lang)
+    date_html = f'<time datetime="{jam["fin_votes"]}">{e(date)}</time>' if date else ""
+    r = jam.get("resultat")
+    tableau = ""
+    if r:
+        image = image_jeu(jeu, "carte.jpg")
+        lien, action = adresse + "/results", label("classement")
+        nb = r["notes"]
+        bilan = f"""<div class="jam__bilan">
+            <div><strong>{place(r['rang'], lang)}</strong> {label('sur')} {r['total']}</div>
+            <div><strong>{note(r['score'])}</strong> / 5 <span>({nb} {label('note' if nb == 1 else 'notes')})</span></div>
+          </div>"""
+        lignes = ""
+        for critere in r["criteres"]:
+            nom = critere["nom"]
+            if lang == "fr":
+                nom = J["criteres_fr"].get(nom, nom)
+            lignes += (f'<tr><th scope="row">{e(nom)}</th><td>{note(critere["score"])}</td>'
+                       f'<td>{place(critere["rang"], lang)}</td></tr>')
+        if lignes:
+            tableau = f"""<div class="jam__details"><table>
+            <caption class="sr-only">{e(jeu['titre'])} — {e(jam['nom'])}</caption>
+            <thead><tr><th scope="col">{label('critere')}</th><th scope="col">{label('score')} / 5</th>
+              <th scope="col">{label('rang')}</th></tr></thead>
+            <tbody>{lignes}</tbody>
+          </table></div>"""
+    else:
+        image = image_jeu(jeu, "wide_cover.jpg") or image_jeu(jeu, "carte.jpg")
+        lien = jam.get("soumission") or adresse
+        action = label("soumission" if jam.get("soumission") else "lien")
+        bilan = f'<p class="jam__fin">{label("fin")} · {date_html}</p>' if date else ""
+    meta = " · ".join(t for t in (themes, date_html if r else "") if t)
+    return f"""<article id="{ancre_jam(jam)}" class="jam {'jam--resultat' if r else 'jam--attente'}">
+        <a class="jam__image" href="{fiche}" aria-label="{e(jeu['titre'])}">
+          <img src="{image}" alt="" loading="lazy">
+        </a>
+        <div class="jam__corps">
+          <p class="jam__meta">{meta}</p>
+          <h3><a href="{fiche}">{e(jeu['titre'])}</a></h3>
+          <p class="jam__nom">{e(jam['nom'])}</p>
+          {bilan}
+          <div class="jam__actions">
+            <a href="{fiche}">{label('fiche')} <span aria-hidden="true">→</span></a>
+            <a href="{e(lien)}">{action} <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>{tableau}
+      </article>"""
+
+
+def page_jams(lang: str) -> None:
+    PAGE_COURANTE[0] = "Jams"
+    J = SITE["jams"]
+    titre, intro = tr(J["titre"], lang), tr(J["intro"], lang)
+    contenu = f"""    <section class="page-titre"><div class="container">
+      <h1>{e(titre)}</h1><p>{e(intro)}</p></div></section>
+    <div class="container palmares">"""
+    for publie, cle in ((True, "resultats"), (False, "attente")):
+        entrees = [j for j in JAMS if bool(j.get("resultat")) == publie]
+        if entrees:
+            entrees.sort(key=lambda j: j["fin_votes"] or ("0000" if publie else "9999"), reverse=publie)
+            cartes = "".join(carte_jam(j, lang) for j in entrees)
+            contenu += f"""<section>
+        <h2>{e(tr(J[cle], lang))}</h2>
+        <div class="jams-{cle}">{cartes}</div>
+      </section>"""
+    page(lang, "jams/", titre, intro, contenu + "</div>")
+
+
 def page_jeu(jeu: dict, lang: str) -> None:
     PAGE_COURANTE[0] = f"Page du jeu {jeu['titre']}"
     S = SITE["sections_jeu"]
@@ -509,7 +622,8 @@ def page_jeu(jeu: dict, lang: str) -> None:
         titre_html = f'<h1 class="tete-jeu__logo"><img src="{logo}" alt="{e(jeu["titre"])}"></h1>'
     else:
         titre_html = f'<h1 class="tete-jeu__titre">{e(jeu["titre"])}</h1>'
-    contenu = f"""    <section class="tete-jeu" style="background-image:url('{fond}')">
+    cadrage = " tete-jeu--haut" if jeu.get("theme", {}).get("titre_en_haut") else ""
+    contenu = f"""    <section class="tete-jeu{cadrage}" style="background-image:url('{fond}')">
       <div class="container tete-jeu__contenu">
         {titre_html}
         <p class="tete-jeu__infos">{' · '.join(infos)}</p>
@@ -542,7 +656,7 @@ def page_jeu(jeu: dict, lang: str) -> None:
             bref = bloc(jeu.get('resume', ''), lang, 'intro')
         sections += f"""<section class="section section--serree"><div class="container">
         {titre_section(tr(S['en_bref'], lang))}
-        {bref}
+        {bref}{renvois_jams(jeu, lang)}
         {galerie(captures(jeu, 'captures'), jeu['titre'])}
       </div></section>"""
 
@@ -903,6 +1017,20 @@ def numeroter_styles_et_scripts() -> None:
             page_html.write_text(nouveau, encoding="utf-8")
 
 
+def charger_jams() -> None:
+    # Sur le PC de l'atelier, utiliser le même environnement que l'importateur itch.io.
+    # Une copie autonome du site reste constructible avec Python seul.
+    source = RACINE.parent / "Godot" / "itch" / "jams"
+    if source.is_dir():
+        python = Path.home() / ".cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe"
+        if python.is_file():
+            subprocess.run([str(python), "-B", "-X", "utf8", str(RACINE / "outils" / "importer_jams.py"),
+                            str(source)], check=True)
+        else:
+            print("Jams : environnement d’import absent, données enregistrées conservées.")
+    JAMS[:] = [j for j in lire_json(DONNEES / "jams.json") if jeu_par_id(j["jeu"])]
+
+
 def main() -> None:
     global SITE, VIDEOS, JOURNAL
     if "--hors-ligne" not in sys.argv:
@@ -917,6 +1045,7 @@ def main() -> None:
     JEUX.extend(sorted((lire_json(p) for p in (DONNEES / "jeux").glob("*.json")),
                        key=lambda j: (j.get("ordre", 999), j["titre"])))
     reprendre_bandes_annonces()
+    charger_jams()
 
     if PUBLIC.exists():
         shutil.rmtree(PUBLIC)
@@ -928,6 +1057,7 @@ def main() -> None:
         page_workflow(lang)
         page_ia(lang)
         page_jeux(lang)
+        page_jams(lang)
         for jeu in JEUX:
             page_jeu(jeu, lang)
         page_proposer(lang)

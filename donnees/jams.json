@@ -1,0 +1,71 @@
+[
+  {
+    "jeu": "late-arrivals",
+    "jam": "all-tools-allowed-4",
+    "nom": "All Tools Allowed #4",
+    "themes": [
+      "LATE"
+    ],
+    "fin_votes": "2026-12-11",
+    "soumission": "",
+    "resultat": {
+      "notes": 10,
+      "score": 3.9,
+      "rang": 4,
+      "total": 61,
+      "criteres": [
+        {
+          "nom": "Cohesion & Craft",
+          "score": 4.2,
+          "rang": 2
+        },
+        {
+          "nom": "Theme",
+          "score": 4,
+          "rang": 5
+        },
+        {
+          "nom": "Player Experience",
+          "score": 3.7,
+          "rang": 7
+        },
+        {
+          "nom": "Immersion",
+          "score": 3.7,
+          "rang": 9
+        }
+      ]
+    }
+  },
+  {
+    "jeu": "last-crest-of-mu",
+    "jam": "ultimate-ai-powered-game-jam-9",
+    "nom": "Ultimate AI-Powered Game Jam #9",
+    "themes": [
+      "MU",
+      "VALLEY"
+    ],
+    "fin_votes": "2026-12-17",
+    "soumission": "https://itch.io/jam/ultimate-ai-powered-game-jam-9/rate/5588089"
+  },
+  {
+    "jeu": "hoardhold",
+    "jam": "mauspi-lab-jam-2",
+    "nom": "Mauspi Lab Jam #2",
+    "themes": [
+      "ONE MORE TRY!"
+    ],
+    "fin_votes": "2026-12-21",
+    "soumission": "https://itch.io/jam/mauspi-lab-jam-2/rate/5248872"
+  },
+  {
+    "jeu": "shatterburst",
+    "jam": "mauspi-lab-jam-2",
+    "nom": "Mauspi Lab Jam #2",
+    "themes": [
+      "ONE MORE TRY!"
+    ],
+    "fin_votes": "2026-12-21",
+    "soumission": "https://itch.io/jam/mauspi-lab-jam-2/rate/5491501"
+  }
+]
