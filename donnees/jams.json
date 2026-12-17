@@ -46,7 +46,35 @@
       "VALLEY"
     ],
     "fin_votes": "2026-12-17",
-    "soumission": "https://itch.io/jam/ultimate-ai-powered-game-jam-9/rate/5588089"
+    "soumission": "https://itch.io/jam/ultimate-ai-powered-game-jam-9/rate/5588089",
+    "resultat": {
+      "notes": 9,
+      "score": 4.222,
+      "rang": 2,
+      "total": 46,
+      "criteres": [
+        {
+          "nom": "AI Direction & Adaptability",
+          "score": 4.222,
+          "rang": 2
+        },
+        {
+          "nom": "Overall Enjoyment",
+          "score": 4.222,
+          "rang": 2
+        },
+        {
+          "nom": "Theme Fidelity & Creativity",
+          "score": 4.222,
+          "rang": 3
+        },
+        {
+          "nom": "Production Velocity",
+          "score": 4.111,
+          "rang": 4
+        }
+      ]
+    }
   },
   {
     "jeu": "hoardhold",
