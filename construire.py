@@ -241,6 +241,12 @@ def video(identifiant: str, titre: str, lang: str, format_video: str = "video") 
     """Miniature cliquable : le lecteur YouTube ne se charge qu'au clic."""
     if not identifiant:
         return ""
+    # Adapter les légendes du site sans modifier les titres du flux YouTube.
+    titre = (titre.replace(" (free browser game)", "")
+                  .replace("Play Free in Your Browser", "Play in Your Browser")
+                  .replace(", Free in Your Browser", " in Your Browser")
+                  .replace(" – Free ", " – ")
+                  .replace(" | Free ", " | "))
     classe = " video--short" if format_video == "short" else ""
     return f"""<figure class="video{classe}" data-id="{e(identifiant)}">
         <button class="video__bouton" type="button" aria-label="{e(lib('lire_video', lang))}{' :' if lang == 'fr' else ':'} {e(titre)}">
