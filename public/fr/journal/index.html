@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Journal — Anja&#x27;s Vibe Workshop</title>
-  <meta name="description" content="Vidéos">
+  <meta name="description" content="Retrouvez les journaux de développement des jeux de l’atelier, les vidéos et les Shorts.">
   <meta property="og:title" content="Journal — Anja&#x27;s Vibe Workshop">
-  <meta property="og:description" content="Vidéos">
+  <meta property="og:description" content="Retrouvez les journaux de développement des jeux de l’atelier, les vidéos et les Shorts.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://anjao.netlify.app/assets/images/site/bandeau_haut.jpg">
   <meta property="og:locale" content="fr_FR">
@@ -16,6 +16,8 @@
   <link rel="alternate" hreflang="x-default" href="/en/journal/">
   <link rel="stylesheet" href="/assets/css/main.css?v=effe917801">
   <link rel="stylesheet" href="/assets/css/atelier.css?v=1accd7a2a8">
+  <link rel="stylesheet" href="/assets/css/journal.css?v=dbdcea8845">
+  <script defer src="/assets/js/journal.js?v=aacb47768d"></script>
 </head>
 <body class="page-atelier">
   <header class="header">
@@ -42,21 +44,234 @@
   </header>
   <main>
     <section class="page-titre"><div class="container"><h1>Journal</h1></div></section>
-    <section class="section section--serree">
-      <div class="container container--narrow">
-        <h2 class="section-title">Devlogs</h2>
-        <div class="devlogs"><article class="devlog"><img src="/assets/images/journal/bell-rapport-2.jpg" alt="" loading="lazy"><div>
-          <p class="devlog__date">17 décembre 2026</p><h3><a href="https://anjao.itch.io/bell-and-associates/devlog/1875614/devlog-v02-six-languages-and-a-new-look-for-little-common" target="_blank" rel="noopener">Bell &amp; Associates — Little Common en six langues</a></h3><p>Les bulles permettent de lire les répliques sans quitter la postière des yeux. Le carnet de Ben se feuillette désormais en six langues, y compris le conseil de ne pas lécher les preuves.</p></div></article><article class="devlog"><img src="/assets/images/journal/bell-rapport-1.jpg" alt="" loading="lazy"><div>
-          <p class="devlog__date">17 décembre 2026</p><h3><a href="https://anjao.itch.io/bell-and-associates/devlog/1873538/bell-associates-little-common-ben-coopers-first-field-report" target="_blank" rel="noopener">Bell &amp; Associates — Le premier rapport de Ben Cooper</a></h3><p>Ben réclame le remboursement de deux tours du monde. Miss Bell aimerait connaître la distance parcourue à pied. Voici le premier rapport du stagiaire chargé d’enquêter sur la victoire de sa patronne au concours de pâtisserie.</p></div></article><article class="devlog"><img src="/assets/images/journal/daedalus_combinaison.jpg" alt="" loading="lazy"><div>
-          <p class="devlog__date">4 décembre 2026</p><h3><a href="https://anjao.itch.io/daedalus/devlog/1831780/daedalus-03-the-suit-update" target="_blank" rel="noopener">Daedalus 0.3 : la mise à jour de la combinaison</a></h3><p>La combinaison d&#x27;Ilse Varga compte enfin : un écran d&#x27;équipement à huit emplacements, des améliorations payées avec les éclats lâchés par les ennemis, quatre modules de rayon montés un à la fois, les missiles sur leur propre bouton et une carte en photos. Hespéra garde ses vingt salles ; l&#x27;atelier a déjà les outils des prochaines.</p></div></article><article class="devlog"><img src="/assets/images/journal/daedalus_combat.jpg" alt="" loading="lazy"><div>
-          <p class="devlog__date">3 décembre 2026</p><h3><a href="https://anjao.itch.io/daedalus/devlog/1827082/daedalus-02-the-combat-update" target="_blank" rel="noopener">Daedalus 0.2 : la mise à jour du combat</a></h3><p>La descente d&#x27;Ilse Varga dans la colonie muette d&#x27;Hespéra devient bien plus physique : tir maintenu avec visée libre, laser chargé, blaster qui monte en puissance, ennemis qui chargent, piquent et tirent en salve, éclats à ramasser, stations de sauvegarde qui téléportent. Le jeu remplit maintenant toute la fenêtre.</p></div></article><article class="devlog"><img src="/assets/images/journal/phalanx_navigateur.jpg" alt="" loading="lazy"><div>
-          <p class="devlog__date">29 novembre 2026</p><h3><a href="https://anjao.itch.io/phalanx/devlog/1822084/phalanx-is-now-playable-in-your-browser" target="_blank" rel="noopener">Phalanx se joue maintenant dans le navigateur</a></h3><p>Plus besoin de téléchargement : cliquez sur « Run game » sur la page itch.io et menez votre armée dans la campagne « The Salt Crown ».</p></div></article><article class="devlog"><img src="/assets/images/journal/daedalus_navigateur.jpg" alt="" loading="lazy"><div>
-          <p class="devlog__date">29 novembre 2026</p><h3><a href="https://anjao.itch.io/daedalus/devlog/1819944/daedalus-is-now-playable-in-your-browser" target="_blank" rel="noopener">Daedalus se joue maintenant dans le navigateur</a></h3><p>Plus besoin de téléchargement : le metroidvania de science-fiction se lance directement dans le navigateur. Descendez dans la colonie minière silencieuse d&#x27;Hespera.</p></div></article><article class="devlog"><img src="/assets/images/journal/hoardhold_navigateur.jpg" alt="" loading="lazy"><div>
-          <p class="devlog__date">29 novembre 2026</p><h3><a href="https://anjao.itch.io/hoardhold/devlog/1817616/hoardhold-is-now-playable-in-your-browser" target="_blank" rel="noopener">HoardHold se joue maintenant dans le navigateur</a></h3><p>Plus besoin de téléchargement : incarnez le boss final et défendez votre trésor contre des vagues d&#x27;aventuriers, directement dans le navigateur.</p></div></article></div>
+    <section class="section section--serree journal">
+      <div id="billets" class="container">
+        <div class="journal-barre">
+          <h2>Devlogs</h2>
+          <span class="journal-compte" role="status" data-sur="sur">35</span>
+          <select id="jeu-journal" aria-label="Filtrer par jeu" hidden>
+            <option value="">Tous les jeux</option><option value="bell-and-associates">Bell &amp; Associates: Little Common</option><option value="blacktop">Blacktop</option><option value="corayne-act-1">Corayne Act 1</option><option value="daedalus">Daedalus</option><option value="glissimo">Glissimo</option><option value="guildhall">Guildhall</option><option value="hoardhold">HoardHold</option><option value="last-crest-of-mu">Last Crest of Mu</option><option value="phalanx">Phalanx</option><option value="scrapjackers">Scrapjackers</option><option value="shatterburst">Shatterburst</option><option value="surge">Surge</option><option value="the-depths">The Depths</option>
+          </select>
+          <a href="#videos">Vidéos et Shorts ↓</a>
+        </div>
+        <div class="journal-grille"><article class="billet" data-jeu="daedalus"><img src="/assets/images/journal/daedalus-1876463.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-18">18 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/daedalus/devlog/1876463/daedalus-06-seven-bosses-too-easy-ilse-wants-a-second-opinion" target="_blank" rel="noopener">Daedalus 0.6 — Sept boss trop faciles ? Ilse veut un deuxième avis</a></h3><p>Le Glouton a la tête montée sur ressort. Essayez de lui faire avaler une bombe ! Sur Windows, vous pouvez tester chacun des sept combats sans refaire le trajet.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="bell-and-associates"><img src="/assets/images/journal/bell-rapport-2.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-17">17 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/bell-and-associates/devlog/1875614/devlog-v02-six-languages-and-a-new-look-for-little-common" target="_blank" rel="noopener">Bell &amp; Associates — Little Common en six langues</a></h3><p>Les bulles permettent de lire les répliques sans quitter la postière des yeux. Le carnet de Ben se feuillette désormais en six langues, y compris le conseil de ne pas lécher les preuves.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="bell-and-associates"><img src="/assets/images/journal/bell-rapport-1.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-17">17 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/bell-and-associates/devlog/1873538/bell-associates-little-common-ben-coopers-first-field-report" target="_blank" rel="noopener">Bell &amp; Associates — Le premier rapport de Ben Cooper</a></h3><p>Ben réclame le remboursement de deux tours du monde. Miss Bell aimerait connaître la distance parcourue à pied. Voici le premier rapport du stagiaire chargé d’enquêter sur la victoire de sa patronne au concours de pâtisserie.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="glissimo"><img src="/assets/images/journal/glissimo-1873055.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-17">17 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/glissimo/devlog/1873055/glissimo-02-sorry-ember-one-more-trip-down-the-well" target="_blank" rel="noopener">Glissimo 0.2 — Pardon, Ember. Encore un petit tour dans le puits</a></h3><p>Juste avant de tomber, Ember vous regarde droit dans les yeux. Les 24 énigmes du Jardin de Minuit ont gagné des animations et des traînées de lumière. Vos solutions fonctionnent toujours.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="daedalus"><img src="/assets/images/journal/daedalus-1872263.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-17">17 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/daedalus/devlog/1872263/daedalus-05-hespera-has-65-rooms-ilse-counted" target="_blank" rel="noopener">Daedalus 0.5 — Ilse a compté les 65 salles d’Hespéra</a></h3><p>Timo a dessiné 60 salles sur sa carte. Ilse en a traversé cinq de plus. Avec 23 nouvelles salles, la campagne se joue désormais du hangar jusqu’au dénouement.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="phalanx"><img src="/assets/images/journal/phalanx-1872172.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-17">17 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/phalanx/devlog/1872172/phalanx-02-flying-horses" target="_blank" rel="noopener">Phalanx 0.2 — Des chevaux volants ?</a></h3><p>Le chevalier saute la barricade et les tonneaux restent debout. Les animations montrent le trajet des assaillants. Sous le portrait des commandants, on voit déjà les prochaines attaques.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="blacktop"><img src="/assets/images/journal/blacktop-1871380.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-16">16 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/blacktop/devlog/1871380/blacktop-04-that-barrel-was-meant-for-me" target="_blank" rel="noopener">Blacktop 0.4 — Ce tonneau était pour moi</a></h3><p>Lancez une caisse en hauteur ou faites rouler un tonneau. Si vous alignez trois adversaires, le strike rapporte 500 points. Bull lance plus loin que Mona.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="blacktop"><img src="/assets/images/journal/blacktop-1868810.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-15">15 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/blacktop/devlog/1868810/blacktop-03-three-kicks-eight-combos-and-a-mean-right-uppercut" target="_blank" rel="noopener">Blacktop 0.3 — Trois coups de pied, huit enchaînements et un sacré uppercut</a></h3><p>Essayez trois coups de pied de suite. Le troisième expédie l’adversaire à l’autre bout de la rue. En alternant poings et pieds, vous avez huit enchaînements à explorer.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="surge"><img src="/assets/images/journal/surge-1868643.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-15">15 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/surge/devlog/1868643/surge-02-the-other-side-of-the-road-isnt-safe-anymore" target="_blank" rel="noopener">Surge 0.2 — Même l’autre côté de la route est à portée</a></h3><p>Les touristes en tongs longeaient le trottoir d’en face pour échapper aux tirs. Après vérification des 190 combinaisons de tours et d’emplacements, les deux bords de la route sont à portée dès le niveau 1.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="last-crest-of-mu"><img src="/assets/images/journal/last-crest-of-mu-1857899.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-13">13 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/last-crest-of-mu/devlog/1857899/last-crest-of-mu-02-five-races-352-memories-and-a-better-jump" target="_blank" rel="noopener">Last Crest of Mu 0.2 — Cinq courses, 352 souvenirs et un meilleur saut</a></h3><p>Pour atteindre les souvenirs en vol, il faut préparer son saut au fond de la vallée. Le sentier de Taro permet de travailler son élan avant de se lancer sur les cinq pistes.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="the-depths"><img src="/assets/images/journal/the-depths-1856194.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-12">12 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/the-depths/devlog/1856194/the-depths-02-four-new-secrets-beneath-saint-aubrac" target="_blank" rel="noopener">The Depths 0.2 — Quatre nouveaux secrets sous Saint-Aubrac</a></h3><p>Dans l’ossuaire, un miroir montre ce qui vous attend au bout du couloir. La cloche voisine signale votre présence. Chaque étage abrite une énigme facultative.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="hoardhold"><img src="/assets/images/journal/hoardhold-1851596.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-11">11 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/hoardhold/devlog/1851596/hoardhold-05-the-tower-comes-alive" target="_blank" rel="noopener">HoardHold 0.5 — La tour prend vie</a></h3><p>Dès l’écran titre, les héros grimpent vers le trésor. Les cinq monstres sont disponibles d’emblée dans le navigateur. Quatre nouveaux boss les attendent, dont un censé être invincible.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="shatterburst"><img src="/assets/images/journal/shatterburst-1851187.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-11">11 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/shatterburst/devlog/1851187/shatterburst-02-a-living-title-screen-a-tutorial-in-pictures-a-new-survival" target="_blank" rel="noopener">ShatterBurst 0.2 — Un écran titre jouable et un tutoriel en images</a></h3><p>Survolez les boutons pour fissurer les briques. En jeu, le tutoriel affiche la bonne touche à côté du drone, du viseur ou de la sonde, selon la manette ou le clavier utilisé.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="daedalus"><img src="/assets/images/journal/daedalus-1850643.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-11">11 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/daedalus/devlog/1850643/daedalus-04-the-ice-and-the-dark" target="_blank" rel="noopener">Daedalus 0.4 — La glace et les ténèbres</a></h3><p>Une lampe frontale pour les galeries obscures, des piolets pour les parois gelées. Ilse explore 22 salles supplémentaires et entend enfin la voix de Timo à la radio.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="hoardhold"><img src="/assets/images/journal/hoardhold-1850010.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-11">11 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/hoardhold/devlog/1850010/hoardhold-04-the-heroes-fight-back" target="_blank" rel="noopener">HoardHold 0.4 — Les héros ripostent</a></h3><p>Les guerriers lèvent leur épée avant de frapper. Les mages, eux, visent l’endroit où vous allez. Il faudra apprendre à lire leurs gestes et affronter un troisième boss.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="hoardhold"><img src="/assets/images/journal/hoardhold-1847130.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-10">10 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/hoardhold/devlog/1847130/hoardhold-03-the-challenge-chest" target="_blank" rel="noopener">HoardHold 0.3 — Le coffre du défi</a></h3><p>Même une tentative ratée remplit un peu le coffre du défi quotidien. Plus vous survivez longtemps, plus vous gagnez de pièces pour les reliques du monstre du jour.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="hoardhold"><img src="/assets/images/journal/hoardhold-1841219.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-07">7 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/hoardhold/devlog/1841219/hoardhold-02-the-daily-challenge" target="_blank" rel="noopener">HoardHold 0.2 — Le défi quotidien</a></h3><p>Même monstre, mêmes reliques et même difficulté pour tout le monde. À minuit UTC, les cartes sont redistribuées. Une façon de donner envie de refaire une partie pour la Mauspi Lab Jam.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="blacktop"><img src="/assets/images/journal/blacktop-1837290.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-06">6 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/blacktop/devlog/1837290/blacktop-02-combos-rage-and-a-practice-room" target="_blank" rel="noopener">Blacktop 0.2 — Combos, rage et salle d’entraînement</a></h3><p>La nouvelle salle d’entraînement propose 20 leçons. Répétez une parade sur un partenaire, travaillez vos prises ou lancez une vague d’adversaires pour vous échauffer.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="corayne-act-1"><img src="/assets/images/journal/corayne-act-1-1837038.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-06">6 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/corayne-act-1/devlog/1837038/corayne-act-1-is-now-public-play-it-in-your-browser" target="_blank" rel="noopener">Corayne Act 1 — À la recherche d’Eamon dans le navigateur</a></h3><p>Quatre compagnons débarquent à Corayne, une lettre d’Eamon en poche. Personne ne les attend sur le quai. Leur enquête commence dans le port et se poursuit jusque dans les citadelles.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="daedalus"><img src="/assets/images/journal/daedalus_combinaison.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-04">4 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/daedalus/devlog/1831780/daedalus-03-the-suit-update" target="_blank" rel="noopener">Daedalus 0.3 : la mise à jour de la combinaison</a></h3><p>La combinaison d&#x27;Ilse Varga compte enfin : un écran d&#x27;équipement à huit emplacements, des améliorations payées avec les éclats lâchés par les ennemis, quatre modules de rayon montés un à la fois, les missiles sur leur propre bouton et une carte en photos. Hespéra garde ses vingt salles ; l&#x27;atelier a déjà les outils des prochaines.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="guildhall"><img src="/assets/images/journal/guildhall-1827684.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/guildhall/devlog/1827684/guildhall-keyboard-fix-in-the-browser" target="_blank" rel="noopener">Guildhall — Le clavier répond dès le lancement</a></h3><p>Dans le navigateur, vous pouvez utiliser le clavier dès l’ouverture du jeu sans cliquer d’abord dans la fenêtre. La mise à jour conserve votre sauvegarde.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="surge"><img src="/assets/images/journal/surge-1827683.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/surge/devlog/1827683/surge-keyboard-fix-in-the-browser" target="_blank" rel="noopener">Surge — Correction du clavier dans le navigateur</a></h3><p>Les touches répondent même si vous avez cliqué ailleurs sur la page. Les éditions web et Windows ont été mises à jour sans effacer votre progression.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="glissimo"><img src="/assets/images/journal/glissimo-1827682.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/glissimo/devlog/1827682/glissimo-keyboard-update" target="_blank" rel="noopener">Glissimo — Glisser avec ZQSD ou WASD</a></h3><p>Pour déplacer un Lumignon, utilisez les flèches ou les touches ZQSD sur un clavier français. L’option AZERTY adapte les lettres affichées à l’écran.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="phalanx"><img src="/assets/images/journal/phalanx-1827681.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/phalanx/devlog/1827681/phalanx-keyboard-update" target="_blank" rel="noopener">Phalanx — Des raccourcis adaptés au clavier</a></h3><p>Les raccourcis suivent la position des touches. Choisissez AZERTY ou QWERTY pour retrouver à l’écran les lettres de votre clavier pendant les batailles.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="the-depths"><img src="/assets/images/journal/the-depths-1827679.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/the-depths/devlog/1827679/the-depths-keyboard-update" target="_blank" rel="noopener">The Depths — Des touches à votre mesure</a></h3><p>Attribuez une nouvelle touche à une action. Si elle est déjà prise, les deux commandes s’échangent. Les flèches s’affichent enfin correctement dans le navigateur.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="daedalus"><img src="/assets/images/journal/daedalus-1827678.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/daedalus/devlog/1827678/daedalus-keyboard-and-controller-update" target="_blank" rel="noopener">Daedalus — Clavier et manette au choix</a></h3><p>Réattribuez les touches d’Ilse et choisissez les symboles Xbox ou PlayStation. En mode automatique, le jeu reconnaît la manette pour afficher les bonnes commandes.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="scrapjackers"><img src="/assets/images/journal/scrapjackers-1827677.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/scrapjackers/devlog/1827677/scrapjackers-keyboard-and-controller-update" target="_blank" rel="noopener">Scrapjackers — Les commandes de l’esquif</a></h3><p>Les touches personnalisées affichent maintenant leur nom en AZERTY. À la manette, les indications peuvent suivre les boutons Xbox ou PlayStation.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="hoardhold"><img src="/assets/images/journal/hoardhold-1827676.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/hoardhold/devlog/1827676/hoardhold-keyboard-and-controller-update" target="_blank" rel="noopener">HoardHold — Les commandes de la tour</a></h3><p>Le jeu reconnaît la position des touches sur les claviers AZERTY et QWERTY. Vous pouvez aussi réorganiser les commandes ou choisir les symboles de votre manette.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="shatterburst"><img src="/assets/images/journal/shatterburst-1827672.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/shatterburst/devlog/1827672/shatterburst-keyboard-and-controller-update" target="_blank" rel="noopener">ShatterBurst — Personnaliser les commandes du drone</a></h3><p>Choisissez les touches du drone et les indications de manette. Un bouton rétablit les commandes d’origine si vous souhaitez revenir en arrière.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="blacktop"><img src="/assets/images/journal/blacktop-1827674.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/blacktop/devlog/1827674/blacktop-keyboard-and-controller-update" target="_blank" rel="noopener">Blacktop — Réglages du clavier et de la manette</a></h3><p>Changez les touches de combat et choisissez les symboles Xbox ou PlayStation. Dans le navigateur, le clavier répond sans clic préalable dans le jeu.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="daedalus"><img src="/assets/images/journal/daedalus_combat.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-03">3 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/daedalus/devlog/1827082/daedalus-02-the-combat-update" target="_blank" rel="noopener">Daedalus 0.2 : la mise à jour du combat</a></h3><p>La descente d&#x27;Ilse Varga dans la colonie muette d&#x27;Hespéra devient bien plus physique : tir maintenu avec visée libre, laser chargé, blaster qui monte en puissance, ennemis qui chargent, piquent et tirent en salve, éclats à ramasser, stations de sauvegarde qui téléportent. Le jeu remplit maintenant toute la fenêtre.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="shatterburst"><img src="/assets/images/journal/shatterburst-1826699.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-02">2 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/shatterburst/devlog/1826699/shatterburst-is-out-version-01-free-to-play-in-your-browser" target="_blank" rel="noopener">ShatterBurst 0.1 — Première descente dans la Fracture</a></h3><p>Pilotez un drone minier à travers neuf niveaux de cristal. Les éclats et les noyaux récoltés dans les profondeurs servent à améliorer le drone entre deux descentes.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="phalanx"><img src="/assets/images/journal/phalanx_navigateur.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-12-01">1 décembre 2026</time>
+            <h3><a href="https://anjao.itch.io/phalanx/devlog/1822084/phalanx-is-now-playable-in-your-browser" target="_blank" rel="noopener">Phalanx se joue maintenant dans le navigateur</a></h3><p>Plus besoin de téléchargement : cliquez sur « Run game » sur la page itch.io et menez votre armée dans la campagne « The Salt Crown ».</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="daedalus"><img src="/assets/images/journal/daedalus_navigateur.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-11-30">30 novembre 2026</time>
+            <h3><a href="https://anjao.itch.io/daedalus/devlog/1819944/daedalus-is-now-playable-in-your-browser" target="_blank" rel="noopener">Daedalus se joue maintenant dans le navigateur</a></h3><p>Plus besoin de téléchargement : le metroidvania de science-fiction se lance directement dans le navigateur. Descendez dans la colonie minière silencieuse d&#x27;Hespera.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article><article class="billet" data-jeu="hoardhold"><img src="/assets/images/journal/hoardhold_navigateur.jpg" alt="" width="720" height="405" loading="lazy">
+          <div class="billet-corps">
+            <time datetime="2026-11-29">29 novembre 2026</time>
+            <h3><a href="https://anjao.itch.io/hoardhold/devlog/1817616/hoardhold-is-now-playable-in-your-browser" target="_blank" rel="noopener">HoardHold se joue maintenant dans le navigateur</a></h3><p>Plus besoin de téléchargement : incarnez le boss final et défendez votre trésor contre des vagues d&#x27;aventuriers, directement dans le navigateur.</p>
+            <span class="billet-lien">Lire sur itch.io <span aria-hidden="true">↗</span></span>
+          </div>
+        </article></div>
+        <nav class="pages-journal" aria-label="Pages du journal" hidden
+      data-precedent="Page précédente" data-suivant="Page suivante"></nav>
       </div>
     </section>
-    <section class="section section--gray section--serree">
+    <section id="videos" class="section section--gray section--serree">
       <div class="container">
+        <a class="journal-retour" href="#billets">↑ Retour aux billets</a>
         <h2 class="section-title">Vidéos</h2>
         <div class="grille-videos"><figure class="video" data-id="wtj_NlLtwVY">
         <button class="video__bouton" type="button" aria-label="Lire la vidéo : Can I Claim for the Lift? | Bell &amp; Associates: Little Common — Devlog 0.2">

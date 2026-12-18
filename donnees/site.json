@@ -673,6 +673,19 @@
       "en": "Devlogs",
       "fr": "Devlogs"
     },
+    "intro": {
+      "fr": "Retrouvez les journaux de développement des jeux de l’atelier, les vidéos et les Shorts.",
+      "en": "Browse the workshop’s development logs, videos and Shorts."
+    },
+    "tous": {"fr": "Tous les jeux", "en": "All games"},
+    "filtrer": {"fr": "Filtrer par jeu", "en": "Filter by game"},
+    "lire": {"fr": "Lire sur itch.io", "en": "Read on itch.io"},
+    "pages": {"fr": "Pages du journal", "en": "Devlog pages"},
+    "sur": {"fr": "sur", "en": "of"},
+    "precedent": {"fr": "Page précédente", "en": "Previous page"},
+    "suivant": {"fr": "Page suivante", "en": "Next page"},
+    "vers_videos": {"fr": "Vidéos et Shorts", "en": "Videos and Shorts"},
+    "vers_billets": {"fr": "Retour aux billets", "en": "Back to devlogs"},
     "titre_videos": {
       "en": "Videos",
       "fr": "Vidéos"

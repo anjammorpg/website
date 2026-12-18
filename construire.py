@@ -924,34 +924,65 @@ def date_lisible(date: str, lang: str) -> str:
 def page_journal(lang: str) -> None:
     PAGE_COURANTE[0] = "Journal"
     J = SITE["journal"]
+    def label(cle):
+        return e(tr(J[cle], lang))
+
+    billets = sorted(JOURNAL.get("devlogs", []), key=lambda d: d["date"], reverse=True)
+    jeux = {}
     devlogs = ""
-    for d in JOURNAL.get("devlogs", []):
+    for d in billets:
+        jeu = d.get("jeu", "")
+        if jeu:
+            jeux[jeu] = jeu_par_id(jeu)["titre"]
         titre = e(tr(d["titre"], lang))
+        lien = ""
         if d.get("lien"):
             titre = f'<a href="{e(d["lien"])}" target="_blank" rel="noopener">{titre}</a>'
-        image = f'<img src="{e(d["image"])}" alt="" loading="lazy">' if d.get("image") else ""
-        devlogs += f"""<article class="devlog">{image}<div>
-          <p class="devlog__date">{e(date_lisible(d.get('date', ''), lang))}</p><h3>{titre}</h3>{bloc(d.get('resume', ''), lang)}</div></article>"""
+            lien = f'<span class="billet-lien">{label("lire")} <span aria-hidden="true">↗</span></span>'
+        image = f'<img src="{e(d["image"])}" alt="" width="720" height="405" loading="lazy">' if d.get("image") else ""
+        devlogs += f"""<article class="billet" data-jeu="{e(jeu)}">{image}
+          <div class="billet-corps">
+            <time datetime="{e(d["date"])}">{e(date_lisible(d["date"], lang))}</time>
+            <h3>{titre}</h3>{bloc(d.get("resume", ""), lang)}
+            {lien}
+          </div>
+        </article>"""
+    options = "".join(f'<option value="{e(ident)}">{e(nom)}</option>'
+                      for ident, nom in sorted(jeux.items(), key=lambda item: item[1].casefold()))
+    pagination = f"""<nav class="pages-journal" aria-label="{label('pages')}" hidden
+      data-precedent="{label('precedent')}" data-suivant="{label('suivant')}"></nav>"""
     if not devlogs:
         devlogs = todo("TODO : aucun devlog pour l'instant. Lesquels veux-tu publier ici (des devlogs itch.io existants, des articles écrits pour le site) ?", lang)
     videos = "".join(video(v["id"], v["titre"], lang, v["format"]) for v in VIDEOS if v["format"] == "video")
     shorts = "".join(video(v["id"], v["titre"], lang, v["format"]) for v in VIDEOS if v["format"] == "short")
     contenu = f"""    <section class="page-titre"><div class="container"><h1>{e(tr(J['titre'], lang))}</h1></div></section>
-    <section class="section section--serree">
-      <div class="container container--narrow">
-        {titre_section(tr(J['titre_devlogs'], lang))}
-        <div class="devlogs">{devlogs}</div>
+    <section class="section section--serree journal">
+      <div id="billets" class="container">
+        <div class="journal-barre">
+          <h2>{label("titre_devlogs")}</h2>
+          <span class="journal-compte" role="status" data-sur="{label('sur')}">{len(billets)}</span>
+          <select id="jeu-journal" aria-label="{label('filtrer')}" hidden>
+            <option value="">{label('tous')}</option>{options}
+          </select>
+          <a href="#videos">{label("vers_videos")} ↓</a>
+        </div>
+        <div class="journal-grille">{devlogs}</div>
+        {pagination}
       </div>
     </section>
-    <section class="section section--gray section--serree">
+    <section id="videos" class="section section--gray section--serree">
       <div class="container">
+        <a class="journal-retour" href="#billets">↑ {label("vers_billets")}</a>
         {titre_section(tr(J['titre_videos'], lang))}
         <div class="grille-videos">{videos}</div>
         <div class="grille-shorts">{shorts}</div>
         <p class="text-center suite"><a href="{SITE['liens']['youtube']}" target="_blank" rel="noopener" class="btn btn--secondary">{ICONE_YOUTUBE} YouTube</a></p>
       </div>
     </section>"""
-    page(lang, "journal/", tr(J["titre"], lang), tr(J["titre_videos"], lang), contenu)
+    style = """
+  <link rel="stylesheet" href="/assets/css/journal.css">
+  <script defer src="/assets/js/journal.js"></script>"""
+    page(lang, "journal/", tr(J["titre"], lang), tr(J["intro"], lang), contenu, style=style)
 
 
 def page_toolbox(lang: str) -> None:

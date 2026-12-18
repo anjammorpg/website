@@ -1,6 +1,20 @@
 {
-  "_lisezmoi": "Devlogs du Journal, du plus récent au plus ancien. Chaque entrée : date (AAAA-MM-JJ), titre {en, fr}, resume {en, fr}, et lien (un devlog itch.io, par exemple) ou image facultatifs.",
+  "_lisezmoi": "Billets publics classés du plus récent au plus ancien selon le flux itch.io (UTC). Chaque billet indique le jeu, la date, le titre et le résumé en français et anglais, le lien et une illustration.",
   "devlogs": [
+    {
+      "titre": {
+        "en": "Daedalus 0.6 — Seven bosses. Too easy? Ilse wants a second opinion.",
+        "fr": "Daedalus 0.6 — Sept boss trop faciles ? Ilse veut un deuxième avis"
+      },
+      "resume": {
+        "en": "The Glutton’s head is on a spring. Try feeding him a bomb mid-bite. A separate Windows build lets you jump straight into any of the seven boss fights.",
+        "fr": "Le Glouton a la tête montée sur ressort. Essayez de lui faire avaler une bombe ! Sur Windows, vous pouvez tester chacun des sept combats sans refaire le trajet."
+      },
+      "image": "/assets/images/journal/daedalus-1876463.jpg",
+      "lien": "https://anjao.itch.io/daedalus/devlog/1876463/daedalus-06-seven-bosses-too-easy-ilse-wants-a-second-opinion",
+      "date": "2026-12-18",
+      "jeu": "daedalus"
+    },
     {
       "date": "2026-12-17",
       "titre": {
@@ -12,7 +26,8 @@
         "fr": "Les bulles permettent de lire les répliques sans quitter la postière des yeux. Le carnet de Ben se feuillette désormais en six langues, y compris le conseil de ne pas lécher les preuves."
       },
       "lien": "https://anjao.itch.io/bell-and-associates/devlog/1875614/devlog-v02-six-languages-and-a-new-look-for-little-common",
-      "image": "/assets/images/journal/bell-rapport-2.jpg"
+      "image": "/assets/images/journal/bell-rapport-2.jpg",
+      "jeu": "bell-and-associates"
     },
     {
       "date": "2026-12-17",
@@ -25,7 +40,232 @@
         "fr": "Ben réclame le remboursement de deux tours du monde. Miss Bell aimerait connaître la distance parcourue à pied. Voici le premier rapport du stagiaire chargé d’enquêter sur la victoire de sa patronne au concours de pâtisserie."
       },
       "lien": "https://anjao.itch.io/bell-and-associates/devlog/1873538/bell-associates-little-common-ben-coopers-first-field-report",
-      "image": "/assets/images/journal/bell-rapport-1.jpg"
+      "image": "/assets/images/journal/bell-rapport-1.jpg",
+      "jeu": "bell-and-associates"
+    },
+    {
+      "titre": {
+        "en": "Glissimo 0.2 — Sorry, Ember. One more trip down the well.",
+        "fr": "Glissimo 0.2 — Pardon, Ember. Encore un petit tour dans le puits"
+      },
+      "resume": {
+        "en": "Ember looks you in the eye just before the splash. New animations and coloured trails make every slide easier to follow across all 24 puzzles. Your old solutions still work.",
+        "fr": "Juste avant de tomber, Ember vous regarde droit dans les yeux. Les 24 énigmes du Jardin de Minuit ont gagné des animations et des traînées de lumière. Vos solutions fonctionnent toujours."
+      },
+      "image": "/assets/images/journal/glissimo-1873055.jpg",
+      "lien": "https://anjao.itch.io/glissimo/devlog/1873055/glissimo-02-sorry-ember-one-more-trip-down-the-well",
+      "date": "2026-12-17",
+      "jeu": "glissimo"
+    },
+    {
+      "titre": {
+        "en": "Daedalus 0.5 — Hespera has 65 rooms. Ilse counted.",
+        "fr": "Daedalus 0.5 — Ilse a compté les 65 salles d’Hespéra"
+      },
+      "resume": {
+        "en": "Timo marked 60 rooms on the map. Ilse found five more. With 23 new rooms in this update, you can follow the whole campaign from the hangar to the ending.",
+        "fr": "Timo a dessiné 60 salles sur sa carte. Ilse en a traversé cinq de plus. Avec 23 nouvelles salles, la campagne se joue désormais du hangar jusqu’au dénouement."
+      },
+      "image": "/assets/images/journal/daedalus-1872263.jpg",
+      "lien": "https://anjao.itch.io/daedalus/devlog/1872263/daedalus-05-hespera-has-65-rooms-ilse-counted",
+      "date": "2026-12-17",
+      "jeu": "daedalus"
+    },
+    {
+      "titre": {
+        "en": "Phalanx 0.2 — Flying horses?!",
+        "fr": "Phalanx 0.2 — Des chevaux volants ?"
+      },
+      "resume": {
+        "en": "The knight clears the barricade and leaves the barrels standing. Watch each attack play out on a roomier board and check the portraits to see which formations will strike next.",
+        "fr": "Le chevalier saute la barricade et les tonneaux restent debout. Les animations montrent le trajet des assaillants. Sous le portrait des commandants, on voit déjà les prochaines attaques."
+      },
+      "image": "/assets/images/journal/phalanx-1872172.jpg",
+      "lien": "https://anjao.itch.io/phalanx/devlog/1872172/phalanx-02-flying-horses",
+      "date": "2026-12-17",
+      "jeu": "phalanx"
+    },
+    {
+      "titre": {
+        "en": "Blacktop 0.4 — That barrel was meant for me",
+        "fr": "Blacktop 0.4 — Ce tonneau était pour moi"
+      },
+      "resume": {
+        "en": "Toss a crate overhand or send a barrel rolling. Line up three enemies for a 500-point strike. Bull can throw a heavy barrel farther than Mona.",
+        "fr": "Lancez une caisse en hauteur ou faites rouler un tonneau. Si vous alignez trois adversaires, le strike rapporte 500 points. Bull lance plus loin que Mona."
+      },
+      "image": "/assets/images/journal/blacktop-1871380.jpg",
+      "lien": "https://anjao.itch.io/blacktop/devlog/1871380/blacktop-04-that-barrel-was-meant-for-me",
+      "date": "2026-12-16",
+      "jeu": "blacktop"
+    },
+    {
+      "titre": {
+        "en": "Blacktop 0.3 — Three kicks, eight combos and a mean right uppercut",
+        "fr": "Blacktop 0.3 — Trois coups de pied, huit enchaînements et un sacré uppercut"
+      },
+      "resume": {
+        "en": "Try three kicks in a row. The last one sends your opponent across the street. Mix punches and kicks to discover eight different three-hit combos.",
+        "fr": "Essayez trois coups de pied de suite. Le troisième expédie l’adversaire à l’autre bout de la rue. En alternant poings et pieds, vous avez huit enchaînements à explorer."
+      },
+      "image": "/assets/images/journal/blacktop-1868810.jpg",
+      "lien": "https://anjao.itch.io/blacktop/devlog/1868810/blacktop-03-three-kicks-eight-combos-and-a-mean-right-uppercut",
+      "date": "2026-12-15",
+      "jeu": "blacktop"
+    },
+    {
+      "titre": {
+        "en": "Surge 0.2 — The other side of the road isn’t safe anymore",
+        "fr": "Surge 0.2 — Même l’autre côté de la route est à portée"
+      },
+      "resume": {
+        "en": "Tourists in flip-flops used to sneak past on the far side of the road. I checked 190 tower placements across six maps. Ranged towers now cover both edges of the nearest road from level one.",
+        "fr": "Les touristes en tongs longeaient le trottoir d’en face pour échapper aux tirs. Après vérification des 190 combinaisons de tours et d’emplacements, les deux bords de la route sont à portée dès le niveau 1."
+      },
+      "image": "/assets/images/journal/surge-1868643.jpg",
+      "lien": "https://anjao.itch.io/surge/devlog/1868643/surge-02-the-other-side-of-the-road-isnt-safe-anymore",
+      "date": "2026-12-15",
+      "jeu": "surge"
+    },
+    {
+      "titre": {
+        "en": "Last Crest of Mu 0.2 — Five races, 352 memories and a better jump",
+        "fr": "Last Crest of Mu 0.2 — Cinq courses, 352 souvenirs et un meilleur saut"
+      },
+      "resume": {
+        "en": "To reach the memories overhead, start your jump down in the valley. Taro’s Path gives you a stretch of coast to practise on before tackling the five courses.",
+        "fr": "Pour atteindre les souvenirs en vol, il faut préparer son saut au fond de la vallée. Le sentier de Taro permet de travailler son élan avant de se lancer sur les cinq pistes."
+      },
+      "image": "/assets/images/journal/last-crest-of-mu-1857899.jpg",
+      "lien": "https://anjao.itch.io/last-crest-of-mu/devlog/1857899/last-crest-of-mu-02-five-races-352-memories-and-a-better-jump",
+      "date": "2026-12-13",
+      "jeu": "last-crest-of-mu"
+    },
+    {
+      "titre": {
+        "en": "The Depths 0.2 — Four new secrets beneath Saint-Aubrac",
+        "fr": "The Depths 0.2 — Quatre nouveaux secrets sous Saint-Aubrac"
+      },
+      "resume": {
+        "en": "In the Ossuary, a mirror shows you what’s waiting down the corridor. The bell beside it tells the monsters where you are. There’s an optional puzzle on each floor.",
+        "fr": "Dans l’ossuaire, un miroir montre ce qui vous attend au bout du couloir. La cloche voisine signale votre présence. Chaque étage abrite une énigme facultative."
+      },
+      "image": "/assets/images/journal/the-depths-1856194.jpg",
+      "lien": "https://anjao.itch.io/the-depths/devlog/1856194/the-depths-02-four-new-secrets-beneath-saint-aubrac",
+      "date": "2026-12-12",
+      "jeu": "the-depths"
+    },
+    {
+      "titre": {
+        "en": "HoardHold 0.5: the Tower Comes Alive",
+        "fr": "HoardHold 0.5 — La tour prend vie"
+      },
+      "resume": {
+        "en": "Heroes start climbing your tower on the title screen. All five monsters are available from the start in the browser. One of the four new bosses is supposed to be unbeatable.",
+        "fr": "Dès l’écran titre, les héros grimpent vers le trésor. Les cinq monstres sont disponibles d’emblée dans le navigateur. Quatre nouveaux boss les attendent, dont un censé être invincible."
+      },
+      "image": "/assets/images/journal/hoardhold-1851596.jpg",
+      "lien": "https://anjao.itch.io/hoardhold/devlog/1851596/hoardhold-05-the-tower-comes-alive",
+      "date": "2026-12-11",
+      "jeu": "hoardhold"
+    },
+    {
+      "titre": {
+        "en": "Shatterburst 0.2: a living title screen, a tutorial in pictures, a new Survival",
+        "fr": "ShatterBurst 0.2 — Un écran titre jouable et un tutoriel en images"
+      },
+      "resume": {
+        "en": "Move across the menu to crack its bricks. In the new tutorial, prompts appear beside the drone, crosshair and probe, following the keyboard or controller you’re using.",
+        "fr": "Survolez les boutons pour fissurer les briques. En jeu, le tutoriel affiche la bonne touche à côté du drone, du viseur ou de la sonde, selon la manette ou le clavier utilisé."
+      },
+      "image": "/assets/images/journal/shatterburst-1851187.jpg",
+      "lien": "https://anjao.itch.io/shatterburst/devlog/1851187/shatterburst-02-a-living-title-screen-a-tutorial-in-pictures-a-new-survival",
+      "date": "2026-12-11",
+      "jeu": "shatterburst"
+    },
+    {
+      "titre": {
+        "en": "Daedalus 0.4: the ice and the dark",
+        "fr": "Daedalus 0.4 — La glace et les ténèbres"
+      },
+      "resume": {
+        "en": "A headlamp for the Black Mines, ice picks for the Icebox. Ilse explores 22 new rooms and finally hears Timo over the radio.",
+        "fr": "Une lampe frontale pour les galeries obscures, des piolets pour les parois gelées. Ilse explore 22 salles supplémentaires et entend enfin la voix de Timo à la radio."
+      },
+      "image": "/assets/images/journal/daedalus-1850643.jpg",
+      "lien": "https://anjao.itch.io/daedalus/devlog/1850643/daedalus-04-the-ice-and-the-dark",
+      "date": "2026-12-11",
+      "jeu": "daedalus"
+    },
+    {
+      "titre": {
+        "en": "HoardHold 0.4: the Heroes Fight Back",
+        "fr": "HoardHold 0.4 — Les héros ripostent"
+      },
+      "resume": {
+        "en": "Warriors raise their swords before they strike. Mages aim for the spot you’re heading towards. Watch for the tell and get ready for a third boss.",
+        "fr": "Les guerriers lèvent leur épée avant de frapper. Les mages, eux, visent l’endroit où vous allez. Il faudra apprendre à lire leurs gestes et affronter un troisième boss."
+      },
+      "image": "/assets/images/journal/hoardhold-1850010.jpg",
+      "lien": "https://anjao.itch.io/hoardhold/devlog/1850010/hoardhold-04-the-heroes-fight-back",
+      "date": "2026-12-11",
+      "jeu": "hoardhold"
+    },
+    {
+      "titre": {
+        "en": "HoardHold 0.3: the Challenge Chest",
+        "fr": "HoardHold 0.3 — Le coffre du défi"
+      },
+      "resume": {
+        "en": "Even a failed attempt puts coins in the Daily Challenge chest. Survive longer to earn more towards relics for the day’s monster.",
+        "fr": "Même une tentative ratée remplit un peu le coffre du défi quotidien. Plus vous survivez longtemps, plus vous gagnez de pièces pour les reliques du monstre du jour."
+      },
+      "image": "/assets/images/journal/hoardhold-1847130.jpg",
+      "lien": "https://anjao.itch.io/hoardhold/devlog/1847130/hoardhold-03-the-challenge-chest",
+      "date": "2026-12-10",
+      "jeu": "hoardhold"
+    },
+    {
+      "titre": {
+        "en": "HoardHold 0.2: the Daily Challenge",
+        "fr": "HoardHold 0.2 — Le défi quotidien"
+      },
+      "resume": {
+        "en": "Everyone gets the same monster and relics on the hardest difficulty. The challenge resets at midnight UTC. My take on the Mauspi Lab Jam theme “One More Try!”",
+        "fr": "Même monstre, mêmes reliques et même difficulté pour tout le monde. À minuit UTC, les cartes sont redistribuées. Une façon de donner envie de refaire une partie pour la Mauspi Lab Jam."
+      },
+      "image": "/assets/images/journal/hoardhold-1841219.jpg",
+      "lien": "https://anjao.itch.io/hoardhold/devlog/1841219/hoardhold-02-the-daily-challenge",
+      "date": "2026-12-07",
+      "jeu": "hoardhold"
+    },
+    {
+      "titre": {
+        "en": "Blacktop 0.2: combos, rage and a Practice room",
+        "fr": "Blacktop 0.2 — Combos, rage et salle d’entraînement"
+      },
+      "resume": {
+        "en": "The Practice room opens with 20 lessons. Rehearse a parry against a sparring partner, work on your grabs or call in a wave of enemies to warm up.",
+        "fr": "La nouvelle salle d’entraînement propose 20 leçons. Répétez une parade sur un partenaire, travaillez vos prises ou lancez une vague d’adversaires pour vous échauffer."
+      },
+      "image": "/assets/images/journal/blacktop-1837290.jpg",
+      "lien": "https://anjao.itch.io/blacktop/devlog/1837290/blacktop-02-combos-rage-and-a-practice-room",
+      "date": "2026-12-06",
+      "jeu": "blacktop"
+    },
+    {
+      "titre": {
+        "en": "Corayne Act 1 is now public, play it in your browser",
+        "fr": "Corayne Act 1 — À la recherche d’Eamon dans le navigateur"
+      },
+      "resume": {
+        "en": "Four companions arrive in Corayne with a letter from Eamon, but he’s missing from the pier. Follow his trail from the harbour markets to the high citadels in the first playable act.",
+        "fr": "Quatre compagnons débarquent à Corayne, une lettre d’Eamon en poche. Personne ne les attend sur le quai. Leur enquête commence dans le port et se poursuit jusque dans les citadelles."
+      },
+      "image": "/assets/images/journal/corayne-act-1-1837038.jpg",
+      "lien": "https://anjao.itch.io/corayne-act-1/devlog/1837038/corayne-act-1-is-now-public-play-it-in-your-browser",
+      "date": "2026-12-06",
+      "jeu": "corayne-act-1"
     },
     {
       "date": "2026-12-04",
@@ -38,7 +278,148 @@
         "fr": "La combinaison d'Ilse Varga compte enfin : un écran d'équipement à huit emplacements, des améliorations payées avec les éclats lâchés par les ennemis, quatre modules de rayon montés un à la fois, les missiles sur leur propre bouton et une carte en photos. Hespéra garde ses vingt salles ; l'atelier a déjà les outils des prochaines."
       },
       "lien": "https://anjao.itch.io/daedalus/devlog/1831780/daedalus-03-the-suit-update",
-      "image": "/assets/images/journal/daedalus_combinaison.jpg"
+      "image": "/assets/images/journal/daedalus_combinaison.jpg",
+      "jeu": "daedalus"
+    },
+    {
+      "titre": {
+        "en": "Guildhall: keyboard fix in the browser",
+        "fr": "Guildhall — Le clavier répond dès le lancement"
+      },
+      "resume": {
+        "en": "The browser now picks up your first keystroke without a click inside the game. Your saved guild is right where you left it.",
+        "fr": "Dans le navigateur, vous pouvez utiliser le clavier dès l’ouverture du jeu sans cliquer d’abord dans la fenêtre. La mise à jour conserve votre sauvegarde."
+      },
+      "image": "/assets/images/journal/guildhall-1827684.jpg",
+      "lien": "https://anjao.itch.io/guildhall/devlog/1827684/guildhall-keyboard-fix-in-the-browser",
+      "date": "2026-12-03",
+      "jeu": "guildhall"
+    },
+    {
+      "titre": {
+        "en": "Surge: keyboard fix in the browser",
+        "fr": "Surge — Correction du clavier dans le navigateur"
+      },
+      "resume": {
+        "en": "Keyboard commands now reach the game even after you click elsewhere on the page. Both the browser and Windows updates keep your progress.",
+        "fr": "Les touches répondent même si vous avez cliqué ailleurs sur la page. Les éditions web et Windows ont été mises à jour sans effacer votre progression."
+      },
+      "image": "/assets/images/journal/surge-1827683.jpg",
+      "lien": "https://anjao.itch.io/surge/devlog/1827683/surge-keyboard-fix-in-the-browser",
+      "date": "2026-12-03",
+      "jeu": "surge"
+    },
+    {
+      "titre": {
+        "en": "Glissimo: keyboard update",
+        "fr": "Glissimo — Glisser avec ZQSD ou WASD"
+      },
+      "resume": {
+        "en": "Slide a Glowling with the arrow keys, WASD or ZQSD. Pick AZERTY in the options to match the letters on a French keyboard.",
+        "fr": "Pour déplacer un Lumignon, utilisez les flèches ou les touches ZQSD sur un clavier français. L’option AZERTY adapte les lettres affichées à l’écran."
+      },
+      "image": "/assets/images/journal/glissimo-1827682.jpg",
+      "lien": "https://anjao.itch.io/glissimo/devlog/1827682/glissimo-keyboard-update",
+      "date": "2026-12-03",
+      "jeu": "glissimo"
+    },
+    {
+      "titre": {
+        "en": "Phalanx: keyboard update",
+        "fr": "Phalanx — Des raccourcis adaptés au clavier"
+      },
+      "resume": {
+        "en": "Shortcuts follow physical key positions. Choose AZERTY or QWERTY in the options to see the right letters on screen during battle.",
+        "fr": "Les raccourcis suivent la position des touches. Choisissez AZERTY ou QWERTY pour retrouver à l’écran les lettres de votre clavier pendant les batailles."
+      },
+      "image": "/assets/images/journal/phalanx-1827681.jpg",
+      "lien": "https://anjao.itch.io/phalanx/devlog/1827681/phalanx-keyboard-update",
+      "date": "2026-12-03",
+      "jeu": "phalanx"
+    },
+    {
+      "titre": {
+        "en": "The Depths: keyboard update",
+        "fr": "The Depths — Des touches à votre mesure"
+      },
+      "resume": {
+        "en": "Rebind an action to a key that’s already taken and the two actions swap places. Arrow symbols now display correctly in the browser.",
+        "fr": "Attribuez une nouvelle touche à une action. Si elle est déjà prise, les deux commandes s’échangent. Les flèches s’affichent enfin correctement dans le navigateur."
+      },
+      "image": "/assets/images/journal/the-depths-1827679.jpg",
+      "lien": "https://anjao.itch.io/the-depths/devlog/1827679/the-depths-keyboard-update",
+      "date": "2026-12-03",
+      "jeu": "the-depths"
+    },
+    {
+      "titre": {
+        "en": "Daedalus: keyboard and controller update",
+        "fr": "Daedalus — Clavier et manette au choix"
+      },
+      "resume": {
+        "en": "Remap Ilse’s keys and choose Xbox or PlayStation prompts. The automatic setting reads your controller’s name and picks the matching buttons.",
+        "fr": "Réattribuez les touches d’Ilse et choisissez les symboles Xbox ou PlayStation. En mode automatique, le jeu reconnaît la manette pour afficher les bonnes commandes."
+      },
+      "image": "/assets/images/journal/daedalus-1827678.jpg",
+      "lien": "https://anjao.itch.io/daedalus/devlog/1827678/daedalus-keyboard-and-controller-update",
+      "date": "2026-12-03",
+      "jeu": "daedalus"
+    },
+    {
+      "titre": {
+        "en": "Scrapjackers: keyboard and controller update",
+        "fr": "Scrapjackers — Les commandes de l’esquif"
+      },
+      "resume": {
+        "en": "Custom key bindings now show AZERTY labels when selected. Switch between Xbox and PlayStation prompts while piloting your skiff.",
+        "fr": "Les touches personnalisées affichent maintenant leur nom en AZERTY. À la manette, les indications peuvent suivre les boutons Xbox ou PlayStation."
+      },
+      "image": "/assets/images/journal/scrapjackers-1827677.jpg",
+      "lien": "https://anjao.itch.io/scrapjackers/devlog/1827677/scrapjackers-keyboard-and-controller-update",
+      "date": "2026-12-03",
+      "jeu": "scrapjackers"
+    },
+    {
+      "titre": {
+        "en": "HoardHold: keyboard and controller update",
+        "fr": "HoardHold — Les commandes de la tour"
+      },
+      "resume": {
+        "en": "The game reads movement keys by position on both AZERTY and QWERTY keyboards. Remap the controls or choose the button symbols that match your gamepad.",
+        "fr": "Le jeu reconnaît la position des touches sur les claviers AZERTY et QWERTY. Vous pouvez aussi réorganiser les commandes ou choisir les symboles de votre manette."
+      },
+      "image": "/assets/images/journal/hoardhold-1827676.jpg",
+      "lien": "https://anjao.itch.io/hoardhold/devlog/1827676/hoardhold-keyboard-and-controller-update",
+      "date": "2026-12-03",
+      "jeu": "hoardhold"
+    },
+    {
+      "titre": {
+        "en": "Shatterburst: keyboard and controller update",
+        "fr": "ShatterBurst — Personnaliser les commandes du drone"
+      },
+      "resume": {
+        "en": "Choose the drone’s keys and your preferred controller prompts. A single button restores the original keyboard layout.",
+        "fr": "Choisissez les touches du drone et les indications de manette. Un bouton rétablit les commandes d’origine si vous souhaitez revenir en arrière."
+      },
+      "image": "/assets/images/journal/shatterburst-1827672.jpg",
+      "lien": "https://anjao.itch.io/shatterburst/devlog/1827672/shatterburst-keyboard-and-controller-update",
+      "date": "2026-12-03",
+      "jeu": "shatterburst"
+    },
+    {
+      "titre": {
+        "en": "Blacktop: keyboard and controller update",
+        "fr": "Blacktop — Réglages du clavier et de la manette"
+      },
+      "resume": {
+        "en": "Rebind your fighting moves and choose Xbox or PlayStation prompts. In the browser, the keyboard works without clicking inside the game first.",
+        "fr": "Changez les touches de combat et choisissez les symboles Xbox ou PlayStation. Dans le navigateur, le clavier répond sans clic préalable dans le jeu."
+      },
+      "image": "/assets/images/journal/blacktop-1827674.jpg",
+      "lien": "https://anjao.itch.io/blacktop/devlog/1827674/blacktop-keyboard-and-controller-update",
+      "date": "2026-12-03",
+      "jeu": "blacktop"
     },
     {
       "date": "2026-12-03",
@@ -51,10 +432,25 @@
         "fr": "La descente d'Ilse Varga dans la colonie muette d'Hespéra devient bien plus physique : tir maintenu avec visée libre, laser chargé, blaster qui monte en puissance, ennemis qui chargent, piquent et tirent en salve, éclats à ramasser, stations de sauvegarde qui téléportent. Le jeu remplit maintenant toute la fenêtre."
       },
       "lien": "https://anjao.itch.io/daedalus/devlog/1827082/daedalus-02-the-combat-update",
-      "image": "/assets/images/journal/daedalus_combat.jpg"
+      "image": "/assets/images/journal/daedalus_combat.jpg",
+      "jeu": "daedalus"
     },
     {
-      "date": "2026-11-29",
+      "titre": {
+        "en": "ShatterBurst 0.1 — First descent into the Fracture",
+        "fr": "ShatterBurst 0.1 — Première descente dans la Fracture"
+      },
+      "resume": {
+        "en": "Pilot a mining drone through nine levels of crystal. Bring shards and cores back to the workshop to upgrade the drone between descents.",
+        "fr": "Pilotez un drone minier à travers neuf niveaux de cristal. Les éclats et les noyaux récoltés dans les profondeurs servent à améliorer le drone entre deux descentes."
+      },
+      "image": "/assets/images/journal/shatterburst-1826699.jpg",
+      "lien": "https://anjao.itch.io/shatterburst/devlog/1826699/shatterburst-is-out-version-01-free-to-play-in-your-browser",
+      "date": "2026-12-02",
+      "jeu": "shatterburst"
+    },
+    {
+      "date": "2026-12-01",
       "titre": {
         "en": "Phalanx is now playable in your browser",
         "fr": "Phalanx se joue maintenant dans le navigateur"
@@ -64,10 +460,11 @@
         "fr": "Plus besoin de téléchargement : cliquez sur « Run game » sur la page itch.io et menez votre armée dans la campagne « The Salt Crown »."
       },
       "lien": "https://anjao.itch.io/phalanx/devlog/1822084/phalanx-is-now-playable-in-your-browser",
-      "image": "/assets/images/journal/phalanx_navigateur.jpg"
+      "image": "/assets/images/journal/phalanx_navigateur.jpg",
+      "jeu": "phalanx"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "titre": {
         "en": "Daedalus is now playable in your browser",
         "fr": "Daedalus se joue maintenant dans le navigateur"
@@ -77,7 +474,8 @@
         "fr": "Plus besoin de téléchargement : le metroidvania de science-fiction se lance directement dans le navigateur. Descendez dans la colonie minière silencieuse d'Hespera."
       },
       "lien": "https://anjao.itch.io/daedalus/devlog/1819944/daedalus-is-now-playable-in-your-browser",
-      "image": "/assets/images/journal/daedalus_navigateur.jpg"
+      "image": "/assets/images/journal/daedalus_navigateur.jpg",
+      "jeu": "daedalus"
     },
     {
       "date": "2026-11-29",
@@ -90,7 +488,8 @@
         "fr": "Plus besoin de téléchargement : incarnez le boss final et défendez votre trésor contre des vagues d'aventuriers, directement dans le navigateur."
       },
       "lien": "https://anjao.itch.io/hoardhold/devlog/1817616/hoardhold-is-now-playable-in-your-browser",
-      "image": "/assets/images/journal/hoardhold_navigateur.jpg"
+      "image": "/assets/images/journal/hoardhold_navigateur.jpg",
+      "jeu": "hoardhold"
     }
   ]
 }
