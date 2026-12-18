@@ -1,0 +1,53 @@
+#agenda, .agenda-jam { scroll-margin-top: 6rem; }
+#agenda h2 { margin-bottom: .35rem; }
+#agenda > p { font-size: .96rem; color: #515c69; }
+.agenda-liste {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.35rem 0 0;
+}
+.agenda-jam {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  background: white;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(60,40,10,.09);
+}
+.agenda-date {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem .5rem;
+  text-align: center;
+  background: var(--color-bg-dark);
+  color: #fff7dd;
+  line-height: 1.45;
+  font-size: .86rem;
+  font-variant-numeric: tabular-nums;
+}
+.agenda-date strong { color: #efcf83; font: bold 2.45rem/1.2 var(--font-heading); }
+.agenda-date span { border-top: 1px solid #827251; margin-top: .75rem; padding: .5rem .3rem 0; }
+.agenda-fiche { padding: 1.1rem 1.25rem; display: flex; flex-direction: column; }
+.agenda-etat { color: #815915; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; font-size: .74rem; }
+[data-etat="encours"] .agenda-etat { color: #146451; }
+[data-etat="encours"] .agenda-date { background: #103f3b; }
+.agenda-fiche h3 { margin: .25rem 0 .45rem; font-size: 1.125rem; line-height: 1.35; text-wrap: balance; overflow-wrap: anywhere; }
+.agenda-fiche a { color: var(--color-bg-dark); }
+.agenda-fiche a span { color: #825e0e; white-space: nowrap; }
+.agenda-fiche a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.agenda-fiche p { font-size: .92rem; margin: 0; line-height: 1.5; }
+.agenda-fiche .agenda-fin { padding-top: .85rem; margin-top: auto; font-size: .84rem; color: #515c69; }
+@media (max-width: 930px) {
+  .agenda-liste { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 530px) {
+  .agenda-jam { grid-template-columns: 5.5rem 1fr; }
+  .agenda-date { font-size: .8rem; }
+  .agenda-fiche { padding: 1rem; }
+  .agenda-fiche h3 { font-size: 1.06rem; }
+}

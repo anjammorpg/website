@@ -29,6 +29,14 @@ Site statique bilingue (EN / FR). Les pages sont **fabriquées sur le PC** par `
 
 ## Actualiser les jams
 
+### Avant la publication du jeu
+
+Ajouter une entrée dans `donnees/agenda.json` pour chaque inscription à annoncer. Le champ `jam` est la dernière partie du lien itch.io. Utiliser les horaires de dépôt en heure de Paris, avec le décalage ISO correspondant à chaque date (+01:00 en hiver, +02:00 en été). Renseigner le nom et les deux descriptions publiques. Les notes privées et les crédits restent dans le dossier de préparation.
+
+Après construction et publication, la page affiche les inscriptions dans l’ordre des ouvertures. Le navigateur marque les dépôts ouverts puis retire les lignes à la clôture. Dès qu’une participation avec un jeu est publiée pour cette jam, le générateur la remplace dans le calendrier par sa fiche dans les participations. Les entrées expirées peuvent être retirées du fichier.
+
+### Après la publication du jeu
+
 Sur le PC de l’atelier, `python -X utf8 construire.py` relit les fichiers `../Godot/itch/jams/AAAA_MM/classement.xlsx` avec le Python de Codex et openpyxl. Le classeur reste intact. Le script utilise les onglets **Classement** et **Critères** et les thèmes des fichiers `jam.json`. Chaque jeu doit avoir une fiche sur le site portant son titre itch.io.
 
 Une ligne par couple jeu et jam suffit. La colonne E peut pointer vers la jam ou la soumission itch.io. La colonne O donne la fin des votes en heure de Paris. Quand les colonnes H à K sont renseignées, le jeu passe dans les résultats, avec les notes et les rangs par critère disponibles. Les fiches des jeux renvoient à leur participation.

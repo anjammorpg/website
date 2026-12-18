@@ -409,6 +409,11 @@
       "en": "Some jams give me 72 hours to make a game. Others let me bring back a game from the workshop with a new update.",
       "fr": "Certaines jams me donnent 72 heures pour créer un jeu. D’autres me permettent de présenter une nouvelle version d’un jeu de l’atelier."
     },
+    "agenda": {"en": "My jam calendar", "fr": "Mon calendrier de jams"},
+    "inscriptions": {"en": "Jams I’ve joined. Submission times are shown in Paris time.", "fr": "Les jams auxquelles je me suis inscrit. Les horaires de dépôt sont indiqués en heure de Paris."},
+    "avenir": {"en": "Upcoming", "fr": "À venir"},
+    "encours": {"en": "Open for entries", "fr": "Dépôts ouverts"},
+    "cloture": {"en": "Closes", "fr": "Clôture le"},
     "resultats": {"en": "Results", "fr": "Résultats"},
     "attente": {"en": "Awaiting results", "fr": "En attente des résultats"},
     "fin": {"en": "Voting deadline", "fr": "Fin des votes"},

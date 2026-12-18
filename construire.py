@@ -10,6 +10,7 @@ Sources :
     donnees/videos.json      dernières vidéos de la chaîne
     donnees/journal.json     devlogs
     donnees/jams.json        participations et résultats publics des jams
+    donnees/agenda.json      inscriptions sans jeu publié
     assets/                  styles, scripts, images
     pages_fixes/             pages écrites à la main (Corayne), recopiées telles quelles ;
                              seuls leur menu et leur pied de page sont remplacés
@@ -23,6 +24,7 @@ import re
 import shutil
 import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent
@@ -599,6 +601,46 @@ def carte_jam(jam: dict, lang: str) -> str:
       </article>"""
 
 
+def agenda_jams(lang: str, maintenant: datetime) -> str:
+    labels = SITE["jams"]
+    def label(cle):
+        return e(tr(labels[cle], lang))
+
+    deja_affichees = {j["jam"] for j in JAMS}
+    cartes = []
+    for jam in lire_json(DONNEES / "agenda.json"):
+        debut, fin = (datetime.fromisoformat(jam[cle]) for cle in ("debut", "fin"))
+        slug = jam["jam"]
+        if not re.fullmatch(r"[a-z0-9-]+", slug) or fin <= debut:
+            raise ValueError(f"Vérifier la fiche de la jam {slug}")
+        if slug in deja_affichees or maintenant >= fin:
+            continue
+        deja_affichees.add(slug)
+        mois = MOIS[lang][debut.month - 1]
+        date_fin = date_lisible(fin.date().isoformat(), lang)
+        etat = "encours" if maintenant >= debut else "avenir"
+        carte = f"""<li id="{slug}" class="agenda-jam" data-etat="{etat}">
+          <time class="agenda-date" datetime="{debut.isoformat()}">
+            <strong>{debut.day}</strong> {mois} {debut.year}
+            <span>{debut:%H:%M}</span>
+          </time>
+          <div class="agenda-fiche">
+            <span class="agenda-etat">{label(etat)}</span>
+            <h3><a href="https://itch.io/jam/{slug}">{e(jam["nom"])}&nbsp;<span aria-hidden="true">↗</span></a></h3>
+            <p>{e(tr(jam["texte"], lang))}</p>
+            <p class="agenda-fin">{label("cloture")} <time datetime="{fin.isoformat()}">{date_fin} · {fin:%H:%M}</time></p>
+          </div>
+        </li>"""
+        cartes.append((debut, carte))
+    if not cartes:
+        return ""
+    return f"""<section id="agenda" data-ouvert="{label('encours')}">
+        <h2>{label("agenda")}</h2>
+        <p>{label("inscriptions")}</p>
+        <ul class="agenda-liste">{''.join(c for _, c in sorted(cartes))}</ul>
+      </section>"""
+
+
 def page_jams(lang: str) -> None:
     PAGE_COURANTE[0] = "Jams"
     J = SITE["jams"]
@@ -606,6 +648,8 @@ def page_jams(lang: str) -> None:
     contenu = f"""    <section class="page-titre"><div class="container">
       <h1>{e(titre)}</h1><p>{e(intro)}</p></div></section>
     <div class="container palmares">"""
+    agenda = agenda_jams(lang, datetime.now(timezone.utc))
+    contenu += agenda
     for publie, cle in ((True, "resultats"), (False, "attente")):
         entrees = [j for j in JAMS if bool(j.get("resultat")) == publie]
         if entrees:
@@ -615,7 +659,10 @@ def page_jams(lang: str) -> None:
         <h2>{e(tr(J[cle], lang))}</h2>
         <div class="jams-{cle}">{cartes}</div>
       </section>"""
-    page(lang, "jams/", titre, intro, contenu + "</div>")
+    style = """
+  <link rel="stylesheet" href="/assets/css/agenda.css">
+  <script defer src="/assets/js/agenda.js"></script>""" if agenda else ""
+    page(lang, "jams/", titre, intro, contenu + "</div>", style=style)
 
 
 def page_jeu(jeu: dict, lang: str) -> None:

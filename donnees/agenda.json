@@ -1,0 +1,42 @@
+[
+  {
+    "jam": "ai-jam-6",
+    "nom": "AI Browser Game Jam 6",
+    "debut": "2026-12-19T05:00:00+01:00",
+    "fin": "2027-01-04T05:00:00+01:00",
+    "texte": {
+      "fr": "Seize jours pour créer avec l’IA un jeu qui se lance directement dans le navigateur.",
+      "en": "Sixteen days to build a game with AI that runs right in the browser."
+    }
+  },
+  {
+    "jam": "slapjam-ai-4",
+    "nom": "Slapjam #4",
+    "debut": "2026-12-29T16:00:00+01:00",
+    "fin": "2026-12-31T16:00:00+01:00",
+    "texte": {
+      "fr": "Créer en 48 heures un jeu web qui se joue au doigt, téléphone tenu à la verticale.",
+      "en": "Build a touch-controlled browser game for phones in portrait mode in 48 hours."
+    }
+  },
+  {
+    "jam": "tripo-game-jam-chapter-zero",
+    "nom": "Tripothon S1.5 Game Jam: Chapter Zero",
+    "debut": "2026-12-31T17:00:01+01:00",
+    "fin": "2027-01-31T16:59:59+01:00",
+    "texte": {
+      "fr": "Créer avec Tripo une introduction jouable en 3D. Tripo accepte les dépôts du 1er au 31 janvier 2027 (UTC+8).",
+      "en": "Create a playable 3D opening with Tripo. Tripo accepts entries from 1 to 31 January 2027 (UTC+8)."
+    }
+  },
+  {
+    "jam": "vibegame-ai-game-jam-1",
+    "nom": "VibeGame — AI Game Jam #1",
+    "debut": "2027-01-14T18:00:00+01:00",
+    "fin": "2027-01-17T18:00:00+01:00",
+    "texte": {
+      "fr": "Trois jours pour imaginer un jeu tout public sur le thème « Best AI Game ».",
+      "en": "Three days to create a game for all ages around the theme “Best AI Game”."
+    }
+  }
+]
