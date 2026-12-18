@@ -95,6 +95,9 @@ def importer(source):
         for ancienne in lire(DESTINATION):
             identite = (ancienne["jam"], ancienne["jeu"])
             actuelle = donnees.setdefault(identite, ancienne)
+            # Le classeur peut encore pointer vers la jam après publication de la soumission.
+            if not actuelle.get("soumission") and ancienne.get("soumission"):
+                actuelle["soumission"] = ancienne["soumission"]
             if "resultat" in ancienne and "resultat" not in actuelle:
                 actuelle["resultat"] = ancienne["resultat"]
     texte = json.dumps(list(donnees.values()), ensure_ascii=False, indent=2) + "\n"

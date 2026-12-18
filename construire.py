@@ -325,6 +325,25 @@ def jeu_par_id(identifiant: str):
 
 # ------------------------------------------------------------------ pages
 
+def style_couverture(jeu: dict, accueil: bool = False) -> str:
+    """Conserver les bords des illustrations 21:9 dont le titre est excentré."""
+    if not jeu.get("theme", {}).get("couverture_entiere"):
+        return ""
+    # Sur téléphone les règles communes placent déjà les boutons sous l'image.
+    cible, largeur, hauteur = (".sortie", 601, 320) if accueil else (".tete-jeu", 769, 425)
+    return f"""
+  <style>
+    @media (min-width: {largeur}px) {{
+      {cible} {{
+        background: var(--jeu-sombre, var(--color-bg-dark)) center top / 100% auto no-repeat;
+        width: 100%;
+        aspect-ratio: 21 / 9;
+        min-height: {hauteur}px;
+      }}
+    }}
+  </style>"""
+
+
 def page_accueil(lang: str) -> None:
     PAGE_COURANTE[0] = "Accueil"
     A = SITE["accueil"]
@@ -386,7 +405,8 @@ def page_accueil(lang: str) -> None:
         <p class="text-center suite"><a href="{url(lang, 'journal/')}" class="btn btn--secondary">{e(lib('toutes_les_videos', lang))}</a></p>
       </div>
     </section>"""
-    page(lang, "", tr(A["titre_page"], lang), tr(A["accroche"], lang), contenu)
+    style = style_couverture(sorties[0], accueil=True) if sorties else ""
+    page(lang, "", tr(A["titre_page"], lang), tr(A["accroche"], lang), contenu, style=style)
 
 
 def page_workflow(lang: str) -> None:
@@ -736,6 +756,7 @@ def page_jeu(jeu: dict, lang: str) -> None:
     if est_todo(description):
         description = f"{jeu['titre']} — {tr(jeu['genre'], lang)}"
     body, style = theme_jeu(jeu)
+    style += style_couverture(jeu)
     if body:
         sections = f"""<div class="corps-jeu"><div class="feuille-jeu">
 {sections}

@@ -181,6 +181,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/last-crest-of-mu/"/>
   </url>
   <url>
+    <loc>https://anjao.netlify.app/en/games/bell-and-associates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/bell-and-associates/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/bell-and-associates/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/bell-and-associates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/bell-and-associates/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/bell-and-associates/"/>
+  </url>
+  <url>
     <loc>https://anjao.netlify.app/en/suggest/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/suggest/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/suggest/"/>

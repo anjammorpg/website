@@ -2,6 +2,32 @@
   "_lisezmoi": "Devlogs du Journal, du plus récent au plus ancien. Chaque entrée : date (AAAA-MM-JJ), titre {en, fr}, resume {en, fr}, et lien (un devlog itch.io, par exemple) ou image facultatifs.",
   "devlogs": [
     {
+      "date": "2026-12-17",
+      "titre": {
+        "en": "Bell & Associates — Six languages and a new look for Little Common",
+        "fr": "Bell & Associates — Little Common en six langues"
+      },
+      "resume": {
+        "en": "Speech bubbles let you watch the postmistress’s face while you read. Ben’s casebook now opens in six languages, right down to the advice about licking the evidence.",
+        "fr": "Les bulles permettent de lire les répliques sans quitter la postière des yeux. Le carnet de Ben se feuillette désormais en six langues, y compris le conseil de ne pas lécher les preuves."
+      },
+      "lien": "https://anjao.itch.io/bell-and-associates/devlog/1875614/devlog-v02-six-languages-and-a-new-look-for-little-common",
+      "image": "/assets/images/journal/bell-rapport-2.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "titre": {
+        "en": "Bell & Associates — Ben Cooper’s first field report",
+        "fr": "Bell & Associates — Le premier rapport de Ben Cooper"
+      },
+      "resume": {
+        "en": "Ben has claimed expenses for two trips around the world. Miss Bell would like to know how far he actually walked. Meet the trainee sent to investigate a baking contest his boss somehow won.",
+        "fr": "Ben réclame le remboursement de deux tours du monde. Miss Bell aimerait connaître la distance parcourue à pied. Voici le premier rapport du stagiaire chargé d’enquêter sur la victoire de sa patronne au concours de pâtisserie."
+      },
+      "lien": "https://anjao.itch.io/bell-and-associates/devlog/1873538/bell-associates-little-common-ben-coopers-first-field-report",
+      "image": "/assets/images/journal/bell-rapport-1.jpg"
+    },
+    {
       "date": "2026-12-04",
       "titre": {
         "en": "Daedalus 0.3: the suit update",

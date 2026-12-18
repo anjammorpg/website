@@ -1,0 +1,116 @@
+{
+  "id": "bell-and-associates",
+  "statut": "complet",
+  "titre": "Bell & Associates: Little Common",
+  "nom_projet": "BellAndAssociates",
+  "ordre": 14,
+  "genre": {"en": "3D detective adventure", "fr": "Enquête narrative en 3D"},
+  "genre_itch": "Adventure",
+  "version": "0.8",
+  "date_sortie": "2026-12-17",
+  "plateformes": ["navigateur", "windows"],
+  "editeur": false,
+  "liens": {
+    "itch": "https://anjao.itch.io/bell-and-associates",
+    "video_presentation": "RI75t1vwopA"
+  },
+  "itch": {
+    "commandes": ["Keyboard", "Mouse", "Gamepad (any)", "Xbox controller", "Playstation controller"],
+    "duree": "About an hour",
+    "joueurs": "1",
+    "langues": ["English", "French", "German", "Spanish", "Italian", "Portuguese (Brazil)"],
+    "tags": ["detective", "mystery", "point-and-click", "funny", "voice-acting", "cozy", "3d", "exploration", "story-rich", "singleplayer"],
+    "ia_declaree": ["Graphics", "Sound", "Text", "Code"]
+  },
+  "resume": {
+    "en": "The only baker on Utopia came second. First prize went to the detective he hired to find out why. Miss Bell has never set foot on the planet, so she’s sending her trainee, Ben Cooper, to clear her name.\n\nSpin the globe, pick a cottage and question the six villagers in any order. Press **C** to ring Miss Bell or **J** to open Ben’s casebook. Look closely at the icing on that chocolate doughnut before you accuse anyone.\n\nPlay with a mouse, keyboard or controller. The voices are in English. The casebook, menus and dialogue are available in six languages.",
+    "fr": "Le seul boulanger d’Utopia a fini deuxième. Le premier prix est allé à la détective qu’il a engagée pour savoir pourquoi. Miss Bell n’a jamais mis les pieds sur cette planète. Elle envoie donc son stagiaire, Ben Cooper, prouver son innocence.\n\nFaites tourner le globe, choisissez un cottage et interrogez les six habitants dans l’ordre qui vous plaît. **C** pour appeler Miss Bell, **J** pour ouvrir le carnet de Ben. Avant d’accuser qui que ce soit, regardez bien le glaçage du beignet au chocolat.\n\nJouez à la souris, au clavier ou à la manette. Les voix sont en anglais. Le carnet, les menus et les dialogues se lisent en six langues, dont le français."
+  },
+  "fabrication": [
+    {
+      "etape": "idee",
+      "outils": ["Jamference 6", "OpenAI Codex"],
+      "texte": {
+        "en": "For **Tiny Worlds**, I built an English village on a planet small enough for Ben to walk all the way round. The jam also called for a **Witty Narrator**. If Miss Bell asked all the questions herself, what would that leave you to do? I gave her first prize and kept her at the other end of the phone.",
+        "fr": "Pour **Tiny Worlds**, j’ai installé un village anglais sur une planète dont Ben peut faire le tour à pied. La jam demandait aussi une voix pleine d’esprit, **Witty Narrator**. Si Miss Bell posait toutes les questions, que vous resterait-il à faire ? Je lui ai donné le premier prix et je l’ai laissée à l’autre bout du fil."
+      }
+    },
+    {
+      "etape": "code",
+      "outils": ["Godot 4.7.2", "OpenAI Codex"],
+      "texte": {
+        "en": "Press **V** to go from a view of the entire planet to street level. The camera follows Ben around the curve of the globe. When you ring Miss Bell, her advice depends on where you’re standing.",
+        "fr": "La touche **V** permet de passer du globe à la rue. La caméra suit Ben le long des chemins qui épousent la courbe de la planète. Quand vous appelez Miss Bell, ses conseils dépendent de l’endroit où vous vous trouvez."
+      }
+    },
+    {
+      "etape": "assets",
+      "outils": ["OpenAI ImageGen", "Tripo3D", "Blender", "Anja Voice Studio"],
+      "texte": {
+        "en": "I used illustrated references to build the village in 3D. For the English dialogue, I tried the voices out in Anja Voice Studio and picked the takes. Listen to the pause when the postmistress realises who’s turned up in Miss Bell’s place.",
+        "fr": "Des illustrations ont servi de modèles pour construire le village en 3D. Pour les dialogues anglais, j’ai essayé les voix dans Anja Voice Studio et choisi les prises. Écoutez le petit silence de la postière quand elle découvre qui se présente à la place de Miss Bell."
+      }
+    },
+    {
+      "etape": "tests",
+      "outils": ["Godot", "OpenAI Codex"],
+      "texte": {
+        "en": "Six villagers give you 720 possible interview orders. Automated tests checked all 720, along with 612 camera paths. I also checked that I could put a photograph away, question the villagers and find the very same break in the icing when I opened the casebook again.",
+        "fr": "Avec six habitants, il y a 720 façons d’enchaîner les entretiens. Les tests automatiques les ont toutes vérifiées, ainsi que 612 trajets de caméra. J’ai aussi vérifié qu’après avoir rangé la photo et interrogé les voisins, je retrouvais exactement la même coupure dans le trait de glaçage en rouvrant le carnet."
+      }
+    },
+    {
+      "etape": "publication",
+      "outils": ["itch.io"],
+      "texte": {
+        "en": "Both editions of version 0.8 contain the same case. I used 2K textures for the trees, animals and airship in the desktop browser and kept the 4K originals for Windows. Each edition saves your progress separately.",
+        "fr": "Les deux éditions de la version 0.8 proposent la même enquête. J’ai choisi des textures 2K pour les arbres, les animaux et le dirigeable dans le navigateur sur ordinateur. Sous Windows, j’ai gardé les originaux en 4K. Chaque édition conserve sa propre sauvegarde."
+      }
+    }
+  ],
+  "ia": {
+    "code": {
+      "outil": "OpenAI Codex",
+      "part_ia": {"en": "Godot programming and automated tests for the investigation and camera.", "fr": "Programmation sous Godot et tests automatiques de l’enquête et de la caméra."},
+      "mon_role": {"en": "I directed the project and playtested the investigation.", "fr": "J’ai dirigé le projet et testé l’enquête en jeu."}
+    },
+    "graphismes": {
+      "outil": "OpenAI ImageGen, Tripo3D",
+      "part_ia": {"en": "Illustrations, visual references and 3D models refined in Blender and Godot.", "fr": "Illustrations, références visuelles et modèles 3D retravaillés dans Blender et Godot."},
+      "mon_role": {"en": "I chose which textures to reduce for the browser and kept the originals for Windows.", "fr": "J’ai choisi les textures à alléger pour le navigateur et conservé les originaux pour Windows."}
+    },
+    "sons": {
+      "outil": "OpenAI, ElevenLabs",
+      "part_ia": {"en": "English voices by OpenAI via Anja Voice Studio. Original effects and ElevenLabs sounds from the workshop library.", "fr": "Voix anglaises d’OpenAI via Anja Voice Studio. Bruitages originaux et sons ElevenLabs de la banque de l’atelier."},
+      "mon_role": {"en": "I listened to the takes and chose the performances.", "fr": "J’ai écouté et sélectionné les prises de voix."}
+    },
+    "musique": {
+      "outil": "Suno",
+      "part_ia": {"en": "Music for the investigation, including an excerpt from Vignettes, originally written for Phalanx.", "fr": "Musiques de l’enquête, dont un extrait de Vignettes, composé à l’origine pour Phalanx."},
+      "mon_role": {"en": "I reused Vignettes for Ben’s trip through the videophone.", "fr": "J’ai repris Vignettes pour la traversée du vidéophone."}
+    },
+    "textes": {
+      "outil": "OpenAI Codex",
+      "part_ia": {"en": "Writing and translation support for the dialogue, casebook and menus in six languages.", "fr": "Aide à l’écriture et à la traduction des dialogues, du carnet et des menus en six langues."},
+      "mon_role": {"en": "I shaped the story and revised the dialogue between Ben and Miss Bell.", "fr": "J’ai travaillé le scénario et repris les dialogues entre Ben et Miss Bell."}
+    }
+  },
+  "lecons": [
+    {
+      "probleme": {
+        "en": "At the post office, I kept looking down to read the subtitles and missing June’s reaction.",
+        "fr": "À la poste, je baissais les yeux pour lire les sous-titres et je ratais la réaction de June."
+      },
+      "solution": {
+        "en": "Speech bubbles put the lines next to the characters’ faces. If you prefer the original subtitle bar, you can switch back under **Options → Dialogue**.",
+        "fr": "J’ai placé les répliques dans des bulles à côté des visages. Si vous préférez le bandeau d’origine, vous pouvez le rétablir dans **Options → Dialogues**."
+      }
+    }
+  ],
+  "theme": {
+    "couverture_entiere": true,
+    "fond": "#03272C",
+    "accent": "#FFCD75",
+    "police": {"famille": "Marcellus", "fichier": "Marcellus-Regular.woff", "style": "normal"}
+  }
+}
