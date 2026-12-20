@@ -32,6 +32,8 @@ Exemple complet : `donnees/jeux/surge.json`. Exemple minimal : `donnees/jeux/pha
 | `liens.video_presentation` | non | id YouTube | Vidéo choisie à la main (vidéo de gameplay, par exemple). Elle passe avant la bande-annonce sur la page du jeu, et le bouton devient « Watch the gameplay video ». Jamais remplacée automatiquement : pour revenir à la bande-annonce, retirer la ligne. | `"QZCRgX594tA"` |
 | `liens.libelle_video` | non | texte rédigé | Libellé du bouton et de la légende pour une vidéo de présentation particulière. Le libellé de gameplay reste le choix par défaut. | `{"en":"Watch the 0.2 devlog","fr":"Voir le devlog de la 0.2"}` |
 | `liens.short` | non | id YouTube | Les 11 caractères après `shorts/`. Affiché si pas de bande-annonce. | `"Y1GrSxRbpfU"` |
+| `liens.video_customisation` | non | id YouTube | Démonstration sous le titre de l’atelier sur une fiche complète avec `editeur` et `editeur_details`. La vidéo principale reste en place. | `"epc1Wy86zYo"` |
+| `liens.libelle_customisation` | si `video_customisation` | texte bilingue | Légende et nom accessible du lecteur de démonstration. | `{"en":"Akane in Tokyo","fr":"Akane à Tokyo"}` |
 | `itch` | non | objet | Recopie de la `fiche_itch.md` (voir plus bas). Pas affiché pour l'instant ; gardé pour la future skill et pour des filtres. | |
 | `a_completer` | si `statut` = `a_completer` | texte ou TODO | Ce qui s'affiche sous l'en-tête d'une page minimale. | `"TODO : page minimale…"` |
 | `resume` | si complet | texte rédigé | **Le jeu en bref** : 3 à 5 lignes. | |

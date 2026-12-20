@@ -772,9 +772,13 @@ def page_jeu(jeu: dict, lang: str) -> None:
         # 5. Éditeur
         if jeu.get("editeur") and jeu.get("editeur_details"):
             puces = "".join(f"<li>{en_ligne(p)}</li>" for p in tr(jeu["editeur_details"], lang))
+            demo = ""
+            if liens.get("video_customisation"):
+                titre_demo = tr(liens["libelle_customisation"], lang)
+                demo = video(liens["video_customisation"], titre_demo, lang) + "\n        "
             sections += f"""<section class="section section--gray section--serree"><div class="container container--narrow">
         {titre_section(tr(S['editeur'], lang))}
-        <ul class="liste-editeur">{puces}</ul>
+        {demo}<ul class="liste-editeur">{puces}</ul>
         <p class="avertissement">{e(tr(S['editeur_windows'], lang))}</p>
         {galerie(captures(jeu, 'captures_editeur'), jeu['titre'] + ' — ' + tr(S['editeur'], lang))}
       </div></section>"""

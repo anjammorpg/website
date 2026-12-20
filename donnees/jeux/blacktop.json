@@ -19,7 +19,12 @@
   "liens": {
     "itch": "https://anjao.itch.io/blacktop",
     "bande_annonce": "LXeTmPZ1PWE",
-    "short": "y0U6Vluosxo"
+    "short": "y0U6Vluosxo",
+    "video_customisation": "epc1Wy86zYo",
+    "libelle_customisation": {
+      "en": "Koi Street · Create Akane in the Windows workshop and take on the yakuza in Tokyo (2:35)",
+      "fr": "Koi Street · Crée Akane dans l’atelier Windows et affronte les yakuzas à Tokyo (2 min 35)"
+    }
   },
   "itch": {
     "commandes": [
