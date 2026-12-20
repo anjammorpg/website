@@ -3,6 +3,20 @@
   "devlogs": [
     {
       "titre": {
+        "en": "Guildhall 0.2 is out! Where’s my bell?",
+        "fr": "Guildhall 0.2 est disponible ! Où est ma cloche ?"
+      },
+      "resume": {
+        "en": "The Herons get 189 gold if they bring back the bell. The guild keeps 21. The party is sure to leave, but will they make it home with the prize?",
+        "fr": "Si le Héron rapporte la cloche, la troupe touche 189 pièces et la guilde en garde 21. Le départ est certain. Mais dans quel état les aventuriers rentreront-ils ?"
+      },
+      "image": "/assets/images/journal/guildhall-1883296.jpg",
+      "lien": "https://anjao.itch.io/guildhall/devlog/1883296/guildhall-02-is-out-wheres-my-bell",
+      "date": "2026-12-20",
+      "jeu": "guildhall"
+    },
+    {
+      "titre": {
         "en": "Daedalus 0.6 — Seven bosses. Too easy? Ilse wants a second opinion.",
         "fr": "Daedalus 0.6 — Sept boss trop faciles ? Ilse veut un deuxième avis"
       },

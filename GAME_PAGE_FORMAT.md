@@ -30,6 +30,7 @@ Exemple complet : `donnees/jeux/surge.json`. Exemple minimal : `donnees/jeux/pha
 | `liens.itch` | oui | adresse | Page itch.io du jeu. | `"https://anjao.itch.io/surge"` |
 | `liens.bande_annonce` | non | id YouTube | Les 11 caractères après `v=` dans l'adresse de la vidéo. Bouton « Watch the trailer ». Remplacé automatiquement par la vidéo la plus récente de la chaîne dont le titre commence par le titre du jeu et contient « Trailer ». | `"JaQqROz9VBg"` |
 | `liens.video_presentation` | non | id YouTube | Vidéo choisie à la main (vidéo de gameplay, par exemple). Elle passe avant la bande-annonce sur la page du jeu, et le bouton devient « Watch the gameplay video ». Jamais remplacée automatiquement : pour revenir à la bande-annonce, retirer la ligne. | `"QZCRgX594tA"` |
+| `liens.libelle_video` | non | texte rédigé | Libellé du bouton et de la légende pour une vidéo de présentation particulière. Le libellé de gameplay reste le choix par défaut. | `{"en":"Watch the 0.2 devlog","fr":"Voir le devlog de la 0.2"}` |
 | `liens.short` | non | id YouTube | Les 11 caractères après `shorts/`. Affiché si pas de bande-annonce. | `"Y1GrSxRbpfU"` |
 | `itch` | non | objet | Recopie de la `fiche_itch.md` (voir plus bas). Pas affiché pour l'instant ; gardé pour la future skill et pour des filtres. | |
 | `a_completer` | si `statut` = `a_completer` | texte ou TODO | Ce qui s'affiche sous l'en-tête d'une page minimale. | `"TODO : page minimale…"` |
@@ -89,6 +90,8 @@ Clés possibles : `code`, `graphismes`, `sons`, `musique`, `textes` (un domaine 
 | `police` | Police des titres de section : `famille` (nom CSS), `fichier` (dans `assets/fonts/jeux/`), `style` (`normal` ou `italic`). Facultatif. | `{"famille": "Cinzel", "fichier": "Cinzel-Variable.woff", "style": "normal"}` |
 
 Le fond peint est `fond.jpg` dans le dossier d'images du jeu ; sans lui, la couleur `fond` suffit.
+
+Pour des ajustements propres à une fiche, la construction charge `assets/css/jeux/<id>.css` après les styles communs si ce fichier existe.
 
 ## Dossier d'images `assets/images/jeux/<id>/`
 

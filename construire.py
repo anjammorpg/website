@@ -686,6 +686,8 @@ def page_jeu(jeu: dict, lang: str) -> None:
     # Une vidéo choisie à la main (vidéo de gameplay) passe avant la bande-annonce reprise de la chaîne.
     video_choisie = liens.get("video_presentation")
     libelle_video = lib("video_presentation" if video_choisie else "bande_annonce", lang)
+    if video_choisie and liens.get("libelle_video"):
+        libelle_video = tr(liens["libelle_video"], lang)
     if video_choisie or liens.get("bande_annonce"):
         boutons += f'<a href="#bande-annonce" class="btn btn--clair btn--large">{e(libelle_video)}</a>'
     # La wide_cover d'itch.io porte déjà le logo : on ne le répète pas par-dessus.
@@ -804,11 +806,14 @@ def page_jeu(jeu: dict, lang: str) -> None:
         description = f"{jeu['titre']} — {tr(jeu['genre'], lang)}"
     body, style = theme_jeu(jeu)
     style += style_couverture(jeu)
+    feuille = f"/assets/css/jeux/{jeu['id']}.css"
+    if (RACINE / feuille.lstrip("/")).is_file():
+        style += f'\n  <link rel="stylesheet" href="{e(feuille)}">'
     if body:
         sections = f"""<div class="corps-jeu"><div class="feuille-jeu">
 {sections}
     </div></div>"""
-    page(lang, chemin, jeu["titre"], description.split("\n")[0][:300], contenu + sections,
+    page(lang, chemin, jeu["titre"], description.split("\n")[0].replace("**", "")[:300], contenu + sections,
          image=image_jeu(jeu, "social.jpg"), favicon=image_jeu(jeu, "favicon.png"),
          body=body, style=style)
 
@@ -1114,7 +1119,7 @@ def numeroter_styles_et_scripts() -> None:
         v = empreintes[chemin]
         return f'"{chemin}?v={v}"' if v else m.group(0)
 
-    motif = re.compile(r'"(/assets/(?:css|js)/[\w.-]+\.(?:css|js))"')
+    motif = re.compile(r'"(/assets/(?:css|js)/(?:[\w-]+/)*[\w.-]+\.(?:css|js))"')
     for page_html in PUBLIC.rglob("*.html"):
         texte = page_html.read_text(encoding="utf-8")
         nouveau = motif.sub(numero, texte)

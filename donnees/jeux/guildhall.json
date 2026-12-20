@@ -9,7 +9,7 @@
     "fr": "Gestion de guilde"
   },
   "genre_itch": "Simulation",
-  "version": "0.1",
+  "version": "0.2",
   "date_sortie": "2026-11-29",
   "plateformes": [
     "navigateur",
@@ -19,7 +19,12 @@
   "liens": {
     "itch": "https://anjao.itch.io/guildhall",
     "bande_annonce": "q-ZNWvYvwyI",
-    "short": "dBocXhTTrAo"
+    "short": "dBocXhTTrAo",
+    "video_presentation": "zCHAMGmk-ZI",
+    "libelle_video": {
+      "en": "Watch the 0.2 devlog",
+      "fr": "Voir le devlog de la 0.2"
+    }
   },
   "itch": {
     "commandes": [
@@ -29,7 +34,11 @@
     "joueurs": "1",
     "langues": [
       "English",
-      "French"
+      "Spanish",
+      "French",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Chinese (Simplified)"
     ],
     "tags": [
       "management",
@@ -45,14 +54,17 @@
     ],
     "ia_declaree": [
       "Graphics",
-      "Sound",
-      "Text",
+      "Sounds",
+      "Text & Dialog",
       "Code"
+    ],
+    "accessibilite": [
+      "Interactive tutorial"
     ]
   },
   "resume": {
-    "en": "A turn-based adventurers' guild management game, told like a gamebook. You are the guild master: each day, with a few action points, you receive quest givers at the counter, haggle, pin quests on the board and set the adventurers' share. The parties choose for themselves, set out, and come back victorious or wounded, sending news from the field along the way. Gather lone adventurers into companies, open shops and services, and raise your guild's rank.\n\nThe demo campaign “The Lanterns of Willowford” has 4 chapters, with 22 quests, 6 parties, 8 lone adventurers and 15 events. And it comes with its workshop: quests, givers, parties, shops, services, events and campaigns, without a line of code.",
-    "fr": "Un jeu de gestion de guilde d'aventuriers au tour par tour, raconté comme un livre-jeu. Vous êtes le maître de guilde : chaque jour, avec quelques points d'action, vous recevez les donneurs de quêtes au comptoir, négociez, affichez les quêtes au panneau et fixez la part des aventuriers. Les groupes choisissent eux-mêmes, partent, et reviennent victorieux ou blessés, en envoyant des nouvelles du terrain. Réunissez des aventuriers solitaires en compagnies, ouvrez commerces et services, et faites monter le rang de votre guilde.\n\nLa campagne de démo « Les Lanternes de Gué-aux-Saules » compte 4 chapitres, avec 22 quêtes, 6 groupes, 8 aventuriers solitaires et 15 péripéties. Et le jeu est livré avec son atelier : quêtes, donneurs, groupes, commerces, services, péripéties et campagnes, sans une ligne de code."
+    "en": "**How much would you pay to get a stolen bell back?** On your first day as guild master, drag the Heron Company onto the quest and offer them 90% of the bounty. They’ll leave tonight. Your chance of getting paid is still only 70%.\n\nHaggle with clients, recruit adventurers and open shops. Play the four chapters of The Lanterns of Willowford or start a free game in any of six languages.\n\n[Read the 0.2 devlog](https://anjao.itch.io/guildhall/devlog/1883296/guildhall-02-is-out-wheres-my-bell) · [Original trailer](https://youtu.be/q-ZNWvYvwyI)",
+    "fr": "**Combien paieriez-vous pour retrouver une cloche volée ?** Dès votre premier jour à la tête de la guilde, déplacez la Compagnie du Héron sur la quête et offrez-lui 90 % de la prime. Son départ est garanti. Vos chances d’être payé restent à 70 %.\n\nNégociez au comptoir, recrutez des aventuriers et ouvrez des commerces. Les quatre chapitres des Lanternes de Gué-aux-Saules et la partie libre sont jouables en six langues.\n\n[Lire le billet de la 0.2 en anglais](https://anjao.itch.io/guildhall/devlog/1883296/guildhall-02-is-out-wheres-my-bell) · [Bande-annonce](https://youtu.be/q-ZNWvYvwyI)"
   },
   "fabrication": [
     {
@@ -70,11 +82,12 @@
       "etape": "code",
       "outils": [
         "Claude Code",
-        "Godot 4.7"
+        "Godot 4.7",
+        "OpenAI (Codex)"
       ],
       "texte": {
-        "en": "8 milestones in one day (13 October 2026): rules, content, events, game screens, campaigns and free play, the demo, the workshop. On 24 October, at my request, more depth: lone adventurers and companies, services, ranks, knowledge, and a fourth chapter.",
-        "fr": "8 jalons en une journée (13 octobre 2026) : règles, contenu, péripéties, écrans de jeu, campagnes et partie libre, la démo, l'atelier. Le 24 octobre, à ma demande, plus de profondeur : aventuriers solitaires et compagnies, services, rangs, savoir, et un quatrième chapitre."
+        "en": "8 milestones in one day (13 October 2026): rules, content, events, game screens, campaigns and free play, the demo, the workshop. On 24 October, at my request, more depth: lone adventurers and companies, services, ranks, knowledge, and a fourth chapter. In 0.2, a guided first day lets you test different offers before spending an action point. The guild growth calendar shows when you can recruit another party.",
+        "fr": "8 jalons en une journée (13 octobre 2026) : règles, contenu, péripéties, écrans de jeu, campagnes et partie libre, la démo, l'atelier. Le 24 octobre, à ma demande, plus de profondeur : aventuriers solitaires et compagnies, services, rangs, savoir, et un quatrième chapitre. Dans la 0.2, la première journée guidée permet de tester plusieurs offres avant de dépenser un point d’action. Le calendrier de l’essor indique quand la guilde pourra accueillir une troupe de plus."
       }
     },
     {
@@ -96,27 +109,28 @@
         "robot joueur"
       ],
       "texte": {
-        "en": "213 automated tests. A robot plays the four chapters in a row, through the real screens too, and was used to set the difficulty: it wins 94%, 82%, 82% and 86% of its games over 50 seeds.",
-        "fr": "213 tests automatiques. Un robot joue les quatre chapitres à la suite, y compris par les vrais écrans, et a servi à régler la difficulté : il gagne 94 %, 82 %, 82 % et 86 % de ses parties sur 50 graines."
+        "en": "All 298 automated tests passed for 0.2. The test player finished all four chapters through the game screens in English and French. The Windows build passed the first chapter in all six languages.",
+        "fr": "Les 298 tests automatiques de la 0.2 ont réussi. Le robot joueur a terminé les quatre chapitres en passant par les écrans du jeu en français et en anglais. La version Windows a passé le premier chapitre dans les six langues."
       }
     },
     {
       "etape": "publication",
       "outils": [
-        "skill itch-godot"
+        "itch.io",
+        "Godot 4.7.2"
       ],
       "texte": {
-        "en": "Version 0.1 on itch.io on 29 November 2026: browser version (the workshop comes with the download only), Windows zip lightened from 270 to 125 MB (images in 256 colours), metadata sheet, promo images, editor screenshots, a trailer and a Short.",
-        "fr": "Version 0.1 sur itch.io le 29 novembre 2026 : version navigateur (l'atelier n'est que dans la version à télécharger), zip Windows allégé de 270 à 125 Mo (images en 256 couleurs), fiche de métadonnées, images promo, captures de l'éditeur, une bande-annonce et un Short."
+        "en": "Guildhall first went live on 29 November 2026. Version 0.2 followed on 20 December, in English, French, Simplified Chinese, Russian, Spanish and Brazilian Portuguese. You can change languages mid-game, even while negotiating an offer.",
+        "fr": "Guildhall est sorti le 29 novembre 2026. La version 0.2 est parue le 20 décembre en anglais, français, chinois simplifié, russe, espagnol et portugais du Brésil. Vous pouvez changer de langue en pleine partie, même au milieu d’une négociation."
       }
     }
   ],
   "ia": {
     "code": {
-      "outil": "Claude Code",
+      "outil": "Claude Code, OpenAI (Codex)",
       "part_ia": {
-        "en": "All the code, the robot player, the demo campaign and the 213 automated tests.",
-        "fr": "Tout le code, le robot joueur, la campagne de démo et les 213 tests automatiques."
+        "en": "Claude Code built the original game and its test player. Codex reworked the interface, the quest board and the tutorial for 0.2. The test suite now covers 298 cases.",
+        "fr": "Claude Code a développé le jeu initial et son robot joueur. Codex a repris l’interface, le panneau des quêtes et le tutoriel pour la 0.2. La suite comprend désormais 298 tests."
       },
       "mon_role": {
         "en": "I validated the design, block by block, and chose the gamebook mood. Later I asked for more management depth, leaving the details to the AI. As a tester, my feedback brought dialogues on parchment, faces cropped on the head, crests for the parties, joining an existing company, and pending quests shown per party.",
@@ -157,10 +171,10 @@
       }
     },
     "textes": {
-      "outil": "Claude Code",
+      "outil": "Claude Code, OpenAI (Codex)",
       "part_ia": {
-        "en": "The story of “The Lanterns of Willowford”: quests, events, story panels, the lines of givers and parties, in English and French.",
-        "fr": "Le récit des « Lanternes de Gué-aux-Saules » : quêtes, péripéties, vignettes, répliques des donneurs et des groupes, en anglais et en français."
+        "en": "Claude Code wrote the quests, events and dialogue of The Lanterns of Willowford in English and French. Codex translated the game and workshop into four more languages for 0.2.",
+        "fr": "Claude Code a rédigé en anglais et en français les quêtes, péripéties et dialogues des Lanternes de Gué-aux-Saules. Codex a traduit le jeu et l’atelier dans quatre langues supplémentaires pour la 0.2."
       },
       "mon_role": {
         "en": "I proofread the demo's story.",
@@ -189,6 +203,16 @@
     ]
   },
   "lecons": [
+    {
+      "probleme": {
+        "en": "On the old board, you had to read a side panel to work out what a more generous offer would cost the guild.",
+        "fr": "Sur l’ancien panneau, il fallait lire un encadré à part pour savoir ce qu’une offre plus généreuse coûterait à la guilde."
+      },
+      "solution": {
+        "en": "One slider splits the bounty. The two percentages above it show the odds of departure and payment. Move the slider and the ledger updates before you commit.",
+        "fr": "Une seule jauge partage la prime. Les deux pourcentages au-dessus indiquent les chances de départ et de paiement. Le livre de comptes se met à jour à chaque mouvement, avant la validation."
+      }
+    },
     {
       "probleme": {
         "en": "Situations repeat, and the AI struggles to give the stories some depth.",

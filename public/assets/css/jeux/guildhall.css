@@ -1,0 +1,14 @@
+/* Réserver la hauteur du menu fixe au-dessus du film. */
+#bande-annonce { scroll-margin-top: 5.5rem; }
+
+.bref__texte a {
+  color: var(--jeu-fond);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.bref__texte a:hover, .bref__texte a:focus-visible { color: #885213; }
+
+@media (max-width: 480px) {
+  .galerie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #bande-annonce { scroll-margin-top: 4.5rem; }
+}
