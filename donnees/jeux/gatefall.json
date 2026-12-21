@@ -1,0 +1,347 @@
+{
+  "id": "gatefall",
+  "statut": "complet",
+  "titre": "Gatefall",
+  "nom_projet": "Gatefall",
+  "ordre": 15,
+  "genre": {
+    "en": "Sci-fi match-3 RPG",
+    "fr": "RPG de science-fiction et match-3"
+  },
+  "genre_itch": "Role Playing",
+  "version": "13",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/gatefall"
+  },
+  "itch": {
+    "commandes": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "duree": "A few minutes",
+    "joueurs": "1",
+    "langues": [
+      "English",
+      "French",
+      "Chinese (Simplified)",
+      "Russian",
+      "Spanish",
+      "Portuguese (Brazil)"
+    ],
+    "tags": [
+      "match-3",
+      "science-fiction",
+      "turn-based",
+      "tactical",
+      "story-rich",
+      "space",
+      "loot",
+      "singleplayer",
+      "moddable",
+      "customizable"
+    ],
+    "ia_declaree": [
+      "Graphics",
+      "Sounds",
+      "Text & Dialog",
+      "Code"
+    ]
+  },
+  "resume": {
+    "en": "The Dawn Gate sounds three notes after twelve years of silence. Your convoy vanishes. Pick one of eight pilots and follow its trail across the Shattered Frontier.\n\nA bomb lands on your board with two moves to spare. Do you disarm it, match blue tiles for armor or spend your last move on a spell? In the Simulator you can replay that same board and find out what another choice would have cost.",
+    "fr": "Après douze ans de silence, la Porte de l’Aube joue trois notes. Ton convoi disparaît. Choisis l’un des huit pilotes et suis sa trace à travers les Confins brisés.\n\nUne bombe tombe sur la grille. Il te reste deux coups. Vas-tu la désamorcer, aligner des tuiles bleues pour gagner de l’armure ou dépenser ton dernier coup pour lancer un sort ? Le simulateur te permet de rejouer la même grille pour essayer une autre tactique."
+  },
+  "fabrication": [
+    {
+      "etape": "idee",
+      "outils": [
+        "Godot 4.7.2"
+      ],
+      "texte": {
+        "en": "On 18 December 2026, an early duel reached turn 23 with both fighters down to 15 HP. A charge planted on the shared board could help either side. The duel lasted four more turns.",
+        "fr": "Le 18 décembre 2026, un premier duel arrive au tour 23 avec les deux adversaires à 15 PV. Une charge déposée sur la grille commune peut profiter à l’un comme à l’autre. Le combat dure encore quatre tours."
+      }
+    },
+    {
+      "etape": "code",
+      "outils": [
+        "Godot 4.7.2",
+        "OpenAI Codex"
+      ],
+      "texte": {
+        "en": "The cockpit puts both fighters on either side of the board. The radar shows the incoming shot. Dragging a tile previews the match, so you can change your mind before you let go.",
+        "fr": "Dans le cockpit, les deux adversaires encadrent la grille. Le radar annonce le prochain tir. Quand tu fais glisser une tuile, un aperçu te permet de changer d’avis avant de la relâcher."
+      }
+    },
+    {
+      "etape": "assets",
+      "outils": [
+        "OpenAI Images",
+        "ElevenLabs",
+        "Suno"
+      ],
+      "texte": {
+        "en": "Separate layers animate the pilots’ faces and armor. Twelve English recordings carry the narration across all six subtitle languages. The soundtrack includes a title theme and four battle jingles made for Gatefall.",
+        "fr": "Les visages et les armures des pilotes s’animent sur des calques séparés. Douze enregistrements en anglais accompagnent les six langues de sous-titres. Le thème du menu et quatre jingles de combat ont été créés pour Gatefall."
+      }
+    },
+    {
+      "etape": "tests",
+      "outils": [
+        "Godot",
+        "Chrome"
+      ],
+      "texte": {
+        "en": "The tutorial was tested with all eight pilots, both starting modules and three difficulty settings. On 21 December, the Windows tests covered 172 checks, including a restart after replacing an illustration, a line of text and a sound.",
+        "fr": "Le tutoriel a été essayé avec les huit pilotes, leurs deux modules de départ et les trois difficultés. Le 21 décembre, les 172 contrôles Windows comprenaient une relance après remplacement d’une illustration, d’un texte et d’un son."
+      }
+    },
+    {
+      "etape": "publication",
+      "outils": [
+        "itch.io"
+      ],
+      "texte": {
+        "en": "Version 13 was tested in a private itch.io draft. Reloading the page brought Brann back to Halcyon Prime with his 145 credits and the new key bindings.",
+        "fr": "La version 13 a été essayée dans un brouillon privé sur itch.io. Après rechargement, Brann se trouvait toujours sur Halcyon Prime avec ses 145 crédits et les touches réaffectées."
+      }
+    }
+  ],
+  "ia": {
+    "code": {
+      "outil": "OpenAI Codex",
+      "part_ia": {
+        "en": "Combat, trading, controls and automated playthroughs in Godot.",
+        "fr": "Combats, marché, commandes et parcours automatisés dans Godot."
+      },
+      "mon_role": {
+        "en": "I tested the encounters and asked to trade and equip gear from the same screen.",
+        "fr": "J’ai testé les combats et demandé à pouvoir échanger et équiper du matériel sur le même écran."
+      }
+    },
+    "graphismes": {
+      "outil": "OpenAI Images",
+      "part_ia": {
+        "en": "Pilot layers, portraits, cutscenes and orbital scenery.",
+        "fr": "Calques des pilotes, portraits, cinématiques et décors orbitaux."
+      },
+      "mon_role": {
+        "en": "I asked for more varied faces, distinct recurring characters and consistent framing on both sides of the board.",
+        "fr": "J’ai demandé des visages plus variés, des personnages récurrents reconnaissables et un cadrage cohérent de chaque côté de la grille."
+      }
+    },
+    "sons": {
+      "outil": "ElevenLabs",
+      "part_ia": {
+        "en": "English narration and sound effects for the convoy encounters.",
+        "fr": "Narration anglaise et effets sonores des combats du convoi."
+      },
+      "mon_role": {
+        "en": "I chose the voices and kept button sounds for clicks only.",
+        "fr": "J’ai choisi les voix et réservé les bruitages des boutons au clic."
+      }
+    },
+    "musique": {
+      "outil": "Suno",
+      "part_ia": {
+        "en": "The title theme and four battle jingles. Other tracks come from earlier projects.",
+        "fr": "Le thème du menu et quatre jingles de combat. D’autres morceaux proviennent de jeux précédents."
+      },
+      "mon_role": {
+        "en": "I created the original music with Suno.",
+        "fr": "J’ai créé les musiques originales avec Suno."
+      }
+    },
+    "textes": {
+      "outil": "OpenAI Codex · OpenAI API",
+      "part_ia": {
+        "en": "Dialogue revisions and translation of 1,047 lines per language. The English version served as the reference for four further translations.",
+        "fr": "Révision des dialogues et traduction de 1 047 répliques par langue. La version anglaise a servi de référence aux quatre traductions suivantes."
+      },
+      "mon_role": {
+        "en": "I reviewed and approved the French dialogue before translation began.",
+        "fr": "J’ai relu et validé les dialogues français avant de lancer les traductions."
+      }
+    }
+  },
+  "editeur_details": {
+    "en": [
+      "Replace a pilot’s face, armor and call sign. Give the opponent a new portrait and see the pair in the Simulator.",
+      "Drop in a new sound and use the timeline to listen to a particular moment.",
+      "Rewrite a line in one language. A single English recording can accompany all six subtitle tracks.",
+      "Adjust a spell or module, test it in combat and restore individual entries with the Edited filter."
+    ],
+    "fr": [
+      "Remplace le visage, l’armure et l’indicatif d’un pilote. Donne un autre portrait à son adversaire et retrouve-les dans le simulateur.",
+      "Dépose un bruitage et clique sur la piste pour écouter un passage précis.",
+      "Réécris une réplique dans une langue. Un même enregistrement anglais peut accompagner les six versions des sous-titres.",
+      "Ajuste un sort ou un module et essaie-le en combat. Le filtre des fiches modifiées permet de rétablir les originaux un par un."
+    ]
+  },
+  "lecons": [
+    {
+      "probleme": {
+        "en": "The colors were easy to tell apart, but a new pilot had no way to know what they did or whether casting would cost a move.",
+        "fr": "Les couleurs se distinguaient bien. En revanche, difficile de deviner ce que rapportait un alignement ou si lancer un sort coûtait un coup."
+      },
+      "solution": {
+        "en": "Sarr now teaches the first swaps on a playable board. The combat guide explains all six tile types. Opening Spells pauses the fight, and the card shows the cost before you cast.",
+        "fr": "Sarr guide les premiers échanges sur la grille. Le guide de combat explique les six types de tuiles. Ouvrir Sorts suspend le duel et la fiche affiche le coût avant de lancer le sort."
+      }
+    },
+    {
+      "probleme": {
+        "en": "The ship appeared to slide sideways as soon as its engines stopped.",
+        "fr": "Le vaisseau semblait glisser de côté dès que ses moteurs s’arrêtaient."
+      },
+      "essai": {
+        "en": "Comparing 104 frames of the same route exposed a second jump when the camera caught up at the next stop.",
+        "fr": "La comparaison de 104 images du même trajet a révélé un second à-coup lorsque la caméra rattrapait le vaisseau à l’étape suivante."
+      },
+      "solution": {
+        "en": "The ship, its label and its click target now use the same point on the map. The largest measured offset dropped from 74.2 pixels to zero.",
+        "fr": "Le dessin, l’étiquette et la zone cliquable partagent maintenant le même point sur la carte. L’écart maximal mesuré est passé de 74,2 pixels à zéro."
+      }
+    }
+  ],
+  "collaborateurs": {
+    "en": "- Illustrate two rivals and see how their expressions read across a crowded board.\n- Build a backdrop for their duel. The Sprocket and Overclock screenshots show how a factory floor changes the setting.\n- Pair your own effect with a hit and listen to it alongside the music.",
+    "fr": "- Dessine deux rivaux et observe leurs expressions de part et d’autre d’une grille en pleine action.\n- Imagine un décor pour leur duel. Avec Sprocket et Overclock, le même combat se déroule dans une usine.\n- Associe un bruitage à un impact et écoute le résultat avec la musique du jeu."
+  },
+  "legendes": {
+    "01_first-counter.jpg": {
+      "en": "Yuna deflects Brakka’s shot with a tile match.",
+      "fr": "Yuna dévie le tir de Brakka grâce à un alignement."
+    },
+    "02_pilot.jpg": {
+      "en": "Yuna previews the area of her orbital strike in the hangar.",
+      "fr": "Yuna essaie la zone de sa frappe orbitale au hangar."
+    },
+    "03_orders.jpg": {
+      "en": "Commander Sarr briefs Iris on Halcyon Prime.",
+      "fr": "La commandante Sarr donne ses ordres à Iris sur Halcyon Prime."
+    },
+    "04_tarn.jpg": {
+      "en": "Sarr shows Brann how to block Sergeant Tarn’s opening shot.",
+      "fr": "Sarr montre à Brann comment parer le premier tir du sergent Tarn."
+    },
+    "05_spells.jpg": {
+      "en": "Brann checks the cost and effects of Plant Charge.",
+      "fr": "Brann consulte le coût et les effets de Pose de charge."
+    },
+    "06_salvo.jpg": {
+      "en": "Brann aims at a mine in the duel against Dorvak.",
+      "fr": "Brann vise une mine pendant le duel contre Dorvak."
+    },
+    "07_route.jpg": {
+      "en": "Iris plots a route to Orion Depot on the star map.",
+      "fr": "Iris prépare son trajet vers le dépôt Orion sur la carte stellaire."
+    },
+    "08_trade.jpg": {
+      "en": "Comparing two pieces of equipment before a trade at Halcyon Prime.",
+      "fr": "Comparaison de deux équipements avant un échange sur Halcyon Prime."
+    },
+    "09_station.jpg": {
+      "en": "A view of the station and its services.",
+      "fr": "Vue de la station et de ses services."
+    },
+    "10_arsenal.jpg": {
+      "en": "Choosing a loadout in the assault arsenal.",
+      "fr": "Choix de matériel dans l’arsenal d’assaut."
+    },
+    "11_mortar.jpg": {
+      "en": "Vega faces a siege mortar on the orbital battlefield.",
+      "fr": "Vega affronte un mortier de siège en orbite."
+    },
+    "12_talents.jpg": {
+      "en": "Allocating Iris’s skill points and choosing a talent.",
+      "fr": "Répartition des points de compétence et choix d’un talent pour Iris."
+    },
+    "13_cruz.jpg": {
+      "en": "Cruz counters Ysmera’s attack.",
+      "fr": "Cruz contre une attaque d’Ysmera."
+    },
+    "14_simulator.jpg": {
+      "en": "The simulator’s eight selectable pilots.",
+      "fr": "Les huit pilotes du simulateur."
+    },
+    "15_opponents.jpg": {
+      "en": "Choosing an opponent for a practice duel.",
+      "fr": "Choix de l’adversaire pour un duel d’entraînement."
+    },
+    "16_preparation.jpg": {
+      "en": "Picking a talent and a module before fighting Dorvak.",
+      "fr": "Choix du talent et du module avant le duel contre Dorvak."
+    },
+    "17_kael.jpg": {
+      "en": "Kael counters Ghorvax with two moves left.",
+      "fr": "Kael contre Ghorvax alors qu’il reste deux coups."
+    },
+    "18_radar.jpg": {
+      "en": "The radar explains the enemy’s next spell.",
+      "fr": "Le radar explique le prochain sort adverse."
+    },
+    "19_behemoth.jpg": {
+      "en": "Sol faces the Alpha Behemoth.",
+      "fr": "Sol face au béhémoth alpha."
+    },
+    "20_welcome.jpg": {
+      "en": "Gatefall’s title screen and the six language choices.",
+      "fr": "Écran d’accueil de Gatefall et choix des six langues."
+    },
+    "21_workshop.jpg": {
+      "en": "Changing the pilot’s call sign to Sprocket.",
+      "fr": "Changement de l’indicatif du pilote en Sprocket."
+    },
+    "22_face.jpg": {
+      "en": "Sprocket’s portrait in the workshop preview.",
+      "fr": "Aperçu du portrait de Sprocket dans l’atelier."
+    },
+    "23_rival.jpg": {
+      "en": "Overclock replaces Dorvak in the enemy portrait slot.",
+      "fr": "Overclock remplace Dorvak sur la fiche du portrait adverse."
+    },
+    "24_scenery.jpg": {
+      "en": "The workshop floor replaces the orbital backdrop.",
+      "fr": "Le sol de l’atelier remplace le décor orbital."
+    },
+    "25_sound.jpg": {
+      "en": "Inspecting a replacement sound on the workshop timeline.",
+      "fr": "Écoute d’un bruitage de remplacement dans l’atelier."
+    },
+    "26_prologue.jpg": {
+      "en": "A new opening illustration for The Fracture.",
+      "fr": "Nouvelle illustration d’ouverture pour La Fracture."
+    },
+    "27_hangar.jpg": {
+      "en": "Sprocket joins the other pilots in the simulator.",
+      "fr": "Sprocket rejoint les autres pilotes dans le simulateur."
+    },
+    "28_gear.jpg": {
+      "en": "Sprocket gets ready to face Overclock.",
+      "fr": "Sprocket se prépare à affronter Overclock."
+    },
+    "29_robot-duel.jpg": {
+      "en": "Sprocket and Overclock face each other on a customized board.",
+      "fr": "Sprocket et Overclock s’affrontent sur le plateau personnalisé."
+    },
+    "30_robot-counter.jpg": {
+      "en": "Sprocket counters an attack in the customized duel.",
+      "fr": "Sprocket contre une attaque dans le duel personnalisé."
+    }
+  },
+  "theme": {
+    "fond": "#031024",
+    "accent": "#FFCD23",
+    "police": {
+      "famille": "Bangers",
+      "fichier": "Bangers-Regular.woff",
+      "style": "normal"
+    }
+  }
+}

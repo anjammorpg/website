@@ -273,11 +273,15 @@ def captures(jeu: dict, dossier: str) -> list:
             for p in sorted(chemin.iterdir()) if p.suffix.lower() in (".jpg", ".png", ".webp")]
 
 
-def galerie(images: list, titre: str) -> str:
+def galerie(images: list, titre: str, legendes=None, lang="en") -> str:
     if not images:
         return ""
+    def description(src, index):
+        texte = (legendes or {}).get(Path(src).name)
+        return tr(texte, lang) if texte else f"{titre} {index + 1}"
+
     vignettes = "".join(
-        f'<a href="{src}" class="galerie__item" data-galerie="{e(titre)}"><img src="{src}" alt="{e(titre)} {i + 1}" loading="lazy"></a>'
+        f'<a href="{src}" class="galerie__item" data-galerie="{e(titre)}"><img src="{src}" alt="{e(description(src, i))}" loading="lazy"></a>'
         for i, src in enumerate(images))
     return f'<div class="galerie">{vignettes}</div>'
 
@@ -732,7 +736,7 @@ def page_jeu(jeu: dict, lang: str) -> None:
         sections += f"""<section class="section section--serree"><div class="container">
         {titre_section(tr(S['en_bref'], lang))}
         {bref}{renvois_jams(jeu, lang)}
-        {galerie(captures(jeu, 'captures'), jeu['titre'])}
+        {galerie(captures(jeu, 'captures'), jeu['titre'], jeu.get('legendes'), lang)}
       </div></section>"""
 
         # 3. Fabrication
@@ -780,7 +784,7 @@ def page_jeu(jeu: dict, lang: str) -> None:
         {titre_section(tr(S['editeur'], lang))}
         {demo}<ul class="liste-editeur">{puces}</ul>
         <p class="avertissement">{e(tr(S['editeur_windows'], lang))}</p>
-        {galerie(captures(jeu, 'captures_editeur'), jeu['titre'] + ' — ' + tr(S['editeur'], lang))}
+        {galerie(captures(jeu, 'captures_editeur'), jeu['titre'] + ' — ' + tr(S['editeur'], lang), jeu.get('legendes'), lang)}
       </div></section>"""
 
         # 6. Leçons
