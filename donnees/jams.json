@@ -54,12 +54,12 @@
       "total": 46,
       "criteres": [
         {
-          "nom": "AI Direction & Adaptability",
+          "nom": "Overall Enjoyment",
           "score": 4.222,
           "rang": 2
         },
         {
-          "nom": "Overall Enjoyment",
+          "nom": "AI Direction & Adaptability",
           "score": 4.222,
           "rang": 2
         },
@@ -130,13 +130,13 @@
       "total": 162,
       "criteres": [
         {
-          "nom": "Overall Experience",
-          "score": 4,
+          "nom": "Replayability",
+          "score": 4.4,
           "rang": 2
         },
         {
-          "nom": "Replayability",
-          "score": 4.4,
+          "nom": "Overall Experience",
+          "score": 4,
           "rang": 2
         },
         {

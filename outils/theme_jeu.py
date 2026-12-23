@@ -10,7 +10,7 @@ Exemple :
 Ce que le script fait :
     - copie itch/<jeu>/fond.jpg (le fond de la page itch.io), réduit à 1920 px,
       dans assets/images/jeux/<id>/fond.jpg ;
-    - lit la ligne banniere_fine du jeu dans D:/Programmation/Godot/outils/itch/reglages.json
+    - lit la ligne banniere_fine du jeu dans D:/Programmation/Godot/tools/itch/reglages.json
       (couleur de fond, couleur d'accent, police) ;
     - copie la police (allégée aux lettres latines) et sa licence OFL dans assets/fonts/jeux/ ;
     - écrit le champ "theme" du jeu dans donnees/jeux/<id>.json, s'il n'y est pas déjà.
@@ -27,8 +27,8 @@ from PIL import Image
 
 RACINE = Path(__file__).resolve().parent.parent
 GODOT = Path("D:/Programmation/Godot")
-REGLAGES = GODOT / "outils" / "itch" / "reglages.json"
-POLICES = GODOT / "outils" / "itch" / "polices"
+REGLAGES = GODOT / "tools" / "itch" / "reglages.json"
+POLICES = GODOT / "tools" / "itch" / "polices"
 
 # id du site → dossier itch (et clé de reglages.json)
 JEUX = {
