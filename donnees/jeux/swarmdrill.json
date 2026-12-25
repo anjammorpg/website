@@ -266,6 +266,7 @@
     }
   },
   "theme": {
+    "couverture_entiere": true,
     "fond": "#120D0C",
     "accent": "#D9A877",
     "police": {
