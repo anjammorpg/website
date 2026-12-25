@@ -1,0 +1,277 @@
+{
+  "id": "swarmdrill",
+  "statut": "complet",
+  "titre": "Swarmdrill",
+  "nom_projet": "Essaim",
+  "ordre": 16,
+  "genre": {
+    "en": "Incremental horde FPS",
+    "fr": "FPS de hordes incrémental"
+  },
+  "genre_itch": "Shooter",
+  "version": "0.1",
+  "date_sortie": "2026-12-25",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": false,
+  "liens": {
+    "itch": "https://anjao.itch.io/swarmdrill",
+    "bande_annonce": "FadwYoTEaU4"
+  },
+  "itch": {
+    "commandes": [
+      "Keyboard",
+      "Mouse",
+      "Gamepad (any)"
+    ],
+    "duree": "A few minutes",
+    "joueurs": "1",
+    "langues": [
+      "English",
+      "Spanish",
+      "French",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Chinese (Simplified)"
+    ],
+    "tags": [
+      "incremental",
+      "first-person",
+      "wave-survival",
+      "tower-defense",
+      "upgrades",
+      "science-fiction",
+      "aliens",
+      "boss-battle",
+      "singleplayer",
+      "godot"
+    ],
+    "ia_declaree": [
+      "Graphics",
+      "Sounds",
+      "Text & Dialog",
+      "Code"
+    ]
+  },
+  "resume": {
+    "en": "The Trepan is a drill the size of a fortress, digging for the heart of a hive. You’re the soldier hired to keep it in one piece. You also set its throttle: at notch 5, ore comes up four times faster than at notch 1, and more than five times as many creatures come for it.\n\nCreatures drop chitin when they die, and the rest of the swarm eats it. Go out through the gate and vacuum it up before it’s gone. You can’t fire while the vacuum is running.\n\nA drilling lasts about five minutes, and you keep what you earned even if the drill falls. Back at camp, ore pays for turrets and chitin for eight weapons. There are nine sites, each with its own Mother at the bottom.\n\nPlay with keyboard and mouse or a controller. The voices are in English or French, the text in six languages.",
+    "fr": "Le Trépan est une foreuse grande comme une forteresse. Elle creuse vers le cœur d’une ruche, et tu es le soldat engagé pour la garder entière. Tu règles aussi son régime : au cran 5, le minerai monte quatre fois plus vite qu’au cran 1, et plus de cinq fois plus de créatures viennent le chercher.\n\nLes créatures abattues laissent de la chitine, et le reste de l’essaim la mange. Passe la porte et aspire-la avant qu’il n’en reste plus. Tu ne peux pas tirer pendant que l’aspirateur tourne.\n\nUn forage dure environ cinq minutes, et tu gardes tes gains même si la foreuse tombe. Au camp, le minerai paie des tourelles et la chitine huit armes. Il y a neuf sites, chacun avec sa Mère au fond.\n\nSe joue au clavier et à la souris ou à la manette. Les voix sont en français ou en anglais, les textes en six langues."
+  },
+  "fabrication": [
+    {
+      "etape": "idee",
+      "outils": [
+        "Claude Code"
+      ],
+      "texte": {
+        "en": "On 8 November 2026, I wanted a futuristic horde shooter with a base that grows between runs. I added the vacuum, on its own button, and separate resources: ore for the fortress, chitin for the weapons.",
+        "fr": "Le 8 novembre 2026, je voulais un jeu de tir futuriste contre des hordes, avec une base qui grandit entre deux parties. J’ai ajouté l’aspirateur, sur sa propre touche, et des ressources séparées : le minerai pour la forteresse, la chitine pour les armes."
+      }
+    },
+    {
+      "etape": "code",
+      "outils": [
+        "Claude Code",
+        "OpenAI Codex",
+        "Godot 4.7.2"
+      ],
+      "texte": {
+        "en": "The first prototype was all grey, with 2,000 creatures at 60 frames per second on my PC. The camp, the nine sites and their Mothers came the same day. Mina’s contracts, the floor plates and the crew’s radio chatter were added the next day, once I had played for a few hours.",
+        "fr": "Le premier prototype était tout gris, avec 2 000 créatures à 60 images par seconde sur mon PC. Le camp, les neuf sites et leurs Mères sont arrivés le même jour. Les contrats de Mina, les plaques au sol et les commentaires de l’équipage à la radio ont suivi le lendemain, après mes premières heures de jeu."
+      }
+    },
+    {
+      "etape": "assets",
+      "outils": [
+        "OpenAI (Codex)",
+        "ElevenLabs",
+        "Suno"
+      ],
+      "texte": {
+        "en": "The creatures and weapons started out as pixel art. From 23 to 25 December, the whole game was repainted in full resolution: creatures, Mothers, weapons, scenery and camp. Mina, Teodor and Joachim share 185 voice lines, recorded in English and in French. Two of the eleven music tracks were made for the game.",
+        "fr": "Les créatures et les armes étaient d’abord en pixel art. Du 23 au 25 décembre, tout le jeu a été repeint en pleine définition : créatures, Mères, armes, décors et camp. Mina, Teodor et Joachim se partagent 185 répliques, enregistrées en français et en anglais. Deux des onze musiques ont été faites pour le jeu."
+      }
+    },
+    {
+      "etape": "tests",
+      "outils": [
+        "Godot",
+        "Chrome"
+      ],
+      "texte": {
+        "en": "There are 294 automated tests. A robot plays drillings on all nine sites and buys upgrades between runs, which shows how fast the game moves along. The browser version was played from the title screen to the camp, then closed and reopened to check the save.",
+        "fr": "Le jeu a 294 tests automatiques. Un robot joue des forages sur les neuf sites et achète des améliorations entre deux parties, ce qui montre à quelle vitesse on progresse. La version navigateur a été parcourue du titre au camp, puis fermée et rouverte pour vérifier la sauvegarde."
+      }
+    },
+    {
+      "etape": "publication",
+      "outils": [
+        "itch.io"
+      ],
+      "texte": {
+        "en": "Version 0.1 came out on itch.io on 25 December. It was planned for Windows only. For the browser, the unused pixel art was removed and 128 images were compressed, which took the game file from 276 MB to 99 MB.",
+        "fr": "La version 0.1 est sortie sur itch.io le 25 décembre. Elle était prévue pour Windows seulement. Pour le navigateur, les anciennes images en pixel art ont été retirées et 128 images compressées. Le fichier du jeu est passé de 276 à 99 Mo."
+      }
+    }
+  ],
+  "ia": {
+    "code": {
+      "outil": "Claude Code, OpenAI Codex",
+      "part_ia": {
+        "en": "All the code, the test robot and the 294 automated tests. Claude Code built the game. Codex reworked the menus and the look of the drill and turrets in December.",
+        "fr": "Tout le code, le robot d’essai et les 294 tests automatiques. Claude Code a construit le jeu. Codex a repris les menus et l’aspect de la foreuse et des tourelles en décembre."
+      },
+      "mon_role": {
+        "en": "I made the design choices and tried the milestones. My first hours of play gave 25 notes, from a start that was too easy to a shotgun that was too weak. I approved the final balance.",
+        "fr": "J’ai fait les choix de conception et essayé les jalons. Mes premières heures de jeu ont donné 25 remarques, d’un début trop facile à un fusil à pompe trop faible. J’ai validé l’équilibrage final."
+      }
+    },
+    "graphismes": {
+      "outil": "OpenAI (Codex)",
+      "part_ia": {
+        "en": "367 images, first versions included: creatures, Mothers, weapons, scenery, portraits, story scenes and interface.",
+        "fr": "367 images, premières versions comprises : créatures, Mères, armes, décors, portraits, scènes du récit et interface."
+      },
+      "mon_role": {
+        "en": "I asked for a finer look than pixel art that kept the game’s pace, and approved it after playing the whole game.",
+        "fr": "J’ai demandé un rendu plus fin que le pixel art, sans perdre la nervosité du jeu, et je l’ai validé après avoir essayé le jeu entier."
+      }
+    },
+    "sons": {
+      "outil": "ElevenLabs",
+      "part_ia": {
+        "en": "The crew’s 370 recordings and 56 sound effects. Another 38 come from my sound library.",
+        "fr": "Les 370 enregistrements de l’équipage et 56 bruitages. 38 autres viennent de ma banque sonore."
+      },
+      "mon_role": {
+        "en": "I came up with the crew commenting on the drilling and asked for French voices in the French version.",
+        "fr": "J’ai eu l’idée des commentaires de l’équipage pendant le forage et demandé des voix françaises dans la version française."
+      }
+    },
+    "musique": {
+      "outil": "Suno",
+      "part_ia": {
+        "en": "Two new tracks, for the title screen and the first three sites. The other nine come from Redan, Daedalus and Scrapjackers.",
+        "fr": "Deux nouveaux morceaux, pour l’écran titre et les trois premiers sites. Les neuf autres viennent de Redan, Daedalus et Scrapjackers."
+      },
+      "mon_role": {
+        "en": "I chose the two new tracks.",
+        "fr": "J’ai choisi les deux nouveaux morceaux."
+      }
+    },
+    "textes": {
+      "outil": "Claude Code, OpenAI API",
+      "part_ia": {
+        "en": "The story and the crew’s lines in French and English, then the translation into four more languages.",
+        "fr": "Le récit et les répliques de l’équipage en français et en anglais, puis la traduction en quatre autres langues."
+      },
+      "mon_role": {
+        "en": "I asked for Mina’s and Joachim’s lines to be rewritten when their catchphrases didn’t work.",
+        "fr": "J’ai fait réécrire les répliques de Mina et de Joachim quand leurs expressions favorites ne fonctionnaient pas."
+      }
+    }
+  },
+  "lecons": [
+    {
+      "probleme": {
+        "en": "In my first hours of play, the throttle stayed at notch 1. Nothing on screen said how to change it.",
+        "fr": "Pendant mes premières heures de jeu, le régime restait au cran 1. Rien à l’écran ne disait comment le changer."
+      },
+      "solution": {
+        "en": "The control is now shown under the gauge. In the first five drillings, Mina explains it if you haven’t touched the throttle after 20 seconds.",
+        "fr": "La commande est maintenant affichée sous la jauge. Pendant les cinq premiers forages, Mina l’explique si tu n’as pas touché au régime au bout de 20 secondes."
+      }
+    },
+    {
+      "probleme": {
+        "en": "The start was too easy. The first two Mothers fell on the first try.",
+        "fr": "Le début était trop facile. Les deux premières Mères tombaient au premier essai."
+      },
+      "essai": {
+        "en": "A bigger swarm, tougher Mothers and more expensive upgrades. Old Rusty still nearly died on the first drilling.",
+        "fr": "Un essaim plus nombreux, des Mères plus résistantes et des améliorations plus chères. La Rouillarde a encore failli tomber dès le premier forage."
+      },
+      "solution": {
+        "en": "The difficulty went up another step, checked with the robot. It lost its first drilling after two and a half minutes and beat Old Rusty on the fourth.",
+        "fr": "La difficulté a encore monté d’un cran, avec le robot pour vérifier. Il a perdu son premier forage au bout de deux minutes et demie et battu la Rouillarde au quatrième."
+      }
+    },
+    {
+      "probleme": {
+        "en": "Turrets and dying creatures drowned out everything else. A death 40 metres away was as loud as one at your feet, up to 25 times a second.",
+        "fr": "Les tourelles et les morts de créatures couvraient tout le reste. Une mort à 40 mètres s’entendait autant qu’une mort à tes pieds, jusqu’à 25 fois par seconde."
+      },
+      "solution": {
+        "en": "Combat sounds now come from where they happen and fade with distance. Deaths are grouped together, and combat has its own volume slider.",
+        "fr": "Les sons du combat viennent maintenant de l’endroit où ils se produisent et baissent avec la distance. Les morts sont regroupées, et le combat a son propre curseur de volume."
+      }
+    },
+    {
+      "probleme": {
+        "en": "In the browser, fights on Hive Flesh ran at 46 to 59 frames per second with a fully built base.",
+        "fr": "Dans le navigateur, les combats de la Chair de la ruche tournaient entre 46 et 59 images par seconde avec une base complète."
+      },
+      "essai": {
+        "en": "Lighter images. The download shrank, but the frame rate stayed the same.",
+        "fr": "Des images plus légères. Le téléchargement a diminué, mais pas le nombre d’images par seconde."
+      },
+      "solution": {
+        "en": "Idle turrets were searching the whole map for a target, square by square. With a faster search and fewer repeated sounds, the same fights run at 73 to 93.",
+        "fr": "Les tourelles sans cible fouillaient la carte case par case. Avec une recherche plus rapide et moins de sons répétés, les mêmes combats tournent entre 73 et 93."
+      }
+    }
+  ],
+  "legendes": {
+    "06_into_the_swarm.jpg": {
+      "en": "Outside the walls on Geyser Flats, facing a pack of armoured creatures.",
+      "fr": "Hors des murs, dans la Plaine des geysers, face à une meute de créatures cuirassées."
+    },
+    "07_vacuuming_chitin.jpg": {
+      "en": "Vacuuming up chitin in the Crystal Fields.",
+      "fr": "La chitine aspirée dans les Champs de cristal."
+    },
+    "08_mina_at_the_controls.jpg": {
+      "en": "Mina at the controls of the Trepan, with Joachim behind her.",
+      "fr": "Mina aux commandes du Trépan, avec Joachim derrière elle."
+    },
+    "09_echo_canyon_deployment.jpg": {
+      "en": "Placing turrets, traps and plates before drilling in Echo Canyon.",
+      "fr": "Placement des tourelles, des pièges et des plaques avant le forage du Canyon des échos."
+    },
+    "10_mina_upgrade_tree.jpg": {
+      "en": "Mina’s upgrades for the fortress, paid for in ore.",
+      "fr": "Les améliorations de la forteresse chez Mina, payées en minerai."
+    },
+    "11_the_site_map.jpg": {
+      "en": "The nine sites, from the Rust Plateau to the Hive Heart.",
+      "fr": "Les neuf sites, du Plateau de rouille au Cœur de la ruche."
+    },
+    "12_flamethrower_crystal_fields.jpg": {
+      "en": "The flamethrower against a pack in the Crystal Fields.",
+      "fr": "Le lance-flammes contre une meute dans les Champs de cristal."
+    },
+    "13_the_bilebag.jpg": {
+      "en": "The Bilebag and her flyers reach the ramparts in the Acid Marsh.",
+      "fr": "La Fielleuse et ses volants atteignent les remparts du Marais acide."
+    },
+    "14_teodor_workshop.jpg": {
+      "en": "Teodor’s workshop, where chitin buys weapons and vacuum upgrades.",
+      "fr": "L’atelier de Teodor, où la chitine paie les armes et l’aspirateur."
+    },
+    "15_the_heart.jpg": {
+      "en": "The Heart, the last of the nine Mothers, above the wall.",
+      "fr": "Le Cœur, dernière des neuf Mères, au-dessus du rempart."
+    }
+  },
+  "theme": {
+    "fond": "#120D0C",
+    "accent": "#D9A877",
+    "police": {
+      "famille": "Rajdhani",
+      "fichier": "Rajdhani-Bold.woff",
+      "style": "normal"
+    }
+  }
+}

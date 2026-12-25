@@ -160,6 +160,34 @@
       "Tiny Worlds"
     ],
     "fin_votes": "2026-12-24",
-    "soumission": "https://itch.io/jam/jamference-ai-game-jam-hack-6/rate/5642479"
+    "soumission": "https://itch.io/jam/jamference-ai-game-jam-hack-6/rate/5642479",
+    "resultat": {
+      "notes": 5,
+      "score": 3.469,
+      "rang": 14,
+      "total": 42,
+      "criteres": [
+        {
+          "nom": "Polish",
+          "score": 4.382,
+          "rang": 1
+        },
+        {
+          "nom": "Use of AI",
+          "score": 3.834,
+          "rang": 7
+        },
+        {
+          "nom": "Theme",
+          "score": 3.651,
+          "rang": 18
+        },
+        {
+          "nom": "Fun",
+          "score": 2.008,
+          "rang": 32
+        }
+      ]
+    }
   }
 ]

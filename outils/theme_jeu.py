@@ -46,6 +46,7 @@ JEUX = {
     "corayne-act-1": "corayne-act1",
     "last-crest-of-mu": "last-crest-of-mu",
     "late-arrivals": "late-arrivals",
+    "swarmdrill": "swarmdrill",
 }
 
 # fichier de police → (nom de famille CSS, licence, style)
