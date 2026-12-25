@@ -1,0 +1,267 @@
+{
+  "id": "penumbra",
+  "statut": "complet",
+  "titre": "Penumbra",
+  "nom_projet": "Pénombre",
+  "ordre": 17,
+  "genre": {
+    "en": "Turn-based dungeon RPG",
+    "fr": "Jeu de rôle au tour par tour"
+  },
+  "genre_itch": "Role Playing",
+  "version": "R17.3",
+  "date_sortie": "2026-12-25",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/penumbra",
+    "bande_annonce": "2S1BttcNu6o",
+    "video_customisation": "K_gskt_gqxE",
+    "libelle_customisation": {
+      "en": "The Bell Below · From a dungeon to a flooded hold",
+      "fr": "La cloche engloutie · Du donjon à la cale inondée"
+    }
+  },
+  "itch": {
+    "commandes": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "duree": "About a half-hour",
+    "joueurs": "1",
+    "langues": [
+      "English",
+      "Spanish",
+      "French",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Chinese (Simplified)"
+    ],
+    "tags": [
+      "dungeon-crawler",
+      "turn-based",
+      "dark-fantasy",
+      "dice",
+      "tactical",
+      "exploration",
+      "procedural",
+      "singleplayer",
+      "level-editor",
+      "moddable"
+    ],
+    "ia_declaree": [
+      "Graphics",
+      "Sounds",
+      "Text & Dialog",
+      "Code"
+    ]
+  },
+  "resume": {
+    "en": "**The monks have fled Valombre Abbey. Who’s still chanting in the crypt?**\n\nAldwen used to guard the abbey. Now you take her down through four floors, one tile at a time. Turn up the lantern to see across the bridge, or save your oil and listen for footsteps.\n\nA skeleton blocks the way. You need 40 or more to hit. The bone-coloured die shows **8**, the red one **1**. That’s **81**. You hit. Now the skeleton rolls its two black dice.\n\nPlay solo in a desktop browser or on Windows. The title screen reads **Pénombre**. Choose **Play campaign** to follow Aldwen.",
+    "fr": "**Les moines ont fui l’abbaye de Valombre. Qui chante encore dans la crypte ?**\n\nAldwen montait la garde à l’abbaye. Avec elle, tu descends quatre étages, case par case. Au bord du pont, tu peux monter la mèche pour voir l’autre rive ou économiser ton huile et tendre l’oreille.\n\nUn squelette te barre le passage. Il te faut 40 ou plus pour le toucher. Le dé couleur d’os montre un **8**, le rouge un **1**. **81**, c’est touché ! Au squelette de lancer ses deux dés noirs.\n\nJoue en solo dans le navigateur de ton ordinateur ou sous Windows. Dans le menu **Pénombre**, choisis **Jouer la campagne** pour suivre Aldwen."
+  },
+  "fabrication": [
+    {
+      "etape": "idee",
+      "outils": [
+        "Claude Code",
+        "OpenAI Codex"
+      ],
+      "texte": {
+        "en": "The first version took you off the map for each duel. On 21 December I decided to keep the fight on the board. A bridge you just crossed can become the only way out.",
+        "fr": "Dans la première version, chaque duel se jouait sur un écran à part. Le 21 décembre, j’ai choisi de garder le combat sur le plateau. Le pont que tu viens de traverser peut devenir ta seule issue."
+      }
+    },
+    {
+      "etape": "code",
+      "outils": [
+        "Godot 4.7.2",
+        "OpenAI Codex"
+      ],
+      "texte": {
+        "en": "The redesign took 17 playable stages. The game now records the numbers behind each roll as it happens. You can put on a suit of armour, open your field notes and still see exactly how a blow landed before you put it on.",
+        "fr": "La refonte s’est faite en 17 étapes jouables. Le jeu garde les valeurs au moment du lancer. Même si tu enfiles une cotte de mailles ensuite, le carnet te montre le coup reçu avec la protection que tu portais à cet instant."
+      }
+    },
+    {
+      "etape": "assets",
+      "outils": [
+        "Midjourney",
+        "OpenAI Images",
+        "ElevenLabs",
+        "Suno"
+      ],
+      "texte": {
+        "en": "Aldwen’s portrait, her figure on the board and the cover all come from the same drawing. The choir carries on as you open the campaign book and fades under the English narrator’s voice.",
+        "fr": "Le portrait d’Aldwen, son pion et la couverture viennent du même dessin. Le chœur continue quand tu ouvres le livre de campagne et baisse dès que le conteur anglais prend la parole."
+      }
+    },
+    {
+      "etape": "tests",
+      "outils": [
+        "Godot",
+        "GUT"
+      ],
+      "texte": {
+        "en": "The dice tests cover all 100 combinations. Replaying a roll must leave both the clock and the next roll untouched. Version R17.3 passed 476 automated tests and 240 runs through the dungeon.",
+        "fr": "Les essais des dés couvrent les 100 combinaisons. Revoir un jet doit laisser l’horloge et le prochain tirage intacts. La R17.3 a passé 476 tests automatiques et 240 parcours dans le donjon."
+      }
+    },
+    {
+      "etape": "publication",
+      "outils": [
+        "itch.io"
+      ],
+      "texte": {
+        "en": "Penumbra launched on itch.io on 25 December 2026 and is still in development. Both editions have English narration and text in six languages. The campaign saves as you enter each floor. In the browser, return on the same device with site storage enabled.",
+        "fr": "Penumbra est sorti sur itch.io le 25 décembre 2026 et reste en développement. Les deux éditions proposent une narration anglaise et des textes en six langues. La campagne se sauvegarde à l’entrée de chaque étage. Pour la reprendre sur le Web, garde le même navigateur et le même appareil et autorise le stockage des données du site."
+      }
+    }
+  ],
+  "ia": {
+    "code": {
+      "outil": "Claude Code, OpenAI Codex",
+      "part_ia": {
+        "en": "The original dungeon generator and workshop, then the turn-based fights on the map, the roll history and the tests.",
+        "fr": "Le générateur de donjons et l’atelier d’origine, puis les combats sur la grille, l’historique des jets et les tests."
+      },
+      "mon_role": {
+        "en": "I asked to see how each roll was resolved, just as I would at a tabletop RPG session.",
+        "fr": "J’ai demandé à pouvoir suivre chaque jet comme autour d’une table de jeu de rôle."
+      }
+    },
+    "graphismes": {
+      "outil": "Midjourney, OpenAI Images",
+      "part_ia": {
+        "en": "Character artwork, engraved playing pieces, illustrations for the grimoire and the campaign book.",
+        "fr": "Les personnages, les pions gravés et les illustrations du grimoire et du livre de campagne."
+      },
+      "mon_role": {
+        "en": "I chose the ink engraving style and supplied the Midjourney drawings of Aldwen, Corvin and Brindille.",
+        "fr": "J’ai choisi le style des gravures à l’encre et fourni les dessins Midjourney d’Aldwen, de Corvin et de Brindille."
+      }
+    },
+    "sons": {
+      "outil": "ElevenLabs, Kenney (CC0)",
+      "part_ia": {
+        "en": "ElevenLabs supplied the English narration and whispers. The dice mix footsteps on stone with short impacts. Kenney’s CC0 gong is part of the sound that opens a fight.",
+        "fr": "ElevenLabs a fourni la narration anglaise et les murmures. Le bruit des dés mêle des pas sur la pierre et des chocs brefs. Le signal de début de combat reprend un gong de Kenney sous licence CC0."
+      },
+      "mon_role": {
+        "en": "I asked for distinct sounds at the start and end of a fight.",
+        "fr": "J’ai demandé deux signaux sonores pour reconnaître le début et la fin d’un combat."
+      }
+    },
+    "musique": {
+      "outil": "Suno",
+      "part_ia": {
+        "en": "Music for exploration and combat, including pieces from The Depths.",
+        "fr": "Les musiques d’exploration et de combat, dont des morceaux de Tréfonds."
+      },
+      "mon_role": {
+        "en": "I chose the choir from The Depths for the menu and the campaign book.",
+        "fr": "J’ai choisi le chœur de Tréfonds pour le menu et le livre de campagne."
+      }
+    },
+    "textes": {
+      "outil": "OpenAI Codex, OpenAI API",
+      "part_ia": {
+        "en": "French story revisions, the explanations in the field notes and translations into five languages.",
+        "fr": "La révision du récit français, les explications du carnet et les traductions en cinq langues."
+      },
+      "mon_role": {
+        "en": "I approved the French text first, then the English, Simplified Chinese, Russian, Spanish and Brazilian Portuguese versions.",
+        "fr": "J’ai validé le français, puis les versions en anglais, chinois simplifié, russe, espagnol et portugais du Brésil."
+      }
+    }
+  },
+  "editeur_details": {
+    "en": [
+      "Build a floor, set a patrol and try to slip past it.",
+      "Change a weapon’s reach and play the fight again on the same map.",
+      "Bring in your own portraits, sounds and music. The film shows how the workshop turned a dungeon into a flooded hold. The download doesn’t include this sample adventure.",
+      "Send your adventure to a friend with the same Windows edition."
+    ],
+    "fr": [
+      "Crée un étage, place une patrouille et essaie de passer sans te faire repérer.",
+      "Modifie la portée d’une arme et rejoue le combat sur le même plan.",
+      "Importe tes portraits, tes sons et tes musiques. Le film montre comment le donjon est devenu une cale inondée. Le téléchargement ne contient pas cette aventure de démonstration.",
+      "Envoie ton aventure à un ami qui possède la même édition Windows."
+    ]
+  },
+  "lecons": [
+    {
+      "probleme": {
+        "en": "Aldwen hits for 10. The skeleton loses 7 HP. Where did the other three points go? At the table you could ask the person running the game.",
+        "fr": "Aldwen inflige 10 points de dégâts. Le squelette perd 7 PV. Où sont passés les trois autres points ? Autour de la table, on poserait la question au meneur de jeu."
+      },
+      "essai": {
+        "en": "I asked for a single digit on the tens die and darker side faces. That made the 81 easy to read. It still left the damage to explain.",
+        "fr": "J’ai demandé un seul chiffre sur le dé des dizaines et des faces latérales plus sombres. On lit bien le 81. Il restait à expliquer les dégâts."
+      },
+      "solution": {
+        "en": "Press **F1** to open the Valombre field notes. Use the arrow keys to find Aldwen’s roll. She rolled 8 for damage and added 2. Armour stopped 2 points and resistance took care of 1 more. The skeleton went from 14 HP to 7. Press **Enter** to watch the roll again.",
+        "fr": "Ouvre le Carnet de Valombre avec **F1**. Retrouve le jet d’Aldwen avec les flèches. Le dé de dégâts a donné 8 et son bonus vaut 2. L’armure du squelette absorbe 2 points, sa résistance en annule encore 1. Il passe de 14 à 7 PV. Appuie sur **Entrée** pour revoir le même jet."
+      }
+    }
+  ],
+  "collaborateurs": {
+    "en": "Try your work in a playable encounter.\n- Draw a hero and see how the portrait reads beside the board.\n- Give a monster a new face and a sound of its own.\n- Score a floor and listen as you explore it.",
+    "fr": "Tu peux essayer tes créations au fil d’une rencontre.\n- Dessine un héros et regarde ce que donne son portrait à côté du plateau.\n- Donne à un monstre un nouveau visage et un cri bien à lui.\n- Compose la musique d’un étage et écoute-la en l’explorant."
+  },
+  "legendes": {
+    "06_the_vaults_of_valombre.jpg": {
+      "en": "Torch in hand, Aldwen descends a spiral staircase into the abbey crypt as the campaign begins.",
+      "fr": "Torche en main, Aldwen descend l’escalier en colimaçon qui mène à la crypte de l’abbaye."
+    },
+    "07_across_the_bridge.jpg": {
+      "en": "Aldwen listens at the end of a wooden bridge. A skeleton stands by a brazier across the water.",
+      "fr": "Au bout du pont de bois, Aldwen tend l’oreille. Sur l’autre rive, un squelette se tient près d’un brasero."
+    },
+    "08_brindille.jpg": {
+      "en": "Brindille offers a lockpick, a healing potion, Greek fire and an antidote by lantern light.",
+      "fr": "À la lueur de la lanterne, Brindille propose un crochet, une potion de soin, du feu grégeois et un antidote."
+    },
+    "09_a_point_of_fate.jpg": {
+      "en": "Aldwen misses with a roll of 01. She can spend a fate point, sacrifice two hit points or accept the miss.",
+      "fr": "Aldwen a obtenu 01. Elle peut dépenser un point de destin, sacrifier deux points de vie ou accepter l’échec."
+    },
+    "10_the_dice_explained.jpg": {
+      "en": "The Valombre field notes break down Aldwen’s roll of 81 against a target of 40. The skeleton drops from 14 HP to 7.",
+      "fr": "Le Carnet de Valombre détaille le 81 d’Aldwen pour un seuil de 40. Le squelette passe de 14 à 7 PV."
+    },
+    "11_corvins_gear.jpg": {
+      "en": "Corvin’s equipment screen on dark paper shows his hooded figure, dagger and the weight he carries.",
+      "fr": "Sur le papier sombre de sa fiche d’équipement, Corvin apparaît encapuchonné, à côté de sa dague et du poids de son paquetage."
+    },
+    "12_the_ossuary.jpg": {
+      "en": "The Warden is about to strike. Red crosses mark the threatened tiles. The countdown gives Aldwen four ticks to move.",
+      "fr": "Dans l’Ossuaire, les croix rouges annoncent le coup du Gardien. Il reste quatre unités de temps à Aldwen pour se déplacer."
+    },
+    "13_aldwens_wounds.jpg": {
+      "en": "Aldwen’s character sheet shows her portrait, attributes and a drawing that marks a stabilised wound in her side.",
+      "fr": "La fiche d’Aldwen montre son portrait, ses caractéristiques et l’emplacement d’une blessure stabilisée au flanc."
+    },
+    "14_lantern_oil.jpg": {
+      "en": "An open spread compares how far each flame reaches and how long the remaining oil will last.",
+      "fr": "Le grimoire compare la portée de chaque flamme et la durée de la réserve d’huile."
+    },
+    "15_a_warning_in_the_dark.jpg": {
+      "en": "Aldwen prepares to guard as a necromancer threatens four tiles around her and a corpse begins to stir.",
+      "fr": "Aldwen s’apprête à monter la garde. Un nécromancien menace quatre cases et un cadavre commence à remuer."
+    }
+  },
+  "theme": {
+    "couverture_entiere": true,
+    "fond": "#0D0A09",
+    "accent": "#DDC5A3",
+    "police": {
+      "famille": "EB Garamond",
+      "fichier": "EBGaramond-Regular.woff",
+      "style": "normal"
+    }
+  }
+}

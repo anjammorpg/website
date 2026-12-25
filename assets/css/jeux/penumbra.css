@@ -1,0 +1,47 @@
+/* Garder la bande-annonce sous le menu fixe et les dix vues sur deux rangées. */
+#bande-annonce { scroll-margin-top: 5.5rem; }
+.galerie { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.etape__titre a { color: #774321; }
+.etape__titre a:is(:hover, :focus-visible) { text-decoration: underline; }
+
+@media (min-width: 769px) {
+  .page-jeu .tete-jeu::before {
+    background: linear-gradient(to top, var(--jeu-sombre), transparent 49%);
+  }
+}
+
+@media (max-width: 768px) {
+  #bande-annonce { scroll-margin-top: 4.5rem; }
+  .galerie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  /* Afficher chaque domaine avec ses trois rubriques, sans défilement latéral. */
+  .tableau-ia--jeu, .tableau-ia--jeu :is(tbody, tr, th, td) {
+    display: block;
+    min-width: 0;
+  }
+  .tableau-ia--jeu thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .tableau-ia--jeu tbody th {
+    background: var(--jeu-sombre);
+    color: var(--jeu-accent);
+    font-size: var(--font-size-lg);
+  }
+  .tableau-ia--jeu td { border: 0; }
+  .tableau-ia--jeu td:last-child { padding-bottom: var(--spacing-lg); }
+  .tableau-ia--jeu td::before {
+    display: block;
+    font-weight: bold;
+    color: #774321;
+  }
+  .tableau-ia--jeu td:nth-child(2)::before { content: "Tool"; }
+  .tableau-ia--jeu td:nth-child(3)::before { content: "AI’s part"; }
+  .tableau-ia--jeu td:nth-child(4)::before { content: "My role"; }
+  :lang(fr) .tableau-ia--jeu td:nth-child(2)::before { content: "Outil"; }
+  :lang(fr) .tableau-ia--jeu td:nth-child(3)::before { content: "Part de l’IA"; }
+  :lang(fr) .tableau-ia--jeu td:nth-child(4)::before { content: "Mon rôle"; }
+}

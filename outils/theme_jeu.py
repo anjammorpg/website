@@ -47,12 +47,14 @@ JEUX = {
     "last-crest-of-mu": "last-crest-of-mu",
     "late-arrivals": "late-arrivals",
     "swarmdrill": "swarmdrill",
+    "penumbra": "penumbra",
 }
 
 # fichier de police → (nom de famille CSS, licence, style)
 FAMILLES = {
     "Cinzel-Variable.ttf": ("Cinzel", "OFL-Cinzel.txt", "normal"),
     "EBGaramond-Italic.ttf": ("EB Garamond", "OFL-EBGaramond.txt", "italic"),
+    "EBGaramond-Regular.ttf": ("EB Garamond", "OFL-EBGaramond.txt", "normal"),
     "Fredoka.ttf": ("Fredoka", "Fredoka-OFL.txt", "normal"),
     "Marcellus-Regular.ttf": ("Marcellus", "Marcellus-OFL.txt", "normal"),
     "VT323-Regular.ttf": ("VT323", "VT323-OFL.txt", "normal"),
