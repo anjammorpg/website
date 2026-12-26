@@ -3,6 +3,20 @@
   "devlogs": [
     {
       "titre": {
+        "en": "Blacktop 0.5 — Mind the gap",
+        "fr": "Blacktop 0.5 — Attention à la marche"
+      },
+      "resume": {
+        "en": "A train stops at Line 9 and the Express steps off with two friends. The gang now comes out of garages and warehouses too, and some of them bring an iron bar. Knock them down and it’s yours.",
+        "fr": "Une rame s’arrête Ligne 9 et l’Express en descend avec deux amis. La bande sort aussi des garages et des entrepôts, parfois avec une barre de fer. Faites-la tomber et elle est à vous."
+      },
+      "image": "/assets/images/journal/blacktop-1917210.jpg",
+      "lien": "https://anjao.itch.io/blacktop/devlog/1917210/blacktop-05-mind-the-gap",
+      "date": "2026-12-26",
+      "jeu": "blacktop"
+    },
+    {
+      "titre": {
         "en": "Guildhall 0.2 is out! Where’s my bell?",
         "fr": "Guildhall 0.2 est disponible ! Où est ma cloche ?"
       },
