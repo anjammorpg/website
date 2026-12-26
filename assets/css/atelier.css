@@ -349,6 +349,7 @@ p + p { margin-top: var(--spacing-md); }
 .cellule__ligne { display: block; color: var(--color-text-secondary); margin-top: 2px; }
 .tableau-ia .todo { margin: 0; padding: var(--spacing-sm); }
 .tableau-ia--jeu { min-width: 680px; }
+.tableau-ia--attente { min-width: 0; background: #fff; }
 
 /* ---------- Page d'un jeu ---------- */
 .tete-jeu {

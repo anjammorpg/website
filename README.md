@@ -9,6 +9,7 @@ Site statique bilingue (EN / FR). Les pages sont **fabriquées sur le PC** par `
 | `donnees/jams.json` | Participations et résultats publics, extraits des classements mensuels |
 | `donnees/videos.json` | Dernières vidéos de la chaîne (mis à jour à chaque construction) |
 | `donnees/journal.json` | Devlogs du Journal |
+| `donnees/suggestions.json` | Liste d'attente de la page *Proposer un jeu* : type de jeu et état, sans rien sur les demandeurs |
 | `assets/` | Styles, scripts, images (`images/site/` : bandeau du haut, avatar) |
 | `pages_fixes/` | Pages écrites à la main (Corayne) : recopiées telles quelles, seuls le menu et le pied de page sont remplacés |
 | `public/` | **Le site fabriqué.** Ne pas le modifier à la main : il est effacé à chaque construction |

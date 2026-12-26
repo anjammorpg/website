@@ -11,6 +11,7 @@ Sources :
     donnees/journal.json     devlogs
     donnees/jams.json        participations et résultats publics des jams
     donnees/agenda.json      inscriptions sans jeu publié
+    donnees/suggestions.json liste d'attente des jeux proposés (sans rien sur les demandeurs)
     assets/                  styles, scripts, images
     pages_fixes/             pages écrites à la main (Corayne), recopiées telles quelles ;
                              seuls leur menu et leur pied de page sont remplacés
@@ -845,6 +846,26 @@ def theme_jeu(jeu: dict) -> tuple:
     return f' class="page-jeu" style="{e("; ".join(variables))}"', style
 
 
+def liste_attente(lang: str) -> str:
+    """Tableau des jeux proposés : type de jeu et état du projet. Rien sur les demandeurs."""
+    L = lire_json(DONNEES / "suggestions.json")
+    if not L["demandes"]:
+        return ""
+    lignes = "".join(
+        f'<tr><td>{e(tr(d["type"], lang))}</td><td>{e(tr(L["etats"][d["etat"]], lang))}</td></tr>'
+        for d in L["demandes"])
+    return f"""
+    <section class="section section--gray section--serree">
+      <div class="container container--narrow">
+        {titre_section(tr(L['titre'], lang))}
+        <table class="tableau-ia tableau-ia--attente">
+          <thead><tr><th scope="col">{e(tr(L['colonne_type'], lang))}</th><th scope="col">{e(tr(L['colonne_etat'], lang))}</th></tr></thead>
+          <tbody>{lignes}</tbody>
+        </table>
+      </div>
+    </section>"""
+
+
 def page_proposer(lang: str) -> None:
     """Formulaire où les visiteurs proposent un type de jeu (Netlify Forms, formulaire « proposition »)."""
     PAGE_COURANTE[0] = "Suggest"
@@ -869,7 +890,7 @@ def page_proposer(lang: str) -> None:
         </form>
       </div>
     </section>"""
-    page(lang, "suggest/", tr(P["titre"], lang), tr(P["intro"], lang), contenu)
+    page(lang, "suggest/", tr(P["titre"], lang), tr(P["intro"], lang), contenu + liste_attente(lang))
 
     merci = f"""    <section class="page-titre"><div class="container"><h1>{e(tr(P['merci_titre'], lang))}</h1>
       <p>{e(tr(P['merci_texte'], lang))}</p>

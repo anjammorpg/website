@@ -1,0 +1,22 @@
+{
+  "_lisezmoi": "Liste d'attente de la page « Proposer un jeu ». Une entrée par demande : le type de jeu en deux langues et une clé d'état ci-dessous. Fichier public : ni pseudo, ni e-mail, ni message d'origine. Le suivi privé est dans Godot/suggest/.",
+  "titre": { "en": "Waiting list", "fr": "Liste d'attente" },
+  "colonne_type": { "en": "Type of game", "fr": "Type de jeu" },
+  "colonne_etat": { "en": "Status", "fr": "État du projet" },
+  "etats": {
+    "precisions": { "en": "Waiting for details from the requester", "fr": "En attente de précisions du demandeur" },
+    "etude": { "en": "Under review", "fr": "À l'étude" },
+    "prototype": { "en": "Prototype in progress", "fr": "Prototype en cours" },
+    "jouable": { "en": "Playable", "fr": "Jouable" },
+    "non_retenu": { "en": "Not selected", "fr": "Non retenu" }
+  },
+  "demandes": [
+    {
+      "type": {
+        "en": "Turn-based tactics and base management, medieval fantasy",
+        "fr": "Tactique au tour par tour et gestion de base, médiéval-fantastique"
+      },
+      "etat": "precisions"
+    }
+  ]
+}
