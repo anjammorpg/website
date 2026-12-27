@@ -32,6 +32,7 @@ POLICES = GODOT / "tools" / "itch" / "polices"
 
 # id du site → dossier itch (et clé de reglages.json)
 JEUX = {
+    "belfry": "belfry",
     "gatefall": "gatefall",
     "surge": "deferlante",
     "phalanx": "phalange",

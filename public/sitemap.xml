@@ -221,6 +221,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/penumbra/"/>
   </url>
   <url>
+    <loc>https://anjao.netlify.app/en/games/belfry/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/belfry/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/belfry/"/>
+  </url>
+  <url>
+    <loc>https://anjao.netlify.app/fr/games/belfry/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/games/belfry/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/games/belfry/"/>
+  </url>
+  <url>
     <loc>https://anjao.netlify.app/en/suggest/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://anjao.netlify.app/en/suggest/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://anjao.netlify.app/fr/suggest/"/>

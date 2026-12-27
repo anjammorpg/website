@@ -1,0 +1,271 @@
+{
+  "id": "belfry",
+  "statut": "complet",
+  "titre": "Belfry",
+  "nom_projet": "Beffroi",
+  "ordre": 18,
+  "genre": {
+    "en": "Village management & romance",
+    "fr": "Gestion de village et romance"
+  },
+  "genre_itch": "Simulation",
+  "version": "0.1",
+  "date_sortie": "2026-12-27",
+  "plateformes": [
+    "navigateur",
+    "windows"
+  ],
+  "editeur": true,
+  "liens": {
+    "itch": "https://anjao.itch.io/belfry",
+    "video_presentation": "MISWp__Wlxk",
+    "libelle_video": {
+      "en": "Watch the introduction",
+      "fr": "Voir la présentation"
+    },
+    "video_customisation": "rVGgFmkbzNM",
+    "libelle_customisation": {
+      "en": "Daybreak · Turn Clairsonne into a space station",
+      "fr": "Daybreak · Transformer Clairsonne en station spatiale"
+    }
+  },
+  "itch": {
+    "commandes": [
+      "Keyboard",
+      "Mouse"
+    ],
+    "duree": "About a half-hour",
+    "joueurs": "1",
+    "langues": [
+      "English",
+      "Spanish",
+      "French",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Chinese (Simplified)"
+    ],
+    "tags": [
+      "management",
+      "medieval",
+      "fantasy",
+      "romance",
+      "choices-matter",
+      "singleplayer",
+      "moddable",
+      "level-editor",
+      "resource-management",
+      "city-builder"
+    ],
+    "ia_declaree": [
+      "Graphics",
+      "Sounds",
+      "Text & Dialog",
+      "Code"
+    ]
+  },
+  "resume": {
+    "en": "Clairsonne’s last mayor fled with the village treasury. You have seven days to win five of the eight villagers’ votes and keep the job.\n\nMaëlle makes the best steel in town. She’d rather work in the library. Can you spare her from the forge? The promises you keep can lead to friendship or romance.\n\nWin your first election to open the Adventurers’ Guild. Send a party into the woods to find out why the briars are spreading.",
+    "fr": "Le dernier bourgmestre de Clairsonne a filé avec la caisse. Tu as sept jours pour convaincre cinq des huit habitants de te garder à la tête du village.\n\nMaëlle forge le meilleur acier du coin. Elle rêve de travailler à la bibliothèque. Peux-tu te passer d’elle à la forge ? Au fil des promesses tenues, une amitié peut naître, parfois une histoire d’amour.\n\nGagne ta première élection pour ouvrir la guilde des aventuriers. Envoie une troupe dans les bois découvrir pourquoi les ronces gagnent du terrain."
+  },
+  "fabrication": [
+    {
+      "etape": "idee",
+      "outils": [
+        "Claude Code"
+      ],
+      "texte": {
+        "en": "The idea was to give every villager a say in who runs the village. Your best worker might be the first to vote you out.",
+        "fr": "Chaque habitant a son mot à dire sur la gestion du village. Ta meilleure forgeronne pourrait bien voter contre toi."
+      }
+    },
+    {
+      "etape": "code",
+      "outils": [
+        "Godot 4.7.2",
+        "Claude Code",
+        "OpenAI Codex"
+      ],
+      "texte": {
+        "en": "The Workshop grew alongside the village simulation. The same tools that set the farm’s daily output let you build a greenhouse on a space station.",
+        "fr": "L’atelier a grandi avec la simulation du village. Les outils qui règlent la production de la ferme permettent aussi de créer une serre dans une station spatiale."
+      }
+    },
+    {
+      "etape": "assets",
+      "outils": [
+        "OpenAI Images",
+        "ElevenLabs",
+        "Suno"
+      ],
+      "texte": {
+        "en": "For the ten new illustrated scenes, I reviewed the French dialogue in the game. That gave me a chance to catch repetitive lines before translating them into five other languages.",
+        "fr": "Pour les dix nouvelles scènes illustrées, j’ai relu les dialogues en jeu. J’ai ainsi pu repérer les tics de langage avant la traduction dans les cinq autres langues."
+      }
+    },
+    {
+      "etape": "tests",
+      "outils": [
+        "Godot",
+        "GUT"
+      ],
+      "texte": {
+        "en": "The game passed 302 automated tests. Two bots played the campaign, one listening to the villagers and the other ignoring them. I also tried the web version on a private itch.io page.",
+        "fr": "Le jeu a passé 302 tests automatisés. Deux robots ont joué la campagne, l’un attentif aux habitants, l’autre négligent. J’ai aussi essayé la version Web sur une page privée itch.io."
+      }
+    },
+    {
+      "etape": "publication",
+      "outils": [
+        "itch.io",
+        "YouTube"
+      ],
+      "texte": {
+        "en": "Belfry changed how I prepare a release. The Workshop video opens on the draft itch.io page, right where players will find the download. Both videos went on that page before the game launched on 27 December 2026.",
+        "fr": "Avec Belfry, j’ai changé l’ordre de préparation d’une sortie. Le brouillon itch.io sert à filmer l’emplacement du téléchargement pour la démo de l’atelier. Les deux vidéos ont ensuite rejoint cette même page avant la sortie du 27 décembre 2026."
+      }
+    }
+  ],
+  "ia": {
+    "code": {
+      "outil": "Claude Code, OpenAI Codex",
+      "part_ia": {
+        "en": "Village simulation, elections, Workshop and automated tests.",
+        "fr": "Simulation du village, élections, atelier et tests automatisés."
+      },
+      "mon_role": {
+        "en": "I set the rules and tested the interface.",
+        "fr": "J’ai défini les règles et testé l’interface."
+      }
+    },
+    "graphismes": {
+      "outil": "OpenAI Images",
+      "part_ia": {
+        "en": "The map, portraits and illustrated scenes, including Maëlle’s brass bookmark.",
+        "fr": "La carte, les portraits et les scènes illustrées, dont le signet de Maëlle."
+      },
+      "mon_role": {
+        "en": "I chose the art style and asked for more scenes with the villagers.",
+        "fr": "J’ai choisi le style et demandé plus de scènes avec les habitants."
+      }
+    },
+    "sons": {
+      "outil": "ElevenLabs",
+      "part_ia": {
+        "en": "31 sound effects and four ambient tracks.",
+        "fr": "31 bruitages et quatre ambiances sonores."
+      },
+      "mon_role": {
+        "en": "I asked for a quieter sound when hovering over buttons.",
+        "fr": "J’ai demandé un son plus discret au survol des boutons."
+      }
+    },
+    "musique": {
+      "outil": "Suno",
+      "part_ia": {
+        "en": "Seven pieces written for Belfry, including separate day and night themes.",
+        "fr": "Sept morceaux créés pour Belfry, dont deux thèmes pour le jour et la nuit."
+      },
+      "mon_role": {
+        "en": "I picked the seven tracks.",
+        "fr": "J’ai choisi les sept morceaux."
+      }
+    },
+    "textes": {
+      "outil": "Claude Code, OpenAI Codex",
+      "part_ia": {
+        "en": "Scenes, dialogue choices and translations into five languages.",
+        "fr": "Scènes, réponses au choix et traductions dans cinq langues."
+      },
+      "mon_role": {
+        "en": "I flagged repetitive lines and chose to keep the dialogue unvoiced.",
+        "fr": "J’ai signalé les tics de langage et choisi de garder les dialogues sans doublage."
+      }
+    }
+  },
+  "editeur_details": {
+    "en": [
+      "Duplicate Clairsonne to experiment with its map, buildings and residents.",
+      "Give a villager a portrait, a trade and a request. Write the replies the mayor can give.",
+      "Place a workplace on your map, choose what it produces and assign someone to it in Free Village.",
+      "The video shows how to turn a farm into a hydroponic garden on the space station Daybreak. The download includes Clairsonne. Daybreak was built for the demo only."
+    ],
+    "fr": [
+      "Duplique Clairsonne pour essayer tes idées sur une copie de la carte, des bâtiments et des habitants.",
+      "Donne à un habitant un portrait, un métier et une demande à adresser au bourgmestre. Écris les réponses possibles.",
+      "Place un bâtiment sur ta carte, règle sa production et affecte un habitant à ce poste en mode Village libre.",
+      "Dans la vidéo, la ferme laisse place à une serre à bord de la station Daybreak. Le jeu est livré avec Clairsonne. Daybreak a été créée uniquement pour la démo."
+    ]
+  },
+  "collaborateurs": {
+    "en": "- Draw a villager’s expressions and see how they look in a conversation.\n- Write a scene with two possible replies and illustrate the keepsake it unlocks.\n- Paint a map of your own village and choose where its residents will work.",
+    "fr": "- Dessine les expressions d’un habitant et essaie-les dans une conversation.\n- Écris une scène avec deux réponses possibles et illustre le souvenir qu’elle débloque.\n- Peins la carte de ton village et choisis où travailleront ses habitants."
+  },
+  "legendes": {
+    "06_clairsonne.jpg": {
+      "en": "Workplaces and resting villagers on the map of Clairsonne.",
+      "fr": "Les lieux de travail et les habitants au repos sur la carte de Clairsonne."
+    },
+    "07_mayor.jpg": {
+      "en": "Choose a name and a portrait for your mayor.",
+      "fr": "Choix du nom et du portrait du bourgmestre."
+    },
+    "08_oriane.jpg": {
+      "en": "Oriane, a former captain, asks for a post on the ramparts.",
+      "fr": "Oriane, ancienne capitaine, demande un poste aux remparts."
+    },
+    "09_briars.jpg": {
+      "en": "Joris explains what happened to his harvest cart.",
+      "fr": "Joris raconte ce qui est arrivé à sa charrette pendant les moissons."
+    },
+    "10_blacksmith.jpg": {
+      "en": "Maëlle produces 2.9 steel a day at the forge, but she plans to vote against you.",
+      "fr": "Maëlle produit 2,9 unités d’acier par jour à la forge, mais elle compte voter contre toi."
+    },
+    "11_election.jpg": {
+      "en": "The belfry shows your goals for the first term.",
+      "fr": "Le beffroi indique les objectifs du premier mandat."
+    },
+    "12_adventurers.jpg": {
+      "en": "Recruit Sirielle and Corentin for an expedition.",
+      "fr": "Recrutement de Sirielle et Corentin pour une expédition."
+    },
+    "13_equipment.jpg": {
+      "en": "Corentin’s equipment and the actions available to him.",
+      "fr": "L’équipement de Corentin et les interactions possibles."
+    },
+    "14_forest.jpg": {
+      "en": "The party fights a pack of wolves in the woods.",
+      "fr": "La troupe affronte des loups dans les bois."
+    },
+    "15_bookmark.jpg": {
+      "en": "On a date in the library, Maëlle holds out a brass bookmark engraved with the Great Bear.",
+      "fr": "À la bibliothèque, Maëlle tend un signet en laiton gravé de la Grande Ourse."
+    },
+    "01_ada.jpg": {
+      "en": "Ada’s portrait fills the first slot in the Workshop.",
+      "fr": "Le portrait d’Ada occupe la première case dans l’atelier."
+    },
+    "02_nova.jpg": {
+      "en": "Nova’s portrait and map token in the media editor.",
+      "fr": "Le portrait de Nova et son médaillon dans l’onglet des médias."
+    },
+    "03_map.jpg": {
+      "en": "Four workplaces on the map of Daybreak, a space station created for the video.",
+      "fr": "Les quatre lieux de travail sur le plan de Daybreak, la station spatiale créée pour la vidéo."
+    },
+    "04_daybreak.jpg": {
+      "en": "The Daybreak crew at work. Vela grows four units of food a day in the hydroponic garden.",
+      "fr": "L’équipage de Daybreak au travail. Dans la serre, Vela produit quatre unités de vivres par jour."
+    }
+  },
+  "theme": {
+    "couverture_entiere": true,
+    "fond": "#102D29",
+    "accent": "#FFE0A6",
+    "police": {
+      "famille": "EB Garamond",
+      "fichier": "EBGaramond-Regular.woff",
+      "style": "normal"
+    }
+  }
+}
