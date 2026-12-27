@@ -98,8 +98,8 @@
         "Suno"
       ],
       "texte": {
-        "en": "For the ten new illustrated scenes, I reviewed the French dialogue in the game. That gave me a chance to catch repetitive lines before translating them into five other languages.",
-        "fr": "Pour les dix nouvelles scènes illustrées, j’ai relu les dialogues en jeu. J’ai ainsi pu repérer les tics de langage avant la traduction dans les cinq autres langues."
+        "en": "I reviewed the French dialogue for the ten new illustrated scenes in-game before translation into five other languages.",
+        "fr": "J’ai relu en jeu les dialogues des dix nouvelles scènes illustrées avant leur traduction en cinq langues."
       }
     },
     {
@@ -109,8 +109,8 @@
         "GUT"
       ],
       "texte": {
-        "en": "The game passed 302 automated tests. Two bots played the campaign, one listening to the villagers and the other ignoring them. I also tried the web version on a private itch.io page.",
-        "fr": "Le jeu a passé 302 tests automatisés. Deux robots ont joué la campagne, l’un attentif aux habitants, l’autre négligent. J’ai aussi essayé la version Web sur une page privée itch.io."
+        "en": "Belfry passed 302 automated tests. Two bots played the campaign. One listened to the villagers and the other ignored them.",
+        "fr": "Belfry a passé 302 tests automatisés. Deux robots ont joué la campagne. L’un écoutait les habitants, l’autre les ignorait."
       }
     },
     {
@@ -120,8 +120,8 @@
         "YouTube"
       ],
       "texte": {
-        "en": "Belfry changed how I prepare a release. The Workshop video opens on the draft itch.io page, right where players will find the download. Both videos went on that page before the game launched on 27 December 2026.",
-        "fr": "Avec Belfry, j’ai changé l’ordre de préparation d’une sortie. Le brouillon itch.io sert à filmer l’emplacement du téléchargement pour la démo de l’atelier. Les deux vidéos ont ensuite rejoint cette même page avant la sortie du 27 décembre 2026."
+        "en": "I adapt my workflow to each game. Belfry’s Workshop demo opens on the draft itch.io page. Both videos were on the page at launch on 27 December 2026.",
+        "fr": "J’adapte ma façon de travailler à chaque jeu. La démo de l’atelier de Belfry s’ouvre sur le brouillon de la page itch.io. Les deux vidéos y figuraient dès la sortie, le 27 décembre 2026."
       }
     }
   ],
@@ -133,8 +133,8 @@
         "fr": "Simulation du village, élections, atelier et tests automatisés."
       },
       "mon_role": {
-        "en": "I set the rules and tested the interface.",
-        "fr": "J’ai défini les règles et testé l’interface."
+        "en": "I tested the interface.",
+        "fr": "J’ai testé l’interface."
       }
     },
     "graphismes": {
@@ -144,8 +144,8 @@
         "fr": "La carte, les portraits et les scènes illustrées, dont le signet de Maëlle."
       },
       "mon_role": {
-        "en": "I chose the art style and asked for more scenes with the villagers.",
-        "fr": "J’ai choisi le style et demandé plus de scènes avec les habitants."
+        "en": "I asked for more illustrated scenes.",
+        "fr": "J’ai demandé plus de scènes illustrées."
       }
     },
     "sons": {
@@ -155,8 +155,8 @@
         "fr": "31 bruitages et quatre ambiances sonores."
       },
       "mon_role": {
-        "en": "I asked for a quieter sound when hovering over buttons.",
-        "fr": "J’ai demandé un son plus discret au survol des boutons."
+        "en": "I asked for a softer hover sound.",
+        "fr": "J’ai demandé un son plus discret au survol."
       }
     },
     "musique": {
@@ -177,8 +177,8 @@
         "fr": "Scènes, réponses au choix et traductions dans cinq langues."
       },
       "mon_role": {
-        "en": "I flagged repetitive lines and chose to keep the dialogue unvoiced.",
-        "fr": "J’ai signalé les tics de langage et choisi de garder les dialogues sans doublage."
+        "en": "I flagged repetitive lines.",
+        "fr": "J’ai signalé les répétitions."
       }
     }
   },
