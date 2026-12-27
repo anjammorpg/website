@@ -9,7 +9,7 @@
     "fr": "Beat 'em all néon"
   },
   "genre_itch": "Action",
-  "version": "0.1",
+  "version": "0.5",
   "date_sortie": "2026-11-29",
   "plateformes": [
     "navigateur",
@@ -18,6 +18,11 @@
   "editeur": true,
   "liens": {
     "itch": "https://anjao.itch.io/blacktop",
+    "video_presentation": "4IDHeAZf3os",
+    "libelle_video": {
+      "en": "Watch the 0.5 devlog",
+      "fr": "Voir le devlog de la 0.5"
+    },
     "video_customisation": "epc1Wy86zYo",
     "libelle_customisation": {
       "en": "Koi Street · Create Akane in the Windows workshop and take on the yakuza in Tokyo (2:35)",
@@ -56,8 +61,8 @@
     ]
   },
   "resume": {
-    "en": "A side-scrolling beat 'em up in the spirit of Streets of Rage 4, in a neon city at night. Chain three hits, kick, jump, grab enemies to knee or throw them, and spend a little health on a special move when you're surrounded. Every hit is meant to be felt: freeze frames, knockback, flashes and screen shake.\n\nThe demo campaign “Rivebasse, Midnight” has 3 levels, 2 heroes, 5 enemies and 3 bosses, told in illustrated story panels. And it comes with its editor: heroes, enemies, items, levels and campaigns, without a line of code. Keyboard or controller.",
-    "fr": "Un beat 'em all à défilement dans l'esprit de Streets of Rage 4, dans une ville de néons, la nuit. Enchaînez trois coups, frappez du pied, sautez, saisissez les ennemis pour un coup de genou ou une projection, et dépensez un peu de vie pour un coup spécial quand vous êtes encerclé. Chaque coup doit se sentir : arrêt sur image, recul, éclair, secousse.\n\nLa campagne de démo « Rivebasse, minuit » compte 3 niveaux, 2 héros, 5 ennemis et 3 boss, racontés en vignettes illustrées. Et le jeu est livré avec son éditeur : héros, ennemis, objets, niveaux et campagnes, sans une ligne de code. Au clavier ou à la manette."
+    "en": "A train pulls in at Line 9. The doors open and the Express steps off with two friends. You have two fists, a kick and, if you’re quick, the baseball bat one of them just dropped.\n\nBlacktop is a side-scrolling beat ’em up in a neon city at night, in the spirit of Streets of Rage 4. Play as Mona, a former boxing champ, or Bull, a night-shift docker. Chain punches and kicks, parry, dodge, grab, throw a barrel, or spend your rage on a special move.\n\nThe campaign “Rivebasse After Midnight” has three levels, 34 sections, three mini-bosses and three bosses. Clear a section and you can pick up from there later. Practice has 45 lessons, one move at a time.\n\nThe Windows version includes the workshop: build your own heroes, enemies, items, levels and campaigns without code.\n\n[Read the 0.5 devlog](https://anjao.itch.io/blacktop/devlog/1917210/blacktop-05-mind-the-gap)",
+    "fr": "Une rame entre en gare, Ligne 9. Les portes s’ouvrent et l’Express descend avec deux amis. Vous avez vos poings, vos pieds et, si vous êtes rapide, la batte que l’un d’eux vient de lâcher.\n\nBlacktop est un beat ’em all à défilement dans une ville de néons, la nuit, dans l’esprit de Streets of Rage 4. Jouez Mona, ancienne championne de boxe, ou Bull, docker de nuit. Enchaînez poings et pieds, parez, esquivez, saisissez, lancez un tonneau ou dépensez votre rage dans un coup spécial.\n\nLa campagne « Rivebasse, minuit » compte trois niveaux, 34 secteurs, trois mini-boss et trois boss. Un secteur terminé devient un point de reprise. L’entraînement propose 45 leçons, un geste à la fois.\n\nLa version Windows contient l’atelier : créez vos héros, vos ennemis, vos objets, vos niveaux et vos campagnes sans coder.\n\n[Lire le billet de la 0.5 en anglais](https://anjao.itch.io/blacktop/devlog/1917210/blacktop-05-mind-the-gap)"
   },
   "fabrication": [
     {
@@ -75,11 +80,12 @@
       "etape": "code",
       "outils": [
         "Claude Code",
-        "Godot 4.7"
+        "OpenAI Codex",
+        "Godot 4.7.2"
       ],
       "texte": {
-        "en": "11 milestones over two days (16–17 October 2026): combat, robot player, campaign, the workshop and its training room, the level editor, visuals and audio, the Windows build. A kick was added on 22 October at my request.",
-        "fr": "11 jalons en deux jours (16 et 17 octobre 2026) : combat, robot joueur, campagne, l'atelier et sa salle d'essai, l'éditeur de niveaux, visuels et audio, le zip Windows. Un coup de pied a été ajouté le 22 octobre à ma demande."
+        "en": "The first version took two days, on 16 and 17 October 2026: combat, campaign, workshop and level editor. December was all about the fighting. Combos, parries, dodges and Practice came first, then power-ups and barrels to throw. Version 0.5 adds weapons, checkpoints, mini-bosses and enemies who arrive by subway.",
+        "fr": "La première version a pris deux jours, les 16 et 17 octobre 2026 : combat, campagne, atelier et éditeur de niveaux. Décembre a été consacré aux combats. D’abord les enchaînements, la parade, l’esquive et l’entraînement, puis les bonus et les tonneaux à lancer. La 0.5 ajoute les armes, les points de reprise, les mini-boss et des ennemis qui arrivent en métro."
       }
     },
     {
@@ -90,8 +96,8 @@
         "Suno"
       ],
       "texte": {
-        "en": "154 images generated by OpenAI's image model (fighters and their poses, scenery, story panels, interface), sound effects and fighters' cries from ElevenLabs in 4 versions each, 8 Suno music tracks, and an English narrator voice. Fonts: Bangers and Barlow Condensed (free OFL licence).",
-        "fr": "154 images générées par le modèle d'images d'OpenAI (combattants et leurs poses, décors, vignettes, interface), des bruitages et des cris de combattants ElevenLabs en 4 versions chacun, 8 musiques Suno et une voix de narrateur en anglais. Polices : Bangers et Barlow Condensed (licence libre OFL)."
+        "en": "More than 300 images from OpenAI’s image model: fighters, scenery, story panels and interface. The fighters’ moves went from single poses to animations of twelve drawings. ElevenLabs provides the sound effects, the shouts and the English narrator, Suno the eight music tracks. Fonts: Bangers and Barlow Condensed (free OFL licence).",
+        "fr": "Plus de 300 images créées avec le modèle d’images d’OpenAI : combattants, décors, vignettes et interface. Les gestes des combattants sont passés d’une pose unique à des animations de douze dessins. ElevenLabs fournit les bruitages, les cris et le narrateur anglais, Suno les huit musiques. Polices : Bangers et Barlow Condensed (licence libre OFL)."
       }
     },
     {
@@ -101,53 +107,53 @@
         "robot joueur"
       ],
       "texte": {
-        "en": "202 automated tests. The robot played each level hundreds of times to set the difficulty, from about 98% wins on the first level to about 60% on the last. A first play-test led to adjustments before the build.",
-        "fr": "202 tests automatiques. Le robot a joué chaque niveau des centaines de fois pour régler la difficulté, d'environ 98 % de victoires au premier niveau à environ 60 % au dernier. Un premier essai en main a amené des ajustements avant le zip."
+        "en": "More than 400 automated tests. For 0.5, the robot played 360 games on Normal, 60 with each hero on each level. It won every game in the Back Alleys, 96% at the Docks and 88% on Line 9. That shows how the difficulty rises, not whether the fights are fun: for that, I play.",
+        "fr": "Plus de 400 tests automatiques. Pour la 0.5, le robot a joué 360 parties en difficulté Normale, 60 avec chaque héros sur chaque niveau. Il a gagné toutes ses parties aux Ruelles, 96 % aux Docks et 88 % sur Ligne 9. Cela montre comment la difficulté monte, pas si les combats sont amusants : pour ça, je joue."
       }
     },
     {
       "etape": "publication",
       "outils": [
-        "skill itch-godot"
+        "itch.io"
       ],
       "texte": {
-        "en": "Version 0.1 on itch.io on 29 November 2026: browser version, a lighter Windows zip (images from 97 to 27 MB), metadata sheet, promo images, editor screenshots, a trailer and a Short.",
-        "fr": "Version 0.1 sur itch.io le 29 novembre 2026 : version navigateur, zip Windows allégé (images de 97 à 27 Mo), fiche de métadonnées, images promo, captures de l'éditeur, une bande-annonce et un Short."
+        "en": "Blacktop came out on itch.io on 29 November 2026, in the browser and on Windows. Version 0.5 followed on 26 December. The browser version was tried on a private page first, then closed and reopened to check that the campaign resumed at the right section.",
+        "fr": "Blacktop est sorti sur itch.io le 29 novembre 2026, dans le navigateur et sur Windows. La 0.5 a suivi le 26 décembre. La version navigateur a d’abord été essayée sur une page privée, puis fermée et rouverte pour vérifier que la campagne reprenait au bon secteur."
       }
     }
   ],
   "ia": {
     "code": {
-      "outil": "Claude Code",
+      "outil": "Claude Code, OpenAI Codex",
       "part_ia": {
-        "en": "All the code and the 202 automated tests.",
-        "fr": "Tout le code et les 202 tests automatiques."
+        "en": "All the code, the robot player and more than 400 automated tests. Claude Code built the first version. Both worked on the fighting in December.",
+        "fr": "Tout le code, le robot joueur et plus de 400 tests automatiques. Claude Code a construit la première version. Les deux ont travaillé sur les combats en décembre."
       },
       "mon_role": {
-        "en": "I validated the design, block by block: Streets of Rage 4 as the reference, and what the workshop had to allow. Then I played the demo as a player: my feedback brought controller support in the menus and a wider reach for the hits. After version 1, I asked for the kick.",
-        "fr": "J'ai validé la conception, bloc par bloc : Streets of Rage 4 comme référence, et ce que l'atelier devait permettre. Puis j'ai joué la démo comme un joueur : mes retours ont amené la manette dans les menus et une portée plus large pour les coups. Après la version 1, j'ai demandé le coup de pied."
+        "en": "I approved the design block by block, with Streets of Rage 4 as the reference. Then I played, controller in hand, and asked for what was missing: the kick, a wider reach, weapons for both sides, a longer campaign with checkpoints and mini-bosses, enemies who come out of the scenery and don’t just stand there.",
+        "fr": "J’ai validé la conception bloc par bloc, avec Streets of Rage 4 comme référence. Puis j’ai joué, manette en main, et demandé ce qui manquait : le coup de pied, des coups qui portent plus loin, des armes pour les deux camps, une campagne plus longue avec points de reprise et mini-boss, des ennemis qui sortent du décor et ne restent pas plantés là."
       }
     },
     "graphismes": {
       "outil": "OpenAI (Codex)",
       "part_ia": {
-        "en": "154 images: fighters and their poses, scenery, story panels, interface.",
-        "fr": "154 images : combattants et leurs poses, décors, vignettes, interface."
+        "en": "More than 300 images: fighters and their animations, scenery, story panels, interface.",
+        "fr": "Plus de 300 images : combattants et leurs animations, décors, vignettes, interface."
       },
       "mon_role": {
-        "en": "I chose the mood, a neon city at night in pixel art, asked for the whole interface to be dressed in images (buttons, gauges, panels), and approved the fonts.",
-        "fr": "J'ai choisi l'ambiance, une ville de néons la nuit en pixel art, demandé que toute l'interface soit habillée d'images (boutons, jauges, panneaux), et validé les polices."
+        "en": "I chose the mood, a neon city at night in pixel art, asked for the whole interface to be dressed in images and approved the fonts. For 0.5, I had the weapon combos and the armed walk redrawn, and approved the comic-book words on the heavy blows.",
+        "fr": "J’ai choisi l’ambiance, une ville de néons la nuit en pixel art, demandé que toute l’interface soit habillée d’images et validé les polices. Pour la 0.5, j’ai fait redessiner les enchaînements à l’arme et la marche armée, et validé les onomatopées de BD sur les coups lourds."
       }
     },
     "sons": {
       "outil": "ElevenLabs",
       "part_ia": {
-        "en": "Sound effects and fighters' cries, 4 versions of each, and the English narrator voice.",
-        "fr": "Bruitages et cris des combattants, 4 versions de chacun, et la voix anglaise du narrateur."
+        "en": "Sound effects, shouts for the heroes and the gang, and the English narrator. A few effects come from my sound library.",
+        "fr": "Les bruitages, les cris des héros et de la bande, et le narrateur anglais. Quelques bruitages viennent de ma banque sonore."
       },
       "mon_role": {
-        "en": "I chose the English narrator voice.",
-        "fr": "J'ai choisi la voix anglaise du narrateur."
+        "en": "I chose the narrator’s voice, asked for shouts that vary, then for far fewer of them.",
+        "fr": "J’ai choisi la voix du narrateur, demandé des cris qui varient, puis beaucoup moins de cris."
       }
     },
     "musique": {
@@ -164,30 +170,34 @@
     "textes": {
       "outil": "Claude Code",
       "part_ia": {
-        "en": "The story of “Rivebasse, Midnight”, its story panels and names, in English and French.",
+        "en": "The story of “Rivebasse After Midnight”, its story panels and names, in English and French.",
         "fr": "Le récit de « Rivebasse, minuit », ses vignettes et ses noms, en anglais et en français."
       },
       "mon_role": {
-        "en": "I proofread the story of “Rivebasse, Midnight”.",
-        "fr": "J'ai relu le récit de « Rivebasse, minuit »."
+        "en": "I proofread the story of “Rivebasse After Midnight” in French.",
+        "fr": "J’ai relu le récit de « Rivebasse, minuit » en français."
       }
     }
   },
   "editeur_details": {
     "en": [
       "Create heroes, enemies, items, levels and campaigns, each in its own form.",
-      "Drag and drop each pose of a fighter (idle, walk, hits, jump, grab…) and watch it animate right away.",
+      "Drag and drop a fighter’s poses and animations (idle, walk, hits, jump, grab…) and watch them move right away.",
       "Training room: try a hero against dummies or a wave of enemies, or an enemy against your hero, with live measurements.",
-      "Level editor: lay out the scenery, the camera locks and the enemy waves on a map of the level, with undo, redo and automatic saving.",
+      "Level editor: place the scenery, the screen locks and the enemy waves on a map of the level, with undo, redo and automatic saving.",
+      "Choose how the gang arrives: a door, a roller shutter, a hiding spot or a subway train.",
+      "Decide which weapon each enemy carries and what they drop when they fall.",
       "“Test with the robot”: the game plays your level 20 times and tells you how hard it is.",
-      "Pick which version of each sound effect and cry the game plays."
+      "Pick which version of each sound effect and shout the game plays."
     ],
     "fr": [
       "Créer des héros, des ennemis, des objets, des niveaux et des campagnes, chacun dans sa fiche.",
-      "Glisser-déposer chaque pose d'un combattant (repos, marche, coups, saut, saisie…) et la voir s'animer aussitôt.",
-      "Salle d'essai : essayer un héros contre des mannequins ou une vague d'ennemis, ou un ennemi contre son héros, avec des mesures en direct.",
-      "Éditeur de niveaux : placer le décor, les verrous de la caméra et les vagues d'ennemis sur la carte du niveau, avec annuler, rétablir et sauvegarde automatique.",
-      "« Tester avec le robot » : le jeu joue votre niveau 20 fois et dit s'il est facile ou difficile.",
+      "Glisser-déposer les poses et les animations d’un combattant (repos, marche, coups, saut, saisie…) et les voir bouger aussitôt.",
+      "Salle d’essai : essayer un héros contre des mannequins ou une vague d’ennemis, ou un ennemi contre son héros, avec des mesures en direct.",
+      "Éditeur de niveaux : placer le décor, les verrous de l’écran et les vagues d’ennemis sur la carte du niveau, avec annuler, rétablir et sauvegarde automatique.",
+      "Choisir comment la bande arrive : par une porte, un rideau métallique, une cachette ou une rame de métro.",
+      "Décider quelle arme porte chaque ennemi et ce qu’il laisse en tombant.",
+      "« Tester avec le robot » : le jeu joue votre niveau 20 fois et dit s’il est facile ou difficile.",
       "Choisir la version de chaque bruitage et de chaque cri que le jeu fait entendre."
     ]
   },
@@ -205,31 +215,101 @@
     {
       "probleme": {
         "en": "At the first play-test, hits missed too often: you had to be lined up almost exactly in depth with the enemy.",
-        "fr": "Au premier essai en main, les coups ratent trop souvent : il fallait être presque parfaitement aligné en profondeur avec l'ennemi."
+        "fr": "Au premier essai en main, les coups rataient trop souvent : il fallait être presque parfaitement aligné en profondeur avec l’ennemi."
       },
       "essai": {
         "en": "Widening the tolerance to 150% for everyone: the demo collapsed. For the hero only: it became too easy.",
         "fr": "Élargir la tolérance à 150 % pour tout le monde : la démo s'effondrait. Pour le héros seul : elle devenait trop facile."
       },
       "solution": {
-        "en": "150% for the hero's hits, 125% for the enemies', measured by the robot, and adjustable in the workshop.",
-        "fr": "150 % pour les coups du héros, 125 % pour ceux des ennemis, mesurés par le robot, et réglables dans l'atelier."
+        "en": "150% for the hero’s hits and 125% for the enemies’, checked with the robot. In December, the hero went up to 225%, with a little help lining up. Both settings can be changed in the workshop.",
+        "fr": "150 % pour les coups du héros et 125 % pour ceux des ennemis, vérifiés avec le robot. En décembre, le héros est passé à 225 %, avec une petite aide à l’alignement. Les deux réglages se changent dans l’atelier."
       }
     },
     {
       "probleme": {
-        "en": "Version 0.1 came out too quickly: with a controller in hand, the game still lacks playability and feel, and the heroes have too few moves for now.",
-        "fr": "La version 0.1 est sortie trop vite : manette en main, le jeu manque encore de jouabilité et de ressenti, et les héros ont pour l'instant trop peu de coups."
+        "en": "Version 0.1 came out too quickly. With a controller in hand, the heroes had too few moves and the hits lacked feel.",
+        "fr": "La 0.1 est sortie trop vite. Manette en main, les héros avaient trop peu de coups et les frappes manquaient de ressenti."
       },
-      "suite": {
-        "en": "Plenty of improvements still to come: controls, feel of the hits, and a wider range of moves.",
-        "fr": "Encore pas mal d'améliorations à mettre en place : maniabilité, ressenti des coups, et une palette de coups plus large."
+      "solution": {
+        "en": "Four updates in a month. The heroes now have eight three-hit combos, a parry, a dodge and weapons. Practice teaches them one by one.",
+        "fr": "Quatre mises à jour en un mois. Les héros ont maintenant huit enchaînements de trois coups, une parade, une esquive et des armes. L’entraînement les apprend un par un."
+      }
+    },
+    {
+      "probleme": {
+        "en": "The levels still felt too short, and the enemies let themselves be beaten up.",
+        "fr": "Les niveaux paraissaient encore trop courts et les ennemis se laissaient taper dessus."
+      },
+      "essai": {
+        "en": "Making the levels two and a half times longer. There was more street to cross, but not enough people in it.",
+        "fr": "Rallonger les niveaux, deux fois et demie plus longs. Il y avait plus de rue à parcourir, mais pas assez de monde dedans."
+      },
+      "solution": {
+        "en": "Almost twice as many enemies over the same distance. They stand closer, attack more often and may hit back after three blows. In return, each of their hits hurts less.",
+        "fr": "Presque deux fois plus d’ennemis sur la même distance. Ils se tiennent plus près, attaquent plus souvent et peuvent répliquer après trois coups reçus. En échange, chacun de leurs coups fait moins mal."
+      }
+    },
+    {
+      "probleme": {
+        "en": "Giving every member of the gang a voice made the fights noisy: 37 shouts in 30 seconds.",
+        "fr": "Donner une voix à chaque membre de la bande a rendu les combats bruyants : 37 cris en 30 secondes."
+      },
+      "solution": {
+        "en": "Most hits are now silent. The same fight has 10 shouts, and never the same recording twice in a row for a fighter.",
+        "fr": "La plupart des coups sont maintenant sans cri. Le même combat en compte 10, et un combattant ne répète jamais deux fois de suite le même enregistrement."
       }
     }
   ],
   "collaborateurs": {
     "en": "Blacktop is a good fit for:\n- fighters: draw the poses of a hero or an enemy and watch them fight right away in the training room;\n- scenery painted in panels, turned into a level with its enemy waves;\n- your own campaign, told in story panels between its levels;\n- the music, sound effects or cries of a campaign.",
     "fr": "Blacktop se prête à :\n- des combattants : dessinez les poses d'un héros ou d'un ennemi et voyez-le se battre aussitôt en salle d'essai ;\n- un décor peint en panneaux, monté en niveau avec ses vagues d'ennemis ;\n- votre propre campagne, racontée en vignettes entre ses niveaux ;\n- les musiques, les bruitages ou les cris d'une campagne."
+  },
+  "legendes": {
+    "01_title.jpg": {
+      "en": "The 0.5 title screen, with the languages at the top and the controls at the bottom.",
+      "fr": "L’écran titre de la 0.5, avec les langues en haut et les commandes en bas."
+    },
+    "02_the_express.jpg": {
+      "en": "The Express steps off the train with a Prowler and a Street Punk while Mona waits on the platform.",
+      "fr": "L’Express descend de la rame avec une Rôdeuse et une Petite frappe. Mona attend sur le quai."
+    },
+    "03_platform_fight.jpg": {
+      "en": "Mona lands a BAM on a Street Punk as the Express charges in.",
+      "fr": "BAM ! Mona touche une Petite frappe pendant que l’Express charge."
+    },
+    "04_baseball_bat.jpg": {
+      "en": "Mona swings a baseball bat in front of the laundromat.",
+      "fr": "Mona frappe à la batte devant la laverie."
+    },
+    "05_iron_bar.jpg": {
+      "en": "Bull hits three enemies at once with an iron bar at the Docks.",
+      "fr": "Bull touche trois ennemis d’un seul coup de barre de fer, aux Docks."
+    },
+    "06_bouncer.jpg": {
+      "en": "Bull knocks back a Bouncer with a bat and demolition gloves.",
+      "fr": "Bull repousse un Videur avec une batte et les gants de démolition."
+    },
+    "07_the_crow.jpg": {
+      "en": "Mona kicks her way through the last fight against the Crow.",
+      "fr": "Mona joue des pieds dans le dernier combat contre le Corbeau."
+    },
+    "08_choose_your_hero.jpg": {
+      "en": "Choosing between Mona and Bull, with three difficulty levels.",
+      "fr": "Le choix entre Mona et Bull, avec trois niveaux de difficulté."
+    },
+    "09_story_panel.jpg": {
+      "en": "The opening story panel of the campaign, a rainy street marked by the Crows.",
+      "fr": "La première vignette de la campagne, une rue sous la pluie marquée par les Corbeaux."
+    },
+    "10_practice.jpg": {
+      "en": "Bull in Practice, with the list of 45 lessons.",
+      "fr": "Bull à l’entraînement, avec la liste des 45 leçons."
+    },
+    "08b_subway_entrance.jpg": {
+      "en": "Placing the doors of a subway train in the level editor.",
+      "fr": "Placement des portes d’une rame de métro dans l’éditeur de niveaux."
+    }
   },
   "theme": {
     "fond": "#221E35",
